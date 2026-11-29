@@ -1,0 +1,47 @@
+<!-- BASISCORE SERVER PAGE TEMPLATE | UNRESOLVED BACKEND MAPPINGS | NOT COMPILER VERIFIED -->
+<!-- SERVER ONLY. Do not activate commands in the browser. Replace all __PLACEHOLDER__ values with approved mappings. -->
+<basis core="call" file="__HEADER_FRAGMENT__.htm" />
+<basis core="dbsource" source="__SERVER_SOURCE__" name="hero">
+  <member name="data" type="view" />
+</basis>
+<basis core="dbsource" source="__SERVER_SOURCE__" name="catalog">
+  <member name="products" type="list" />
+  <member name="categories" type="tree" />
+</basis>
+<basis core="dbsource" source="__SERVER_SOURCE__" name="content">
+  <member name="news" type="list" />
+</basis>
+<basis core="print" datamembername="hero.data">
+  <layout><section class="hero">@child<div class="orb" aria-hidden="true">✦</div></section></layout>
+  <face><div><span class="micro">انتخاب هوشمندانه</span><h1>@heading@</h1><p>@summary@</p></div></face>
+</basis>
+<basis core="tree" datamembername="catalog.categories" idcol="id" parentidcol="parent_id" nullvalue="null">
+  <layout><aside class="panel"><h2>دسته‌بندی‌ها</h2><ul class="category">@child</ul></aside></layout>
+  <face><li><a href="@url@">@title@</a><ul class="nested">@child</ul></li></face>
+</basis>
+<!-- GENERATED PROTOTYPE: catalog.grid; requires a configured source -->
+<basis core="print" datamembername="catalog.products">
+  <layout><div class="cards">@child</div></layout>
+  <face>
+<article class="product-card">
+<a aria-label="جزئیات محصول" class="product-art art-0" href="@detail_url@">
+
+<img alt="@name@" class="product-photo" src="@image_url@"/>
+</a>
+<div class="product-body"><span class="product-badge">@badge@</span>
+<h3>@name@</h3><p class="sku">شناسهٔ نمایشی: <span>@id@</span></p>
+<div class="price"><strong>@price_text@</strong><span>تومان</span></div>
+<a class="small-link" href="@detail_url@">مشاهده جزئیات ←</a>
+</div></article>
+  </face>
+</basis>
+
+<!-- GENERATED PROTOTYPE: content.newslist; requires a configured source -->
+<basis core="list" datamembername="content.news">
+  <layout><section class="panel">@child</section></layout>
+  <face>
+<div class="rec-row"><div><a href="@link@"><strong>@title@</strong></a><p class="form-note">@summary@</p></div><a class="action subtle" href="@link@">مطالعه</a></div>
+  </face>
+</basis>
+
+<basis core="call" file="__FOOTER_FRAGMENT__.htm" />

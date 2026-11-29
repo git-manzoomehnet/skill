@@ -1,0 +1,58 @@
+{
+  "version": "0.3.0-dev.15",
+  "sources": {
+    "auto.source0": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "output": null,
+      "fields": [
+        "id",
+        "schemaid",
+        "lid",
+        "mid",
+        "general",
+        "ord",
+        "date",
+        "edate",
+        "cdate",
+        "ownerid",
+        "name",
+        "title",
+        "image",
+        "link",
+        "seo"
+      ],
+      "security": null,
+      "contract": {
+        "candidateEndpoint": "basiscore/list",
+        "parameterCandidates": {
+          "mid": 1,
+          "sourcemid": null,
+          "format": null,
+          "parentid": null,
+          "lid": 1,
+          "usedforid": null,
+          "blgid": 221
+        },
+        "missing": [
+          "exact fixed member request confirmation",
+          "runtime syntax confirmation",
+          "usedforid"
+        ]
+      }
+    }
+  },
+  "regions": {
+    "auto.region0": {
+      "target": "server",
+      "command": "print",
+      "source": "auto.source0",
+      "status": "unresolved",
+      "previewCount": 2,
+      "mode": "repeat"
+    }
+  },
+  "handoffs": {},
+  "generationAllowed": false
+}

@@ -1,0 +1,152 @@
+<!doctype html>
+<!-- Anonymized syntax reference only. IDs are illustrative; 900001 is an example custom property, not a standard schema field. Do not interpolate user input into SQL. -->
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نتیجه جستجو | شرکت نمونه</title>
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+  </head>
+
+  
+   <basis core="dbsource" source="basiscore" name="db" mid="20" lid="1" catid="123451" q="[##cms.query.q##]">
+        <member name="product-list" type="list" typeid="159"  size="500x500" link="product.bc" />
+    </basis>
+<basis core="dbsource" source="basiscore" name="db" mid="1" lid="1" catid="123452" q="[##cms.query.q##]">
+        <member name="blog-list" type="list" typeid="159" propertyid="7245,7249"  link="article.bc" />
+    </basis>
+
+ <basis core="dbsource" source="basiscore" name="db" mid="19" lid="1" catid="123453" q="[##cms.query.q##]">
+        <member name="project-list" type="list" typeid="159" propertyid="900001"  link="project.bc" />
+    </basis>
+
+
+  <body class="bg-white font-yekan text-ink">
+  
+    <basis core="call" file="header1.inc"></basis>
+    <main class="pb-[70px] pt-[134px] text-ink lg:pb-[100px] lg:pt-[178px]">
+      <div class="wrap">
+        <form data-reveal="up" role="search" action="/search.bc" method="get" class="flex h-[50px] items-center border border-brand lg:h-[54px]">
+          <label for="sr-q" class="sr-only">جستجو کنید</label>
+          <input id="sr-q" type="search" name="q" value="محصول" placeholder="جستجو کنید..." autocomplete="off" class="h-full min-w-0 flex-1 bg-transparent px-[13px] text-[14px] outline-none placeholder:text-ink/60" />
+          <button type="submit" aria-label="جستجو" class="me-[10px] flex size-8 items-center justify-center"><img src="images/search.svg" alt="" width="28" height="28" loading="lazy" class="[filter:url(#to-brand)]" /></button>
+        </form>
+
+
+
+        <basis core="group" if="'[##db.blog-list.RowNumber##]' = '' and '[##db.product-list.RowNumber##]' = ''  and '[##db.project-list.RowNumber##]' = '' ">
+
+<br><br><br>
+<p class="text-center my-[100px] text-black" style="height: 300px;color: #000;">با عرض پوزش نتیجه ای یافت نشد. <br>
+لطفا واژه دیگری جستجو کنید.</p>
+</basis>
+
+     
+<basis core="print" datamembername="db.product-list">
+  <layout>
+       <section aria-labelledby="sr-products" class="mt-[60px] lg:mt-[98px]">
+          <div class="mb-6 flex items-center justify-between lg:mb-8"><h2 id="sr-products" data-reveal="right" class="text-[20px] font-normal leading-[35px] lg:text-[22px] lg:leading-[38px]">نتیجه جستجو در محصولات</h2><div data-reveal="left"><div class="flex items-center gap-3 text-ink"><button type="button" data-srp-prev aria-label="قبلی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1.5 1.5 8.5 9l-7 7.5"/></svg></button><button type="button" data-srp-next aria-label="بعدی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 1.5 1.5 9l7 7.5"/></svg></button></div></div></div>
+          <div id="sr-prod" class="swiper"><div class="swiper-wrapper">
+    @child
+
+
+          </div></div>
+        </section>
+
+  </layout>
+  <face>
+    <div class="swiper-slide max-md:!w-[88%]">
+                <div data-reveal="curtain" data-delay="@rownumber0">
+                  <a href="/@link" class="group/p block">
+                    <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                      <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                      <img src="/@type_159" alt="@title" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                      <img src="/@00500x00500prp" alt="@title" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+                    </span>
+                    <span class="mt-4 block text-center text-base text-ink transition-colors group-hover/p:text-leaf">@title</span>
+                  </a>
+                </div>
+              </div>
+  </face>
+</basis>
+
+          
+           
+              
+
+     
+            <basis core="print" datamembername="db.blog-list">
+              <layout>
+                   <section aria-labelledby="sr-articles" class="mt-[60px] lg:mt-[100px]">
+          <div class="mb-6 flex items-center justify-between lg:mb-8"><h2 id="sr-articles" data-reveal="right" class="text-[20px] font-normal leading-[35px] lg:text-[22px] lg:leading-[38px]">نتیجه جستجو در مقالات</h2><div data-reveal="left"><div class="flex items-center gap-3 text-ink"><button type="button" data-sra-prev aria-label="قبلی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1.5 1.5 8.5 9l-7 7.5"/></svg></button><button type="button" data-sra-next aria-label="بعدی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 1.5 1.5 9l7 7.5"/></svg></button></div></div></div>
+          <div id="sr-art" class="swiper"><div class="swiper-wrapper">
+            
+                @child
+                    </div></div>
+        </section>
+
+              </layout>
+              <face>
+   <div class="swiper-slide max-md:!w-[88%]">
+                <article>
+                  <a href="/@link" class="group/b block" aria-label="مشاهده مقاله">
+                    <span data-reveal="curtain" data-delay="0" class="relative block aspect-[435/317] overflow-hidden rounded-2xl">
+                      <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                      <span class="block size-full overflow-hidden"><img src="/@type_159" alt="@title" width="435" height="317" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(.22,1,.36,1)] group-hover/b:scale-105" /></span>
+                    </span>
+                  </a>
+                  <div data-reveal="up" data-delay="400" class="mt-[13px] lg:mt-[15px]">
+                    <time datetime="@prp_7249" class="flex h-6 items-center gap-1.5 text-[14px] leading-6 text-ink/60"><img src="images/circum_calendar.svg" alt="تاریخ انتشار" width="20" height="20" loading="lazy" class="size-5" /><span dir="ltr">@prp_7249</span></time>
+                    <p class="mt-3 line-clamp-3 text-justify text-[14px] font-light leading-6 lg:mt-4">@prp_7245</p>
+                  </div>
+                </article>
+              </div>
+              </face>
+            </basis>
+         
+            
+              
+
+      
+      
+            <basis core="print" datamembername="db.project-list">
+              <layout>
+                  <section aria-labelledby="sr-projects" class="mt-[60px] lg:mt-[100px]">
+          <div class="mb-6 flex items-center justify-between lg:mb-8"><h2 id="sr-projects" data-reveal="right" class="text-[20px] font-normal leading-[35px] lg:text-[22px] lg:leading-[38px]">نتیجه جستجو در پروژه ها</h2><div data-reveal="left"><div class="flex items-center gap-3 text-ink"><button type="button" data-srj-prev aria-label="قبلی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1.5 1.5 8.5 9l-7 7.5"/></svg></button><button type="button" data-srj-next aria-label="بعدی" class="p-1 transition-colors hover:text-leaf"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 1.5 1.5 9l7 7.5"/></svg></button></div></div></div>
+          <div id="sr-proj" class="swiper"><div class="swiper-wrapper">
+            
+            @child
+</div></div>
+        </section>
+              </layout>
+              <face>
+
+             
+            <div class="swiper-slide !w-[88%] md:!w-[378px]">
+                <a href="/@link" class="group/rp block">
+                  <span data-reveal="curtain" data-delay="0" class="relative block aspect-[378/269] overflow-hidden rounded-2xl">
+                    <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                    <span class="block size-full overflow-hidden"><img src="/@type_159" alt="@title" width="378" height="269" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(.22,1,.36,1)] group-hover/rp:scale-110" /></span>
+                  </span>
+                  <span class="mt-3 block text-center text-base leading-7 transition-colors group-hover/rp:text-leaf">@title @prp_900001</span>
+                </a>
+              </div>
+             </face>
+            </basis>
+              
+          
+      </div>
+    </main>
+
+ 
+    <basis core="call" file="footer.inc"></basis>
+
+    <script src="js/common.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/pg-search-result.js"></script>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+Command: python -m unittest discover -s tests -v
+Result: 157 tests passed; 0 failures or errors.
+Scope: static regression tests; no live BasisCore server validation.

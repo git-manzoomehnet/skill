@@ -1,0 +1,183 @@
+{
+  "deployable": false,
+  "serverCompilerTested": false,
+  "clientRuntimeTested": false,
+  "producerGeneration": false,
+  "regions": [
+    {
+      "page": "default.html",
+      "region": "site.footer.social",
+      "command": "print",
+      "source": "site.footer.social.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer.fax",
+      "command": "print",
+      "source": "site.footer.fax.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer.email",
+      "command": "print",
+      "source": "site.footer.email.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer.address",
+      "command": "print",
+      "source": "site.footer.address.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer.phone",
+      "command": "print",
+      "source": "site.footer.phone.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer.about",
+      "command": "print",
+      "source": "site.footer.about.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.footer",
+      "command": "call",
+      "source": null,
+      "fragment": "footer.inc"
+    },
+    {
+      "page": "default.html",
+      "region": "demo.group.call",
+      "command": "call",
+      "source": null,
+      "fragment": "demo.inc"
+    },
+    {
+      "page": "default.html",
+      "region": "demo.group.inner",
+      "command": "group",
+      "source": null,
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "demo.group",
+      "command": "group",
+      "source": null,
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.header.menu",
+      "command": "print",
+      "source": "site.header.menu.data",
+      "fragment": null
+    },
+    {
+      "page": "default.html",
+      "region": "site.header",
+      "command": "call",
+      "source": null,
+      "fragment": "header.inc"
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.social",
+      "command": "print",
+      "source": "site.footer.social.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.fax",
+      "command": "print",
+      "source": "site.footer.fax.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.email",
+      "command": "print",
+      "source": "site.footer.email.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.address",
+      "command": "print",
+      "source": "site.footer.address.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.phone",
+      "command": "print",
+      "source": "site.footer.phone.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer.about",
+      "command": "print",
+      "source": "site.footer.about.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.footer",
+      "command": "call",
+      "source": null,
+      "fragment": "footer.inc"
+    },
+    {
+      "page": "list.html",
+      "region": "demo.group.call",
+      "command": "call",
+      "source": null,
+      "fragment": "demo.inc"
+    },
+    {
+      "page": "list.html",
+      "region": "demo.group.inner",
+      "command": "group",
+      "source": null,
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "demo.group",
+      "command": "group",
+      "source": null,
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.header.menu",
+      "command": "print",
+      "source": "site.header.menu.data",
+      "fragment": null
+    },
+    {
+      "page": "list.html",
+      "region": "site.header",
+      "command": "call",
+      "source": null,
+      "fragment": "header.inc"
+    }
+  ],
+  "files": [
+    "default.html",
+    "demo.inc",
+    "footer.inc",
+    "header.inc",
+    "list.html"
+  ]
+}

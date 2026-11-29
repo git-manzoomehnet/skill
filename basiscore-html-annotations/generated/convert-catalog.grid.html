@@ -1,0 +1,16 @@
+<!-- GENERATED PROTOTYPE: catalog.grid; requires a configured source -->
+<basis core="print" datamembername="catalog.products">
+  <layout><div class="cards">@child</div></layout>
+  <face>
+<article class="product-card">
+<a aria-label="جزئیات محصول" class="product-art art-0" href="@detail_url@">
+
+<img alt="@name@" class="product-photo" src="@image_url@"/>
+</a>
+<div class="product-body"><span class="product-badge">@badge@</span>
+<h3>@name@</h3><p class="sku">شناسهٔ نمایشی: <span>@id@</span></p>
+<div class="price"><strong>@price_text@</strong><span>تومان</span></div>
+<a class="small-link" href="@detail_url@">مشاهده جزئیات ←</a>
+</div></article>
+  </face>
+</basis>

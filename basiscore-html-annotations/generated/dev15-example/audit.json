@@ -1,0 +1,120 @@
+{
+  "semantic": {
+    "page": {
+      "content": "article",
+      "kind": "show",
+      "evidence": "article-show.html",
+      "status": "review_required"
+    },
+    "regions": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "evidence": "related products",
+        "content": "product",
+        "purpose": "related",
+        "mediaKind": null,
+        "status": "review_required",
+        "missing": [],
+        "sourcePlan": {
+          "content": "product",
+          "purpose": "related",
+          "originContent": "article",
+          "midContent": "article",
+          "candidateEndpoint": "basiscore/list",
+          "parameterCandidates": {
+            "mid": 1,
+            "sourcemid": null,
+            "format": null,
+            "parentid": null,
+            "lid": null,
+            "usedforid": null,
+            "blgid": 221
+          },
+          "documentedFields": [
+            "id",
+            "schemaid",
+            "lid",
+            "mid",
+            "general",
+            "ord",
+            "date",
+            "edate",
+            "cdate",
+            "ownerid",
+            "name",
+            "title",
+            "image",
+            "link",
+            "seo"
+          ],
+          "parameterPlacement": {
+            "basis": [
+              "core",
+              "source",
+              "name",
+              "lid",
+              "mid",
+              "imagenotnull",
+              "catid",
+              "brandid",
+              "ownerid",
+              "usedforid",
+              "important"
+            ],
+            "member": [
+              "type",
+              "name",
+              "perpage",
+              "pageno",
+              "size",
+              "seofinder",
+              "schemaid",
+              "typeid",
+              "propertyid",
+              "order",
+              "parentid",
+              "blgid",
+              "request"
+            ]
+          },
+          "status": "unresolved",
+          "missing": [
+            "exact fixed member request confirmation",
+            "runtime syntax confirmation",
+            "lid (if required by endpoint)",
+            "usedforid"
+          ],
+          "generationAllowed": false
+        }
+      }
+    ],
+    "generationAllowed": false
+  },
+  "pending": [],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "auto.region0: source auto.source0 NOT integrated"
+    ],
+    "regions": {
+      "auto.region0": {
+        "parent": null,
+        "target": "server",
+        "command": "print",
+        "source": "auto.source0",
+        "faces": 1,
+        "mocks": 1,
+        "status": "unresolved"
+      }
+    },
+    "regionCount": 1,
+    "sourceCount": 1
+  },
+  "generationAllowed": false,
+  "fieldMappingPending": [
+    "auto.region0"
+  ]
+}

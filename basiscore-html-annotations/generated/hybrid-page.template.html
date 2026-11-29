@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BasisCore Client + Server Blueprint</title><link rel="stylesheet" href="../assets/showcase.css"></head><body>
+<!-- BASISCORE SERVER PAGE TEMPLATE | UNRESOLVED BACKEND MAPPINGS | NOT COMPILER VERIFIED -->
+<!-- SERVER ONLY. Do not activate commands in the browser. Replace all __PLACEHOLDER__ values with approved mappings. -->
+<basis core="call" file="__HEADER_FRAGMENT__.htm" />
+<basis core="dbsource" source="__SERVER_SOURCE__" name="hero">
+  <member name="data" type="view" />
+</basis>
+<basis core="dbsource" source="__SERVER_SOURCE__" name="catalog">
+  <member name="products" type="list" />
+  <member name="categories" type="tree" />
+</basis>
+<basis core="dbsource" source="__SERVER_SOURCE__" name="content">
+  <member name="news" type="list" />
+</basis>
+<basis core="print" datamembername="hero.data">
+  <layout><section class="hero">@child<div class="orb" aria-hidden="true">✦</div></section></layout>
+  <face><div><span class="micro">انتخاب هوشمندانه</span><h1>@heading@</h1><p>@summary@</p></div></face>
+</basis>
+<basis core="tree" datamembername="catalog.categories" idcol="id" parentidcol="parent_id" nullvalue="null">
+  <layout><aside class="panel"><h2>دسته‌بندی‌ها</h2><ul class="category">@child</ul></aside></layout>
+  <face><li><a href="@url@">@title@</a><ul class="nested">@child</ul></li></face>
+</basis>
+<!-- GENERATED PROTOTYPE: catalog.grid; requires a configured source -->
+<basis core="print" datamembername="catalog.products">
+  <layout><div class="cards">@child</div></layout>
+  <face>
+<article class="product-card">
+<a aria-label="جزئیات محصول" class="product-art art-0" href="@detail_url@">
+
+<img alt="@name@" class="product-photo" src="@image_url@"/>
+</a>
+<div class="product-body"><span class="product-badge">@badge@</span>
+<h3>@name@</h3><p class="sku">شناسهٔ نمایشی: <span>@id@</span></p>
+<div class="price"><strong>@price_text@</strong><span>تومان</span></div>
+<a class="small-link" href="@detail_url@">مشاهده جزئیات ←</a>
+</div></article>
+  </face>
+</basis>
+
+<!-- GENERATED PROTOTYPE: content.newslist; requires a configured source -->
+<basis core="list" datamembername="content.news">
+  <layout><section class="panel">@child</section></layout>
+  <face>
+<div class="rec-row"><div><a href="@link@"><strong>@title@</strong></a><p class="form-note">@summary@</p></div><a class="action subtle" href="@link@">مطالعه</a></div>
+  </face>
+</basis>
+
+<basis core="call" file="__FOOTER_FRAGMENT__.htm" />
+
+<!-- BASISCORE CLIENT 2.39.6 TEMPLATE | integration blueprint, not a fully runnable page -->
+<!-- Requires a real host, configured API endpoints, HTTPS/CORS/auth and installed client bundle -->
+<!-- Sources are client owned. An API may publish raw JSON or BasisCore envelope; verify output IDs. -->
+<basis core="api" run="atclient" name="catalog.liveprice" method="get" url="__PUBLIC_LIVE_PRICE_API__"></basis>
+<basis core="api" run="atclient" name="analytics.monthly" method="get" url="__AUTHORIZED_MONTHLY_API__"></basis>
+<basis core="api" run="atclient" name="content.faq" method="get" url="__PUBLIC_FAQ_API__"></basis>
+<basis core="api" run="atclient" name="recommendations.items" method="get" url="__AUTHORIZED_RECOMMENDATIONS_API__"></basis>
+
+<!-- Existing static HTML input/select remains; attach client runtime event metadata -->
+<input type="search" name="ui.search" bc-triggers="keyup change" placeholder="جستجو ..." />
+<select name="ui.sort" bc-triggers="change"><option value="default">پیش‌فرض</option><option value="name">نام</option></select>
+<!-- IMPORTANT: these inputs DO NOT automatically filter a server-rendered catalog.grid.
+     Approve either a navigation-to-server URL contract, or a client-side data bridge. -->
+
+<!-- GENERATED PROTOTYPE: catalog.price; requires a configured source -->
+<basis core="print" datamembername="catalog.liveprice" run="atclient">
+  <layout><div>@child</div></layout>
+  <face>
+<div class="price-strip"><span>@name@</span><strong>@price_text@</strong></div>
+  </face>
+</basis>
+
+<basis core="callback" run="atclient" triggers="catalog.liveprice" method="handlePricesUpdated"></basis>
+<!-- Implement and test a client-safe, idempotent handlePricesUpdated function; do not issue unauthorized writes. -->
+<basis core="chart" run="atclient" datamembername="analytics.monthly" chartType="bar" x="month" y="amount" chartTitle="فروش ماهانه"></basis>
+<basis core="view" run="atclient" datamembername="content.faq" groupcol="questionId">
+  <layout><section class="panel"><h2>پرسش‌های متداول</h2>@child</section></layout>
+  <face level="1"><div class="faq-item"><strong>@question@</strong><div>@child</div></div></face>
+  <face level="2"><p>@answer@</p></face>
+</basis>
+<basis core="repeater" run="atclient" name="rec" datamembername="recommendations.items">
+  <div class="rec-row"><strong>[##rec.current.name##]</strong><span>[##rec.current.reason##]</span></div>
+</basis>
+<form name="ui.newsletter" bc-triggers="submit">
+  <input name="fullName" type="text" required />
+  <input name="email" type="email" required />
+  <button type="submit">ثبت در منبع فرم کلاینت (ارسال سرور هنوز تعریف نشده)</button>
+</form>
+<!-- Server validated POST, CSRF, permission and endpoint mapping are still REQUIRED -->
+<section class="panel"><h2>فرم مبتنی بر Schema</h2><button type="button" data-profile-submit disabled>ویرایش (پس از پیکربندی)</button></section>
+<basis core="schema" run="atclient" schemaUrl="__APPROVED_SCHEMA_URL__" displayMode="new" button="[data-profile-submit]" resultSourceId="profile.save.result" direction="rtl"></basis>
+<basis core="group" run="atclient"><section class="panel">گروه مستقل با Context کلاینت؛ ویجت‌های داخلی در مرحلهٔ اتصال اضافه می‌شوند.</section></basis>
+
+<!-- Client runtime installation and host config are project-specific.
+<script src="__BASISCORE_CLIENT_2_39_6_BUNDLE__.js"></script>
+<script>/* After setting host: $bc.run() according to installed library docs */</script>
+-->
+</body></html>

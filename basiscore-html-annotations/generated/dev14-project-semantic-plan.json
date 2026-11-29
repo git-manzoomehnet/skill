@@ -1,0 +1,127 @@
+{
+  "page": {
+    "content": "project",
+    "kind": "list",
+    "evidence": "project-list.bc.html",
+    "status": "review_required"
+  },
+  "regions": [
+    {
+      "index": 12,
+      "tag": "div",
+      "id": null,
+      "evidence": "breadcrumb z 10 absolute left 0 pl [10em]",
+      "content": "project",
+      "purpose": "category_breadcrumb",
+      "mediaKind": null,
+      "status": "review_required",
+      "missing": [],
+      "sourcePlan": {
+        "content": "project",
+        "purpose": "category_breadcrumb",
+        "originContent": "project",
+        "midContent": "project",
+        "candidateEndpoint": "basiscore/navcatid",
+        "parameterCandidates": {
+          "mid": null,
+          "sourcemid": null,
+          "format": null,
+          "parentid": null,
+          "lid": 1,
+          "usedforid": null,
+          "blgid": null
+        },
+        "documentedFields": [
+          "id",
+          "parentcatid",
+          "title",
+          "column1",
+          "column2",
+          "parentid",
+          "link"
+        ],
+        "parameterPlacement": {
+          "basis": [
+            "core",
+            "source",
+            "name",
+            "lid",
+            "mid"
+          ],
+          "member": [
+            "type",
+            "request",
+            "name",
+            "parentid"
+          ]
+        },
+        "status": "unresolved",
+        "missing": [
+          "runtime syntax confirmation",
+          "mid",
+          "parentid"
+        ],
+        "generationAllowed": false
+      }
+    },
+    {
+      "index": 22,
+      "tag": "div",
+      "id": null,
+      "evidence": "breadcrumb z 10 absolute left 0 pl [10em]",
+      "content": "project",
+      "purpose": "category_breadcrumb",
+      "mediaKind": null,
+      "status": "review_required",
+      "missing": [],
+      "sourcePlan": {
+        "content": "project",
+        "purpose": "category_breadcrumb",
+        "originContent": "project",
+        "midContent": "project",
+        "candidateEndpoint": "basiscore/navcatid",
+        "parameterCandidates": {
+          "mid": null,
+          "sourcemid": null,
+          "format": null,
+          "parentid": null,
+          "lid": 1,
+          "usedforid": null,
+          "blgid": null
+        },
+        "documentedFields": [
+          "id",
+          "parentcatid",
+          "title",
+          "column1",
+          "column2",
+          "parentid",
+          "link"
+        ],
+        "parameterPlacement": {
+          "basis": [
+            "core",
+            "source",
+            "name",
+            "lid",
+            "mid"
+          ],
+          "member": [
+            "type",
+            "request",
+            "name",
+            "parentid"
+          ]
+        },
+        "status": "unresolved",
+        "missing": [
+          "runtime syntax confirmation",
+          "mid",
+          "parentid"
+        ],
+        "generationAllowed": false
+      }
+    }
+  ],
+  "generationAllowed": false
+}

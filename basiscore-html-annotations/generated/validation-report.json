@@ -1,0 +1,149 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "catalog.hero: source catalog.hero NOT integrated",
+    "catalog.categories: source catalog.categories NOT integrated",
+    "catalog.grid: source catalog.products NOT integrated",
+    "catalog.price: source catalog.liveprice NOT integrated",
+    "catalog.refresh: source catalog.liveprice NOT integrated",
+    "dashboard.chart: source analytics.monthly NOT integrated",
+    "faq.questions: source content.faq NOT integrated",
+    "recommendations.list: source recommendations.items NOT integrated",
+    "content.newslist: source content.news NOT integrated",
+    "Source analytics.monthly: authenticated client API requires runtime auth/CORS checks",
+    "Source recommendations.items: authenticated client API requires runtime auth/CORS checks"
+  ],
+  "regions": {
+    "site.header": {
+      "target": "server",
+      "command": "call",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "catalog.hero": {
+      "target": "server",
+      "command": "print",
+      "source": "catalog.hero",
+      "faces": 1,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "catalog.categories": {
+      "target": "server",
+      "command": "tree",
+      "source": "catalog.categories",
+      "faces": 1,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "catalog.search": {
+      "target": "client",
+      "command": "input",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "annotated"
+    },
+    "catalog.sort": {
+      "target": "client",
+      "command": "select",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "annotated"
+    },
+    "catalog.grid": {
+      "target": "server",
+      "command": "print",
+      "source": "catalog.products",
+      "faces": 1,
+      "mocks": 11,
+      "status": "unresolved"
+    },
+    "catalog.price": {
+      "target": "client",
+      "command": "print",
+      "source": "catalog.liveprice",
+      "faces": 1,
+      "mocks": 1,
+      "status": "unresolved"
+    },
+    "catalog.refresh": {
+      "target": "client",
+      "command": "callback",
+      "source": "catalog.liveprice",
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "dashboard.chart": {
+      "target": "client",
+      "command": "chart",
+      "source": "analytics.monthly",
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "faq.questions": {
+      "target": "client",
+      "command": "view",
+      "source": "content.faq",
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "recommendations.list": {
+      "target": "client",
+      "command": "repeater",
+      "source": "recommendations.items",
+      "faces": 1,
+      "mocks": 1,
+      "status": "unresolved"
+    },
+    "newsletter.form": {
+      "target": "client",
+      "command": "form",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "profile.schema": {
+      "target": "client",
+      "command": "schema",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    },
+    "content.newslist": {
+      "target": "server",
+      "command": "list",
+      "source": "content.news",
+      "faces": 1,
+      "mocks": 1,
+      "status": "unresolved"
+    },
+    "local.settings": {
+      "target": "client",
+      "command": "group",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "annotated"
+    },
+    "site.footer": {
+      "target": "server",
+      "command": "call",
+      "source": null,
+      "faces": 0,
+      "mocks": 0,
+      "status": "unresolved"
+    }
+  },
+  "regionCount": 16,
+  "sourceCount": 8
+}
