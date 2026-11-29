@@ -1,0 +1,12 @@
+{
+  "command": "select",
+  "annotationAllowsChildren": false,
+  "server": {
+    "status": "unverified"
+  },
+  "client": {
+    "status": "unverified"
+  },
+  "conversionStatus": "unchanged_from_dev7",
+  "runtimeTested": false
+}

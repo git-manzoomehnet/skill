@@ -1,0 +1,83 @@
+{
+  "commands": {
+    "api": {
+      "allowsChildren": false,
+      "specification": "commands/api.json"
+    },
+    "call": {
+      "allowsChildren": true,
+      "specification": "commands/call.json"
+    },
+    "callback": {
+      "allowsChildren": false,
+      "specification": "commands/callback.json"
+    },
+    "chart": {
+      "allowsChildren": false,
+      "specification": "commands/chart.json"
+    },
+    "cookie": {
+      "allowsChildren": false,
+      "specification": "commands/cookie.json"
+    },
+    "dbsource": {
+      "allowsChildren": false,
+      "specification": "commands/dbsource.json"
+    },
+    "form": {
+      "allowsChildren": false,
+      "specification": "commands/form.json"
+    },
+    "group": {
+      "allowsChildren": true,
+      "specification": "commands/group.json"
+    },
+    "inlinesource": {
+      "allowsChildren": false,
+      "specification": "commands/inlinesource.json"
+    },
+    "input": {
+      "allowsChildren": false,
+      "specification": "commands/input.json"
+    },
+    "list": {
+      "allowsChildren": false,
+      "specification": "commands/list.json"
+    },
+    "print": {
+      "allowsChildren": false,
+      "specification": "commands/print.json"
+    },
+    "repeater": {
+      "allowsChildren": true,
+      "specification": "commands/repeater.json",
+      "childTargets": [
+        "server"
+      ]
+    },
+    "schema": {
+      "allowsChildren": false,
+      "specification": "commands/schema.json"
+    },
+    "schemalist": {
+      "allowsChildren": false,
+      "specification": "commands/schemalist.json"
+    },
+    "schemauploader": {
+      "allowsChildren": false,
+      "specification": "commands/schemauploader.json"
+    },
+    "select": {
+      "allowsChildren": false,
+      "specification": "commands/select.json"
+    },
+    "tree": {
+      "allowsChildren": false,
+      "specification": "commands/tree.json"
+    },
+    "view": {
+      "allowsChildren": false,
+      "specification": "commands/view.json"
+    }
+  }
+}

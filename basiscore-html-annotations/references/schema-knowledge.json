@@ -1,0 +1,1005 @@
+{
+  "1": {
+    "source": "Untitled-1(2).html",
+    "fields": [
+      {
+        "title": "عنوان",
+        "prpid": 7243,
+        "typeid": 150,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "مقدمه مقاله",
+        "prpid": 7244,
+        "typeid": 129,
+        "multi": false,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "عنوان فرعی",
+        "prpid": 7245,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "محتوا",
+        "prpid": 7246,
+        "typeid": 250,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "عنوان فرعی",
+            "options": []
+          },
+          {
+            "input": "textarea",
+            "caption": "مطلب فرعی",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "لینک",
+        "prpid": 7247,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "نویسنده",
+        "prpid": 7248,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ انتشار",
+        "prpid": 7249,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "سوالات متداول",
+        "prpid": 3088621,
+        "typeid": null,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          },
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "source": "Untitled-1(1).html",
+    "fields": [
+      {
+        "title": "عنوان",
+        "prpid": 9855,
+        "typeid": 150,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "نوع",
+        "prpid": 9856,
+        "typeid": 137,
+        "multi": false,
+        "parts": [
+          {
+            "input": "select",
+            "caption": "",
+            "options": [
+              {
+                "id": 12916,
+                "text": "شرکت سهامی عام"
+              },
+              {
+                "id": 12917,
+                "text": "شرکت سهامی خاص"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "موضوع فعالیت شرکت با مسئولیت محدود",
+        "prpid": 9857,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ ثبت",
+        "prpid": 9858,
+        "typeid": 135,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "مجوز",
+        "prpid": 9859,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "نام مالک",
+        "prpid": 9860,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "سرمایه",
+        "prpid": 9861,
+        "typeid": 131,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تعداد سهم",
+        "prpid": 9862,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تعداد سهام با نام",
+        "prpid": 9863,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تعداد سهام بی نام",
+        "prpid": 9864,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "ارزش هر سهم",
+        "prpid": 9865,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "نام سهام",
+        "prpid": 9866,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تعداد اعضای هیأت مدیره",
+        "prpid": 9867,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "هیأت مدیره",
+        "prpid": 9868,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "وب سایت",
+        "prpid": 76394,
+        "typeid": 243,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ آغاز سال مالی",
+        "prpid": 9869,
+        "typeid": 131,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شبکه های اجتماعی",
+        "prpid": 91456,
+        "typeid": 245,
+        "multi": true,
+        "parts": [
+          {
+            "input": "select",
+            "caption": "نام",
+            "options": [
+              {
+                "id": 167493,
+                "text": "اینستاگرام"
+              },
+              {
+                "id": 167494,
+                "text": "تلگرام"
+              },
+              {
+                "id": 167495,
+                "text": "توییتر"
+              },
+              {
+                "id": 167496,
+                "text": "لینکدین"
+              },
+              {
+                "id": 167497,
+                "text": "واتس اپ"
+              },
+              {
+                "id": 1150583,
+                "text": "یوتیوب"
+              },
+              {
+                "id": 1150584,
+                "text": "آپارات"
+              },
+              {
+                "id": 1150585,
+                "text": "ایتا"
+              },
+              {
+                "id": 1150586,
+                "text": "بله"
+              },
+              {
+                "id": 1150587,
+                "text": "روبیکا"
+              },
+              {
+                "id": 1150619,
+                "text": "فیس بوک"
+              }
+            ]
+          },
+          {
+            "input": "textarea",
+            "caption": "لینک",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ انتهای سال مالی",
+        "prpid": 9870,
+        "typeid": 131,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "سیستم موقعیت یابی جهانی",
+        "prpid": 91466,
+        "typeid": 246,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "x",
+            "options": []
+          },
+          {
+            "input": "textarea",
+            "caption": "Y",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تعداد کارمندان",
+        "prpid": 9871,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "فکس",
+        "prpid": 8399,
+        "typeid": 241,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تلفن",
+        "prpid": 7283,
+        "typeid": 240,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "آدرس",
+        "prpid": 9872,
+        "typeid": 244,
+        "multi": false,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "کد پستی",
+        "prpid": 9873,
+        "typeid": 130,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "ایمیل",
+        "prpid": 9874,
+        "typeid": 242,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "توضیحات",
+        "prpid": 9875,
+        "typeid": 129,
+        "multi": false,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شماره ثبت",
+        "prpid": 96428,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شناسه ملی",
+        "prpid": 90527,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "کد اقتصادی",
+        "prpid": 90528,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شهرستان",
+        "prpid": 96417,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "ساعت کاری",
+        "prpid": 3087380,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "socialEnglish": [
+      "Instagram",
+      "Telegram",
+      "Twitter",
+      "linkedin",
+      "WhatsApp",
+      "Youtube",
+      "aparat",
+      "eitaa",
+      "bale",
+      "rubika",
+      "Facebook"
+    ]
+  },
+  "10": {
+    "source": "Untitled-2.html",
+    "fields": [
+      {
+        "title": "عنوان",
+        "prpid": 8138,
+        "typeid": 150,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "آدرس",
+        "prpid": 8139,
+        "typeid": 244,
+        "multi": false,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تلفن",
+        "prpid": 8140,
+        "typeid": 240,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "ایمیل",
+        "prpid": 8141,
+        "typeid": 128,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "مختصات جغرافیایی",
+        "prpid": 36529,
+        "typeid": 250,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "طول جغرافیایی",
+            "options": []
+          },
+          {
+            "input": "textarea",
+            "caption": "عرض جغرافیایی",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "توضیحات",
+        "prpid": 8142,
+        "typeid": 144,
+        "multi": true,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "فکس",
+        "prpid": 3087364,
+        "typeid": 241,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "کدپستی",
+        "prpid": 3087473,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "ساعت کاری",
+        "prpid": 3087482,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شبکه های اجتماعی",
+        "prpid": 3087483,
+        "typeid": 245,
+        "multi": true,
+        "parts": [
+          {
+            "input": "select",
+            "caption": "نام",
+            "options": [
+              {
+                "id": 1150649,
+                "text": "اینستاگرام"
+              },
+              {
+                "id": 1150650,
+                "text": "تلگرام"
+              },
+              {
+                "id": 1150651,
+                "text": "لینکدین"
+              },
+              {
+                "id": 1150652,
+                "text": "واتس اپ"
+              },
+              {
+                "id": 1150653,
+                "text": "یوتیوب"
+              },
+              {
+                "id": 1150654,
+                "text": "آپارات"
+              },
+              {
+                "id": 1150655,
+                "text": "ایتا"
+              },
+              {
+                "id": 1150656,
+                "text": "بله"
+              },
+              {
+                "id": 1150657,
+                "text": "روبیکا"
+              },
+              {
+                "id": 1150658,
+                "text": "فیس بوک"
+              }
+            ]
+          },
+          {
+            "input": "textarea",
+            "caption": "لینک",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "پرسنل",
+        "prpid": 10000684,
+        "typeid": null,
+        "multi": false,
+        "parts": [
+          {
+            "input": "reference",
+            "caption": "",
+            "options": []
+          }
+        ]
+      }
+    ]
+  },
+  "11": {
+    "source": "Untitled-1(3).html",
+    "fields": [
+      {
+        "title": "عنوان",
+        "prpid": 2731,
+        "typeid": 150,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "لقب",
+        "prpid": 2732,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ تولد خورشیدی",
+        "prpid": 2733,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ تولد میلادی",
+        "prpid": 2734,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ وفات خورشیدی",
+        "prpid": 2735,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تاریخ وفات میلادی",
+        "prpid": 2736,
+        "typeid": 128,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شهر",
+        "prpid": 2737,
+        "typeid": 199,
+        "multi": false,
+        "parts": [
+          {
+            "input": "autocomplete",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "توضیحات",
+        "prpid": 2739,
+        "typeid": 144,
+        "multi": true,
+        "parts": [
+          {
+            "input": "textarea",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "تحصیلات",
+        "prpid": 2740,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "جوایز",
+        "prpid": 2743,
+        "typeid": 132,
+        "multi": true,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "شبکه های اجتماعی",
+        "prpid": 91096,
+        "typeid": 245,
+        "multi": true,
+        "parts": [
+          {
+            "input": "select",
+            "caption": "لینک",
+            "options": [
+              {
+                "id": 167184,
+                "text": "اینستاگرام"
+              },
+              {
+                "id": 167185,
+                "text": "تلگرام"
+              },
+              {
+                "id": 167186,
+                "text": "توییتر"
+              },
+              {
+                "id": 167187,
+                "text": "لینکدین"
+              },
+              {
+                "id": 167188,
+                "text": "واتس اپ"
+              }
+            ]
+          },
+          {
+            "input": "textarea",
+            "caption": "نام",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "URI",
+        "prpid": 3086738,
+        "typeid": 278,
+        "multi": false,
+        "parts": [
+          {
+            "input": "text",
+            "caption": "",
+            "options": []
+          }
+        ]
+      },
+      {
+        "title": "کشور",
+        "prpid": 10000020,
+        "typeid": null,
+        "multi": false,
+        "parts": [
+          {
+            "input": "reference",
+            "caption": "",
+            "options": []
+          }
+        ]
+      }
+    ]
+  }
+}

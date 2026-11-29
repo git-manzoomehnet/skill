@@ -1,0 +1,22 @@
+{
+  "command": "inlinesource",
+  "annotationAllowsChildren": false,
+  "server": {
+    "status": "documented",
+    "source": "https://academy.basiscore.com/fa/\u062f\u0633\u062a\u0648\u0631\u0627\u062a-\u062f\u0627\u062f\u0647/inlineSource",
+    "requiredAttributes": [
+      "core",
+      "name"
+    ],
+    "memberRequiredAttributes": [
+      "name"
+    ],
+    "rowRule": "first row declares all columns; subsequent rows may omit columns",
+    "face": null
+  },
+  "client": {
+    "status": "unverified"
+  },
+  "conversionStatus": "unchanged_from_dev7",
+  "runtimeTested": false
+}

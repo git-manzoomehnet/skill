@@ -1,0 +1,24 @@
+{
+  "command": "repeater",
+  "annotationAllowsChildren": true,
+  "server": {
+    "status": "documented",
+    "source": "https://academy.basiscore.com/fa/\u062f\u0633\u062a\u0648\u0631\u0627\u062a-\u067e\u06cc\u0634\u0631\u0641\u062a\u0647/repeater",
+    "requiredAttributes": [
+      "core",
+      "name",
+      "datamembername"
+    ],
+    "runtimeAllowsCommands": true,
+    "face": null,
+    "fieldSyntax": "[##name.current.field##]"
+  },
+  "client": {
+    "status": "unverified"
+  },
+  "conversionStatus": "unchanged_from_dev7",
+  "runtimeTested": false,
+  "annotationChildTargets": [
+    "server"
+  ]
+}

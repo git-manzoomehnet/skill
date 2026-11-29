@@ -1,0 +1,20 @@
+{
+  "command": "call",
+  "annotationAllowsChildren": true,
+  "server": {
+    "status": "documented",
+    "source": "https://academy.basiscore.com/fa/\u062f\u0633\u062a\u0648\u0631\u0627\u062a-\u0641\u0631\u0627\u062e\u0648\u0627\u0646\u06cc/call",
+    "requiredAttributes": [
+      "core",
+      "file"
+    ],
+    "face": null,
+    "runtimeAllowsCommands": false,
+    "includeContainsCommands": true
+  },
+  "client": {
+    "status": "unverified"
+  },
+  "conversionStatus": "unchanged_from_dev7",
+  "runtimeTested": false
+}

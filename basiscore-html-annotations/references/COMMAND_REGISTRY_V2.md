@@ -1,0 +1,2 @@
+# Command registry V2 — dev.9
+All nine server command pages documented at registry level. Client and endpoint contracts remain pending. Owner approved server repeater nesting; group server target accepted. Server repeater uses scopeName and a body, not a face. The converter still rejects repeater explicitly pending scope-aware conversion; legacy placeholder and face migration is pending. No compiler test.

@@ -1,0 +1,43 @@
+{
+  "command": "list",
+  "annotationAllowsChildren": false,
+  "server": {
+    "status": "documented",
+    "source": "https://academy.basiscore.com/fa/دستورات-چاپی/list",
+    "requiredAttributes": [
+      "core",
+      "datamembername"
+    ],
+    "face": {
+      "min": 1,
+      "max": null,
+      "attributes": [
+        "filter",
+        "rowtype"
+      ],
+      "selection": "first_match",
+      "fallback": "last_within_level",
+      "rowtypeValues": [
+        "odd",
+        "even"
+      ]
+    },
+    "optionalTags": [
+      "layout",
+      "elayout",
+      "divider",
+      "incomplete"
+    ],
+    "fieldSyntax": "@field",
+    "childToken": "@child",
+    "dividerRequiredAttributes": [
+      "rowcount"
+    ]
+  },
+  "client": {
+    "status": "located_not_reviewed",
+    "source": "https://academy.basiscore.com/fa/دستورات-چاپی/list(Client)"
+  },
+  "conversionStatus": "unchanged_from_dev7",
+  "runtimeTested": false
+}

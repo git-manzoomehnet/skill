@@ -1,0 +1,574 @@
+[
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-فراخوانی/call",
+    "status": "access_failed"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-داده/inlineSource",
+    "status": "access_failed"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-داده/dbSource",
+    "status": "access_failed"
+  },
+  {
+    "url": "https://academy.basiscore.com/دستورات-چاپی",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-چاپی/view",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-چاپی/tree",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-چاپی/list",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-چاپی/print",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-پیشرفته/repeater",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/دستورات-پیشرفته/group",
+    "status": "documented"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/پیش-نیازها",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/معرفی-اولیه",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/syntax-دستورات",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/اولین-کد",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/setting",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/$bc",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/setSource",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/api",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/websocket",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/callback",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/contents/codeBlock",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/bc-triggers",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/triggers",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/OnRendering",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/OnRendered",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/options",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/OnProcessing",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/OnProcessed",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/preview",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/if",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/client/attributes/Fieldها",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/انبار-داده",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/ownerview",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/navigationcat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/json-ld",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/view",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/schema",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/rdfa",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/navcatid",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/list",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/seo-product",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/calendar",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/seo-cat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/filter",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/form",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/cat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/schemagroup",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/objectcategories",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/bankrecord",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/inventoryjson",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listcountry",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listcity",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/list",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/countInv",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listminmaxprice",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listminmaxmarketprice",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/stock",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factordiscountcode",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/usediscountcode",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/createddiscountcode",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorspm",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/productid",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/addresssave",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listarea",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listnh",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/tellsave",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listuserstell",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/telldelete",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/telledit",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listusersadd",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendlist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/paylist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorinfosabt",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/add-to-basket",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factortempinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/order",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sabtuser",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/customerhesab",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/ownerhesab",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sabtdoc",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/finish",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/userfactors",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/payinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorsstatuslist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/departmentlist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorconfiguration",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/ViewFactorConfiguration",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendtimelist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/rate",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listlikeuser",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listcommentcount",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listcomment",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listavgrate",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listlike",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listavgrateall",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/likesave",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/commentview",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/avgrate",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/userrate",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/comment",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/انبار-داده/trust-login/Confirm",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userid",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/smsConfirmRepeat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/saveinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/register",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/smsregister",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userinfo",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/usersinformation",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/logout",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passwordchangerecovery",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/login",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passwordchange",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passRecovery",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/ConfirmRepeat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/information",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/captcha",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userscat",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userfavoritelist",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/favoritedelete",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/انبار-داده/media/else-list",
+    "status": "pending"
+  },
+  {
+    "url": "https://academy.basiscore.com/وب-سرویس",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/زرین-پال",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/آسان-پرداخت",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/سامان",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/پاسارگاد",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/سپه",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/بانک/ملت",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/پیامک/رهیاب-پیام-گستران",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/پیامک/ملی-پیامک",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/وب-سرویس/پیامک/SMS-1000",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/ماژول",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/پنل-کاربری",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/قوانین-فروش",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/بستن-فاکتور-و-حسابداری",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/تکمیل-فرآیند-سفارش",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/سبد-خرید",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/eShop/انبارداری",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/ticketing",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/trust-login",
+    "status": "excluded"
+  },
+  {
+    "url": "https://academy.basiscore.com/fa/ماژول/shoppingFly",
+    "status": "excluded"
+  }
+]

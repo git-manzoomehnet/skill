@@ -1,0 +1,1662 @@
+{
+  "version": 4,
+  "endpoints": {
+    "basiscore/ownerview": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/ownerview",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "usedforid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [],
+          "fixed": {
+            "request": "ownerview",
+            "type": "view"
+          }
+        }
+      },
+      "fields": [
+        "valueID",
+        "mid",
+        "groupid",
+        "prpid",
+        "usedforid",
+        "RUsedForID",
+        "Rmid",
+        "Rhref",
+        "typeid",
+        "multi",
+        "ord",
+        "vocabulary",
+        "link",
+        "question",
+        "answer",
+        "number",
+        "Float",
+        "text",
+        "largetext"
+      ],
+      "memberType": "view",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "usedforid"
+        ],
+        "member": [
+          "request",
+          "type",
+          "name"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "view",
+      "parameterSemantics": {
+        "basis": {
+          "core": {
+            "description": "",
+            "documentedExample": "dbsource"
+          },
+          "source": {
+            "description": "",
+            "documentedExample": "basiscore"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "basisName"
+          },
+          "lid": {
+            "description": "آی دی مشخص کننده زبان 1:فارسی، 2: انگلیسی، 3: عربی، 4: فرانسه، 5: آلمانی، 6: اسپانیایی، 7: روسی، 8: چینی، 9: ترکی، 10: گرجی، 11: ارمنی، 12: آذری، 13: اندونزیایی، 14: تایلندی، 15: اردو، 16: هندی‎",
+            "documentedExample": "1"
+          },
+          "usedforid": {
+            "description": "آی دی شیء",
+            "documentedExample": "100005"
+          }
+        },
+        "member": {
+          "request": {
+            "description": "",
+            "documentedExample": "ownerview"
+          },
+          "type": {
+            "description": "",
+            "documentedExample": "view"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "memberName"
+          }
+        }
+      },
+      "evidenceFile": "Pasted markdown (6).md"
+    },
+    "basiscore/navigationcat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/navigationcat",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "mid",
+            "usedforid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [],
+          "fixed": {
+            "request": "navigationcat",
+            "type": "tree"
+          }
+        }
+      },
+      "fields": [
+        "catid",
+        "parentcatid",
+        "countid",
+        "title",
+        "column1",
+        "column2",
+        "parentid",
+        "ownerid",
+        "link"
+      ],
+      "memberType": "tree",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "mid",
+          "usedforid"
+        ],
+        "member": [
+          "request",
+          "type",
+          "name"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "tree",
+      "parameterSemantics": {
+        "basis": {
+          "core": {
+            "description": "",
+            "documentedExample": "dbsource"
+          },
+          "source": {
+            "description": "",
+            "documentedExample": "basiscore"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "basisName"
+          },
+          "lid": {
+            "description": "آی دی مشخص کننده زبان 1:فارسی، 2: انگلیسی، 3: عربی، 4: فرانسه، 5: آلمانی، 6: اسپانیایی، 7: روسی، 8: چینی، 9: ترکی، 10: گرجی، 11: ارمنی، 12: آذری، 13: اندونزیایی، 14: تایلندی، 15: اردو، 16: هندی‎",
+            "documentedExample": "1"
+          },
+          "mid": {
+            "description": "آی دی مشخص کننده نوع شیء 1:اخبار و مقالات، 2: رویدادها، 5: شرکت، 10: اماکن، 11: اشخاص، 19: خدمات، 20: محصولات‎",
+            "documentedExample": "20"
+          },
+          "usedforid": {
+            "description": "آی دی شیء",
+            "documentedExample": "100005"
+          }
+        },
+        "member": {
+          "request": {
+            "description": "",
+            "documentedExample": "navigationcat"
+          },
+          "type": {
+            "description": "",
+            "documentedExample": "tree"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "memberName"
+          }
+        }
+      },
+      "evidenceFile": "Pasted markdown (5).md"
+    },
+    "basiscore/json-ld": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/json-ld",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/view": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/view",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "mid",
+            "usedforid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [],
+          "fixed": {
+            "type": "view"
+          },
+          "requestValueVerified": false
+        }
+      },
+      "fields": [
+        "valueid",
+        "mid",
+        "groupid",
+        "prpid",
+        "usedforid",
+        "RUsedForID",
+        "Rumid",
+        "Rhref",
+        "TypeID",
+        "multi",
+        "Ord",
+        "vocabulary",
+        "vlink",
+        "Question",
+        "Answer",
+        "number",
+        "Float",
+        "text",
+        "largetext"
+      ],
+      "memberType": "view",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "mid",
+          "usedforid"
+        ],
+        "member": [
+          "type",
+          "name",
+          "request"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "view",
+      "parameterSemantics": {
+        "basis": {
+          "core": {
+            "description": "",
+            "documentedExample": "dbsource"
+          },
+          "source": {
+            "description": "",
+            "documentedExample": "basiscore"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "basisName"
+          },
+          "lid": {
+            "description": "آی دی مشخص کننده زبان 1:فارسی، 2: انگلیسی، 3: عربی، 4: فرانسه، 5: آلمانی، 6: اسپانیایی، 7: روسی، 8: چینی، 9: ترکی، 10: گرجی، 11: ارمنی، 12: آذری، 13: اندونزیایی، 14: تایلندی، 15: اردو، 16: هندی‎",
+            "documentedExample": "1"
+          },
+          "mid": {
+            "description": "آی دی مشخص کننده نوع شیء 1:اخبار و مقالات، 2: رویدادها، 5: شرکت، 10: اماکن، 11: اشخاص، 19: خدمات، 20: محصولات‎",
+            "documentedExample": "20"
+          },
+          "usedforid": {
+            "description": "آی دی شیء",
+            "documentedExample": "100005"
+          }
+        },
+        "member": {
+          "request": {
+            "description": "",
+            "documentedExample": ""
+          },
+          "type": {
+            "description": "",
+            "documentedExample": "view"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "memberName"
+          }
+        }
+      },
+      "evidenceFile": "Pasted markdown (3).md"
+    },
+    "basiscore/schema": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/schema",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/rdfa": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/rdfa",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/navcatid": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/navcatid",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          },
+          "required": [
+            "name",
+            "lid",
+            "mid"
+          ],
+          "optional": []
+        },
+        "member": {
+          "fixed": {
+            "type": "tree",
+            "request": "navcatid"
+          },
+          "required": [
+            "name",
+            "parentid"
+          ],
+          "optional": []
+        }
+      },
+      "fields": [
+        "id",
+        "parentcatid",
+        "title",
+        "column1",
+        "column2",
+        "parentid",
+        "link"
+      ],
+      "memberType": "tree",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "mid"
+        ],
+        "member": [
+          "type",
+          "request",
+          "name",
+          "parentid"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "tree",
+      "evidenceFile": "User pasted Academy HTML (media and navcatid)",
+      "parameterSemantics": {
+        "member": {
+          "parentid": {
+            "description": "Category path to selected parent; marked required; documentation also describes empty value returning all categories"
+          }
+        }
+      }
+    },
+    "basiscore/list": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/list",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "mid"
+          ],
+          "optional": [
+            "imagenotnull",
+            "catid",
+            "brandid",
+            "ownerid",
+            "usedforid",
+            "important"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [
+            "perpage",
+            "pageno",
+            "size",
+            "seofinder",
+            "schemaid",
+            "typeid",
+            "propertyid",
+            "order",
+            "parentid",
+            "blgid"
+          ],
+          "fixed": {
+            "type": "list"
+          },
+          "requestValueVerified": false
+        }
+      },
+      "fields": [
+        "id",
+        "schemaid",
+        "lid",
+        "mid",
+        "general",
+        "ord",
+        "date",
+        "edate",
+        "cdate",
+        "ownerid",
+        "name",
+        "title",
+        "image",
+        "link",
+        "seo"
+      ],
+      "memberType": "list",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "mid",
+          "imagenotnull",
+          "catid",
+          "brandid",
+          "ownerid",
+          "usedforid",
+          "important"
+        ],
+        "member": [
+          "type",
+          "name",
+          "perpage",
+          "pageno",
+          "size",
+          "seofinder",
+          "schemaid",
+          "typeid",
+          "propertyid",
+          "order",
+          "parentid",
+          "blgid",
+          "request"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "list",
+      "conditionalFields": {
+        "size": "zero-padded width X height + prp (documented example 00020X00030prp)",
+        "typeid": "type_<id>",
+        "propertyid": "prp_<id>",
+        "important": "project-defined columns"
+      },
+      "parameterSemantics": {
+        "basis": {
+          "core": {
+            "description": "",
+            "documentedExample": "dbsource"
+          },
+          "source": {
+            "description": "",
+            "documentedExample": "basiscore"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "basisName"
+          },
+          "lid": {
+            "description": "آی دی مشخص کننده زبان 1:فارسی، 2: انگلیسی، 3: عربی، 4: فرانسه، 5: آلمانی، 6: اسپانیایی، 7: روسی، 8: چینی، 9: ترکی، 10: گرجی، 11: ارمنی، 12: آذری، 13: اندونزیایی، 14: تایلندی، 15: اردو، 16: هندی‎",
+            "documentedExample": "1"
+          },
+          "mid": {
+            "description": "آی دی مشخص کننده نوع شیء 1:اخبار و مقالات، 2: رویدادها، 5: شرکت، 10: اماکن، 11: اشخاص، 19: خدمات، 20: محصولات‎",
+            "documentedExample": "20"
+          },
+          "imagenotnull": {
+            "description": "در صورتی که مقدار این فیلد برابر با true باشد، لیست آبجکت هایی برگردانده میشوند که فیلد تصویر آنها برابر null نباشد و یا به عبارت دیگر تصویر داشته باشند.",
+            "documentedExample": "TRUE"
+          },
+          "catid": {
+            "description": "(درصورتی که در این فیلد آی دی دسته بندی را وارد کنیم، میتونیم لیست آبجکت های مربوط به آن دسته بندی را در خروجی داشته باشیم)",
+            "documentedExample": "1003"
+          },
+          "brandid": {
+            "description": "(درصورتی که در این فیلد آی دی برند را وارد کنیم، میتونیم لیست آبجکت های مربوط به آن برند را در خروجی داشته باشیم)",
+            "documentedExample": "157"
+          },
+          "ownerid": {
+            "description": "(درصورتی که این فیلد آی دی شرکت را وارد کنیم، میتونیم لیست آبجکت های مربوط به آن شرکت را در خروجی داشته باشیم)",
+            "documentedExample": "4"
+          },
+          "usedforid": {
+            "description": "(درصورتی که این فیلد به تنهایی مقدار داشته باشه، لیست خروجی فقط اطلاعات مربوط به همان آبجکت رو نمایش میده که کارایی چندانی نداره، اما اگر به همراه آن فیلد blgid در تگ member نیز مقداردهی شده باشه، میتونیم لیست آبجکت های مرتبط با آبجکت مورد نظر رو در خروجی داشته باشیم.)",
+            "documentedExample": "100004"
+          },
+          "important": {
+            "description": "در صورتی که مقدار این فیلد برابر با true باشد، مشخصه هایی که به صورت important تعریف شده باشند نیز به صورت جداگانه و هریک در ستون های جدا در خروجی نمایش داده میشوند.",
+            "documentedExample": "TRUE"
+          }
+        },
+        "member": {
+          "request": {
+            "description": "",
+            "documentedExample": ""
+          },
+          "type": {
+            "description": "",
+            "documentedExample": "list"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "memberName"
+          },
+          "perpage": {
+            "description": "تعداد شیء قابل نمایش در یک صفحه",
+            "documentedExample": "2"
+          },
+          "pageno": {
+            "description": "شماره صفحه",
+            "documentedExample": "1"
+          },
+          "size": {
+            "description": "مثال: اگر مقدار 20x30 در این فیلد وارد کنیم، ستونی با عنوان 00020X00030prpبه لیست خروجی اضافه میشه که تصویر لیست در سایز وارد شده هست",
+            "documentedExample": "300x500"
+          },
+          "seofinder": {
+            "description": "با مقدار دادن به این فیلد میتونیم لیست آبجکت های مربوط به یک یا چند اسکمای خاص رو در خروجی داشته باشیم. مثال: schemaid=(122,165)",
+            "documentedExample": "TRUE",
+            "ambiguity": "Description duplicates schemaid; do not infer SEO behavior."
+          },
+          "schemaid": {
+            "description": "با مقدار دادن به این فیلد میتونیم لیست آبجکت های مربوط به یک یا چند اسکمای خاص رو در خروجی داشته باشیم. مثال:(122,165)",
+            "documentedExample": "1514"
+          },
+          "typeid": {
+            "description": "(با مقدار دادن به این فیلد میتونیم ، علاوه بر اطلاعات هر آبجکت، مقدار ثبت شده برای مشخصه های تعیین شده رو در فیلدی جداگانه داشته باشیم. مثال: typeid=(144,150)، در خروجی دو ستون با نام های type_150 و type_144 نیز داشته باشیم.)",
+            "documentedExample": "163,144"
+          },
+          "propertyid": {
+            "description": "(با مقدار دادن به این فیلد میتونیم، علاوه بر اطلاعات هر آبجکت، مقدار ثبت شده برای مشخصه های تعیین شده رو در فیلدی جداگانه داشته باشیم. مثال: propertyid=(7243,7244)، در خروجی دو ستون با نام های prp_7243 و prp_7244 نیز داشته باشیم.)",
+            "documentedExample": "15737,15738"
+          },
+          "order": {
+            "description": "مثال: order:(id desc). در مثال ذکر شده مقدار اولیه (id) نام ستونیست که میخواهیم لیست مورد نظر براساس آن مرتب بشه و مقدار ثانویه (desc) برابر با تعیین نحوه مرتب سازی هست. مقدار ثانویه میتونه یکی از مقادیر desc (مرتب سازی از بیشتر به کمتر) و یا asc (مرتب سازی از کمتر به بیشتر) باشه.",
+            "documentedExample": "id desc"
+          },
+          "parentid": {
+            "description": "اگر این فیلد مقدار داشته باشد، میتونیم لیست محصولاتی رو در خروجی داشته باشیم که اطلاعات آنها از روی محصول شرکت برند کمپانی خوانده میشود (در این حالت آی دی نوع آبجکت باید 20 باشد که به معنی محصول هست)",
+            "documentedExample": "100003"
+          },
+          "blgid": {
+            "description": "آی دی مرتبط (اگر این فیلد مقدار داشته باشد، لیست مرتبط های مربوط به یک آبجکت را خواهیم داشت) 18: محصول مرتبط به محصول، 218: مقاله مرتبط به محصول، 1527: خدمات مرتبط به محصول، 225: اماکن مرتبط به محصول، 228: اشخاص مرتبط به محصول، 2494: رویداد مرتبط به محصول، 222: مقاله مرتبط به مقاله، 221: محصول مرتبط به مقاله، 224: اماکن مرتبط به مقاله، 229: اشخاص مرتبط به مقاله، 1611: خدمات مرتبط به مقاله، 2495: رویداد مرتبط به مقاله، 631: مقاله مرتبط به خدمات، 630: محصول مرتبط به خدمات، 629: خدمات مرتبط به خدمات، 632: اماکن مرتبط به خدمات، 633: اشخاص مرتبط به خدمات، 2496: رویداد مرتبط به خدمات، 219 : مقاله مرتبط به اماکن، 1529: خدمات مرتبط به اماکن، 216: محصول مرتبط به امکان، 2498: رویداد مرتبط به اماکن، 230: اشخاص مرتبط به اماکن، 223: اماکن مرتبط به اماکن، 220: مقاله مرتبط به اشخاص، 1530: خدمات مرتبط به اشخاص، 217: محصول مرتبط به اشخاص، 2497: رویداد مرتبط به اشخاص، 226: اماکن مرتبط به اشخاص، 227: اشخاص مرتبط به اشخاص، 416: مقاله مرتبط به رویداد، 415: محصول مرتبط به رویداد، 417: اماکن مرتبط به رویداد، 418: اشخاص مرتبط به رویداد، 419: رویداد مرتبط به رویداد",
+            "documentedExample": "0"
+          }
+        }
+      },
+      "evidenceFile": "Pasted text(20261126-151249).txt"
+    },
+    "basiscore/seo-product": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/seo-product",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/calendar": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/calendar",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/seo-cat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/seo-cat",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/filter": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/filter",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/form": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/form",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/cat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/cat",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "mid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name",
+            "parentid"
+          ],
+          "optional": [],
+          "fixed": {
+            "request": "cat",
+            "type": "tree"
+          }
+        }
+      },
+      "fields": [
+        "catid",
+        "countid",
+        "title",
+        "lid",
+        "mid",
+        "parentid",
+        "image",
+        "ord",
+        "URLtitle",
+        "URLdescription",
+        "link",
+        "enable"
+      ],
+      "memberType": "tree",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "mid"
+        ],
+        "member": [
+          "request",
+          "type",
+          "name",
+          "parentid"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "tree",
+      "parameterSemantics": {
+        "basis": {
+          "core": {
+            "description": "",
+            "documentedExample": "dbsource"
+          },
+          "source": {
+            "description": "",
+            "documentedExample": "basiscore"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "basisName"
+          },
+          "lid": {
+            "description": "آی دی مشخص کننده زبان 1:فارسی، 2: انگلیسی، 3: عربی، 4: فرانسه، 5: آلمانی، 6: اسپانیایی، 7: روسی، 8: چینی، 9: ترکی، 10: گرجی، 11: ارمنی، 12: آذری، 13: اندونزیایی، 14: تایلندی، 15: اردو، 16: هندی‎",
+            "documentedExample": "1"
+          },
+          "mid": {
+            "description": "آی دی مشخص کننده نوع شیء 1:اخبار و مقالات، 2: رویدادها، 5: شرکت، 10: اماکن، 11: اشخاص، 19: خدمات، 20: محصولات‎",
+            "documentedExample": "20"
+          }
+        },
+        "member": {
+          "request": {
+            "description": "",
+            "documentedExample": "cat"
+          },
+          "type": {
+            "description": "",
+            "documentedExample": "tree"
+          },
+          "name": {
+            "description": "نام دلخواه شما",
+            "documentedExample": "memberName"
+          },
+          "parentid": {
+            "description": "آیدی والد",
+            "documentedExample": "1000"
+          }
+        }
+      },
+      "evidenceFile": "Pasted markdown (4).md"
+    },
+    "basiscore/schemagroup": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/schemagroup",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "basiscore/objectcategories": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/objectcategories",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/bankrecord": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/bankrecord",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/inventoryjson": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/inventoryjson",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listcountry": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listcountry",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listcity": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listcity",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/list": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/list",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/countInv": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/countInv",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listminmaxprice": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listminmaxprice",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listminmaxmarketprice": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listminmaxmarketprice",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/stock": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/stock",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factordiscountcode": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factordiscountcode",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/usediscountcode": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/usediscountcode",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/createddiscountcode": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/createddiscountcode",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factorspm": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorspm",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/productid": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/productid",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/addresssave": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/addresssave",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listarea": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listarea",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listnh": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listnh",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/tellsave": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/tellsave",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listuserstell": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listuserstell",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/telldelete": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/telldelete",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/telledit": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/telledit",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/listusersadd": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/listusersadd",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/sendlist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendlist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/paylist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/paylist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factorinfosabt": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorinfosabt",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/add-to-basket": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/add-to-basket",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factortempinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factortempinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factorinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/order": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/order",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/sabtuser": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sabtuser",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/customerhesab": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/customerhesab",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/ownerhesab": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/ownerhesab",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/sabtdoc": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sabtdoc",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/finish": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/finish",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/userfactors": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/userfactors",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/sendinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/payinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/payinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factorsstatuslist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorsstatuslist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/departmentlist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/departmentlist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/factorconfiguration": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/factorconfiguration",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/ViewFactorConfiguration": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/ViewFactorConfiguration",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "accounting/sendtimelist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/accounting/sendtimelist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/rate": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/rate",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listlikeuser": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listlikeuser",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listcommentcount": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listcommentcount",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listcomment": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listcomment",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listavgrate": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listavgrate",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listlike": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listlike",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/listavgrateall": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listavgrateall",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/likesave": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/likesave",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/commentview": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/commentview",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/avgrate": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/avgrate",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/userrate": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/userrate",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "userbehavior/comment": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/comment",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/Confirm": {
+      "url": "https://academy.basiscore.com/انبار-داده/trust-login/Confirm",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/userid": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userid",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/smsConfirmRepeat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/smsConfirmRepeat",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/saveinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/saveinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/register": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/register",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/smsregister": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/smsregister",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/userinfo": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userinfo",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/usersinformation": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/usersinformation",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/logout": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/logout",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/passwordchangerecovery": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passwordchangerecovery",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/login": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/login",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/passwordchange": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passwordchange",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/passRecovery": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/passRecovery",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/ConfirmRepeat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/ConfirmRepeat",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/information": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/information",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/captcha": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/captcha",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/userscat": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userscat",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/userfavoritelist": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/userfavoritelist",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "trust-login/favoritedelete": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/trust-login/favoritedelete",
+      "status": "pending",
+      "parameters": null,
+      "fields": null,
+      "memberType": null,
+      "parameterPlacement": null,
+      "runtimeTested": false
+    },
+    "media/else-list": {
+      "url": "https://academy.basiscore.com/fa/انبار-داده/media/else-list",
+      "status": "documented_partial",
+      "parameters": {
+        "basis": {
+          "fixed": {
+            "core": "dbsource",
+            "source": "media"
+          },
+          "required": [
+            "name",
+            "lid",
+            "sourcemid",
+            "usedforid"
+          ],
+          "optional": []
+        },
+        "member": {
+          "fixed": {
+            "type": "list"
+          },
+          "required": [
+            "name"
+          ],
+          "optional": [
+            "perpage",
+            "pageno",
+            "size",
+            "format",
+            "link"
+          ],
+          "requestValueVerified": false
+        }
+      },
+      "fields": [
+        "Table1id",
+        "Table2id",
+        "ord",
+        "largeIMG",
+        "SmallIMG",
+        "Extention",
+        "Formatname",
+        "Format",
+        "Name",
+        "Description",
+        "Lastupdate",
+        "link"
+      ],
+      "memberType": "list",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "sourcemid",
+          "usedforid"
+        ],
+        "member": [
+          "type",
+          "name",
+          "perpage",
+          "pageno",
+          "size",
+          "format",
+          "link",
+          "request"
+        ]
+      },
+      "runtimeTested": false,
+      "outputShape": "list",
+      "evidenceFile": "User pasted Academy HTML (media and navcatid)",
+      "parameterSemantics": {
+        "basis": {
+          "sourcemid": {
+            "documentedValues": [
+              "product",
+              "article"
+            ]
+          },
+          "usedforid": {
+            "description": "Object IDs; comma-separated example 100001,100002"
+          }
+        },
+        "member": {
+          "format": {
+            "values": {
+              "4": "image",
+              "3": "video",
+              "pdf": "PDF file"
+            },
+            "warning": "PDF does not identify catalog vs datasheet"
+          },
+          "size": {
+            "description": "Adds sized image column"
+          },
+          "link": {
+            "description": "Fallback page when no SEO URL"
+          },
+          "perpage": {
+            "description": "Page size"
+          },
+          "pageno": {
+            "description": "Page number"
+          }
+        }
+      },
+      "conditionalFields": {
+        "size": "00020X00030prp for 20x30"
+      }
+    }
+  },
+  "midMappings": {
+    "article": 1,
+    "news": 1,
+    "event": 2,
+    "company": 5,
+    "place": 10,
+    "person": 11,
+    "service": 19,
+    "product": 20,
+    "project": 19,
+    "blog": 1
+  },
+  "midEvidence": "basiscore/list academy documentation",
+  "lidMappings": {
+    "fa": 1,
+    "en": 2,
+    "ar": 3,
+    "fr": 4,
+    "de": 5,
+    "es": 6,
+    "ru": 7,
+    "zh": 8,
+    "tr": 9,
+    "ka": 10,
+    "hy": 11,
+    "az": 12,
+    "id": 13,
+    "th": 14,
+    "ur": 15,
+    "hi": 16
+  },
+  "relatedParameter": {
+    "name": "blgid",
+    "placement": "member",
+    "evidence": "https://academy.basiscore.com/fa/انبار-داده/basiscore/list",
+    "valueMapping": {
+      "product": {
+        "product": 18,
+        "article": 218,
+        "service": 1527,
+        "place": 225,
+        "person": 228,
+        "event": 2494
+      },
+      "article": {
+        "product": 221,
+        "article": 222,
+        "service": 1611,
+        "place": 224,
+        "person": 229,
+        "event": 2495
+      },
+      "service": {
+        "product": 630,
+        "article": 631,
+        "service": 629,
+        "place": 632,
+        "person": 633,
+        "event": 2496
+      },
+      "place": {
+        "product": 216,
+        "article": 219,
+        "service": 1529,
+        "place": 223,
+        "person": 230,
+        "event": 2498
+      },
+      "person": {
+        "product": 217,
+        "article": 220,
+        "service": 1530,
+        "place": 226,
+        "person": 227,
+        "event": 2497
+      },
+      "event": {
+        "product": 415,
+        "article": 416,
+        "place": 417,
+        "person": 418,
+        "event": 419
+      }
+    },
+    "requires": "basis.usedforid",
+    "midPolicy": {
+      "basis.mid": "origin_content",
+      "destinationSelector": "member.blgid",
+      "evidence": "User correction: article show MID=1, related products BLGID=221",
+      "originRequired": true
+    }
+  },
+  "mediaFormatMappings": {
+    "image": "4",
+    "video": "3",
+    "pdf": "pdf",
+    "catalog": "pdf",
+    "datasheet": "pdf"
+  },
+  "contentAliases": {
+    "news": "article",
+    "blog": "article",
+    "project": "service"
+  },
+  "aliasEvidence": {
+    "project": "User-confirmed: projects and services share MID 19 and service BLGID relationships; categories distinguish them.",
+    "blog": "Semantic filename alias for article; observed demo project blog-list and blog-show."
+  }
+}

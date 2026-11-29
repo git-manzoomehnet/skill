@@ -1,0 +1,5 @@
+# dev.23 — Static integration verification
+Run `python -m unittest discover -s tests -q` from the skill directory.
+Four integration tests exercise semantic detection, approved annotation, field mapping, manifest validation, strict server conversion and dependency audit; separate hierarchy and client blueprints are audited for missing producers. The positive server fixture uses a synthetic integrated contract and manually supplied producer solely for testing. The client fixture uses a synthetic producer declaration for static auditing only. Neither proves runtime behavior.
+
+Release blockers: no real BasisCore compiler/browser execution; no automatic verified producer insertion; no unified mixed-target conversion; include dependency resolution is page-local; no visual or responsive regression tests; client Tree/View/List remain unsupported. Legacy conversion paths retain older syntax and are not recommended for strict server output. Project-specific IDs and media format conflicts require review. Never mark actual sources integrated merely to bypass the gate. Do not claim production readiness.

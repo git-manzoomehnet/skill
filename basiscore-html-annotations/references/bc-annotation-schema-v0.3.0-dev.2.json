@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/basiscore-annotation-0.3.0-dev.2",
+  "title": "Nested annotation manifest",
+  "type": "object",
+  "required": [
+    "version",
+    "project",
+    "sources",
+    "regions",
+    "handoffs",
+    "policies"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.3.0-dev.2"
+    },
+    "standard": {
+      "type": "string"
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "executionDecision"
+      ],
+      "properties": {
+        "executionDecision": {
+          "const": "explicit-owner-approved"
+        }
+      },
+      "additionalProperties": true
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "target",
+          "core",
+          "status",
+          "fields",
+          "output",
+          "security",
+          "contract"
+        ],
+        "properties": {
+          "target": {
+            "enum": [
+              "server",
+              "client"
+            ]
+          },
+          "core": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "unresolved",
+              "annotated",
+              "integrated"
+            ]
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "output": {
+            "type": "string"
+          },
+          "security": {
+            "enum": [
+              "public",
+              "authenticated",
+              "confidential"
+            ]
+          },
+          "contract": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "regions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "target",
+          "command",
+          "status"
+        ],
+        "properties": {
+          "target": {
+            "enum": [
+              "server",
+              "client"
+            ]
+          },
+          "command": {
+            "enum": [
+              "api",
+              "call",
+              "callback",
+              "chart",
+              "cookie",
+              "dbsource",
+              "form",
+              "group",
+              "inlinesource",
+              "input",
+              "list",
+              "print",
+              "repeater",
+              "schema",
+              "schemalist",
+              "schemauploader",
+              "select",
+              "tree",
+              "view"
+            ]
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "unresolved",
+              "annotated",
+              "integrated"
+            ]
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fragment": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "command": {
+                  "const": "call"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "fragment"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "handoffs": {
+      "type": "object",
+      "required": [
+        "serverToClient",
+        "clientToServer"
+      ],
+      "properties": {
+        "serverToClient": {
+          "type": "array"
+        },
+        "clientToServer": {
+          "type": "array"
+        }
+      }
+    },
+    "policies": {
+      "type": "object"
+    },
+    "qa": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}
