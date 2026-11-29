@@ -1,0 +1,52 @@
+{
+  "version": "0.3.0-dev.7",
+  "project": {
+    "executionDecision": "explicit-owner-approved"
+  },
+  "sources": {
+    "social.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "text",
+        "largetext"
+      ],
+      "output": "db.socialFooter",
+      "security": "public",
+      "contract": {}
+    }
+  },
+  "regions": {
+    "footer": {
+      "target": "server",
+      "command": "call",
+      "status": "annotated",
+      "fragment": "footer.inc"
+    },
+    "social": {
+      "target": "server",
+      "command": "print",
+      "status": "annotated",
+      "parent": "footer",
+      "source": "social.data",
+      "faces": [
+        {
+          "id": "instagram",
+          "filter": "text='اینستاگرام'"
+        },
+        {
+          "id": "whatsapp",
+          "filter": "text='واتس اپ'"
+        },
+        {
+          "id": "telegram",
+          "filter": "text='تلگرام'"
+        }
+      ],
+      "previewCount": 3
+    }
+  },
+  "handoffs": {},
+  "policies": {}
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>نمونه نشانه‌گذاری تودرتو</title></head><body>
+<!-- BC:START id="site.header" target="server" command="call" -->
+<header data-bc-region="site.header"><div><a href="/"><img src="product-placeholder.svg" alt="نمونه"></a></div><a href="/en">EN</a>
+<nav><ul><li><a href="/">صفحه نخست</a></li><li><a href="/products">محصولات</a>
+<!-- BC:START id="site.header.menu" target="server" command="print" parent="site.header" source="site.header.menu.data" -->
+<ul data-bc-region="site.header.menu"><li data-bc-role="face"><a href="/products/a" data-bc-attr-href="url" data-bc-field="title">دسته اول</a></li><li data-bc-role="mock"><a href="/products/b">دسته دوم</a></li></ul>
+<!-- BC:END id="site.header.menu" -->
+</li><li><a href="/about">درباره ما</a><ul><li><a href="/history">تاریخچه</a></li></ul></li><li><a href="/projects">پروژه‌ها</a><ul><li><a href="/projects/a">مسکونی</a></li></ul></li><li><a href="/contact">تماس با ما</a></li></ul></nav></header>
+<!-- BC:END id="site.header" -->
+<main>محتوای صفحه
+<!-- BC:START id="demo.group" target="client" command="group" -->
+<div data-bc-region="demo.group"><!-- BC:START id="demo.group.inner" target="client" command="group" parent="demo.group" -->
+<div data-bc-region="demo.group.inner"><!-- BC:START id="demo.group.call" target="client" command="call" parent="demo.group.inner" -->
+<div data-bc-region="demo.group.call">نمونه بخش مشترک</div>
+<!-- BC:END id="demo.group.call" --></div>
+<!-- BC:END id="demo.group.inner" --></div>
+<!-- BC:END id="demo.group" -->
+</main>
+<!-- BC:START id="site.footer" target="server" command="call" -->
+<footer data-bc-region="site.footer"><p>نام و شعار ثابت شرکت</p>
+<!-- BC:START id="site.footer.about" target="server" command="print" parent="site.footer" source="site.footer.about.data" -->
+<div data-bc-region="site.footer.about"><p data-bc-role="face" data-bc-field="description">متن نمونه معرفی شرکت</p></div>
+<!-- BC:END id="site.footer.about" -->
+<!-- BC:START id="site.footer.phone" target="server" command="print" parent="site.footer" source="site.footer.phone.data" -->
+<div data-bc-region="site.footer.phone"><a href="tel:02100000000" data-bc-attr-href="phone_href" data-bc-role="face" data-bc-field="phone">02100000000</a></div>
+<!-- BC:END id="site.footer.phone" -->
+<!-- BC:START id="site.footer.address" target="server" command="print" parent="site.footer" source="site.footer.address.data" -->
+<div data-bc-region="site.footer.address"><p data-bc-role="face" data-bc-field="address">نشانی نمونه</p></div>
+<!-- BC:END id="site.footer.address" -->
+<!-- BC:START id="site.footer.email" target="server" command="print" parent="site.footer" source="site.footer.email.data" -->
+<div data-bc-region="site.footer.email"><a href="mailto:demo@example.invalid" data-bc-attr-href="email_href" data-bc-role="face" data-bc-field="email">demo@example.invalid</a></div>
+<!-- BC:END id="site.footer.email" -->
+<!-- BC:START id="site.footer.fax" target="server" command="print" parent="site.footer" source="site.footer.fax.data" -->
+<div data-bc-region="site.footer.fax"><p data-bc-role="face" data-bc-field="fax">02100000001</p></div>
+<!-- BC:END id="site.footer.fax" -->
+<!-- BC:START id="site.footer.social" target="server" command="print" parent="site.footer" source="site.footer.social.data" -->
+<ul data-bc-region="site.footer.social"><li data-bc-role="face"><a href="https://example.invalid" data-bc-attr-href="url" data-bc-attr-aria-label="title"><img src="product-placeholder.svg" alt="شبکه اجتماعی" data-bc-attr-src="icon" data-bc-attr-alt="title"></a></li><li data-bc-role="mock">شبکه دوم</li></ul>
+<!-- BC:END id="site.footer.social" -->
+<nav><ul><li><a href="/about">درباره ما</a><ul><li><a href="/history">تاریخچه</a></li></ul></li><li><a href="/contact">تماس با ما</a></li></ul></nav>
+</footer>
+<!-- BC:END id="site.footer" -->
+</body></html>

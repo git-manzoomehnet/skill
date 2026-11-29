@@ -1,0 +1,344 @@
+{
+  "$schema": "../references/bc-annotation-schema-v0.2.0.json",
+  "version": "0.2.0",
+  "standard": "BasisCore HTML Annotation Standard",
+  "project": {
+    "name": "Bazaar Sample",
+    "clientVersion": "2.39.6",
+    "serverVersion": null,
+    "executionDecision": "explicit-owner-approved",
+    "htmlDirection": "rtl"
+  },
+  "sources": {
+    "catalog.hero": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "output": "hero.data",
+      "fields": [
+        "heading",
+        "summary"
+      ],
+      "contract": {
+        "connection": "__SERVER_CONNECTION__",
+        "source": "__SERVER_SOURCE__",
+        "mid": null,
+        "member": "hero",
+        "type": "view"
+      },
+      "security": "public"
+    },
+    "catalog.products": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "output": "catalog.products",
+      "fields": [
+        "id",
+        "name",
+        "price_text",
+        "image_url",
+        "detail_url",
+        "badge"
+      ],
+      "contract": {
+        "connection": "__SERVER_CONNECTION__",
+        "source": "__SERVER_SOURCE__",
+        "mid": null,
+        "member": "products",
+        "type": "list",
+        "pageSize": 12
+      },
+      "security": "public"
+    },
+    "catalog.categories": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "output": "catalog.categories",
+      "fields": [
+        "id",
+        "parent_id",
+        "title",
+        "url"
+      ],
+      "contract": {
+        "connection": "__SERVER_CONNECTION__",
+        "source": "__SERVER_SOURCE__",
+        "mid": null,
+        "member": "categories",
+        "type": "tree"
+      },
+      "security": "public"
+    },
+    "content.faq": {
+      "target": "client",
+      "core": "api",
+      "status": "unresolved",
+      "output": "content.faq",
+      "fields": [
+        "questionId",
+        "question",
+        "answer"
+      ],
+      "contract": {
+        "method": "GET",
+        "url": null,
+        "payloadShape": "array",
+        "normalization": "required"
+      },
+      "security": "public"
+    },
+    "analytics.monthly": {
+      "target": "client",
+      "core": "api",
+      "status": "unresolved",
+      "output": "analytics.monthly",
+      "fields": [
+        "month",
+        "amount"
+      ],
+      "contract": {
+        "method": "GET",
+        "url": null,
+        "payloadShape": "array",
+        "normalization": "required"
+      },
+      "security": "authenticated"
+    },
+    "catalog.liveprice": {
+      "target": "client",
+      "core": "api",
+      "status": "unresolved",
+      "output": "catalog.liveprice",
+      "fields": [
+        "name",
+        "price_text"
+      ],
+      "contract": {
+        "method": "GET",
+        "url": null,
+        "payloadShape": "array",
+        "normalization": "required"
+      },
+      "security": "public"
+    },
+    "recommendations.items": {
+      "target": "client",
+      "core": "api",
+      "status": "unresolved",
+      "output": "recommendations.items",
+      "fields": [
+        "id",
+        "name",
+        "reason"
+      ],
+      "contract": {
+        "method": "GET",
+        "url": null,
+        "payloadShape": "array",
+        "normalization": "required"
+      },
+      "security": "authenticated"
+    },
+    "content.news": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "output": "content.news",
+      "fields": [
+        "title",
+        "summary",
+        "link"
+      ],
+      "contract": {
+        "connection": "__SERVER_CONNECTION__",
+        "source": "__SERVER_SOURCE__",
+        "member": "news",
+        "type": "list",
+        "mid": null
+      },
+      "security": "public"
+    }
+  },
+  "regions": {
+    "site.header": {
+      "target": "server",
+      "command": "call",
+      "source": null,
+      "mode": "fragment",
+      "fragment": "__HEADER_FRAGMENT__.htm",
+      "status": "unresolved"
+    },
+    "catalog.hero": {
+      "target": "server",
+      "command": "print",
+      "source": "catalog.hero",
+      "mode": "single",
+      "status": "unresolved"
+    },
+    "catalog.categories": {
+      "target": "server",
+      "command": "tree",
+      "source": "catalog.categories",
+      "mode": "hierarchy",
+      "idcol": "id",
+      "parentidcol": "parent_id",
+      "nullvalue": "null",
+      "status": "unresolved"
+    },
+    "catalog.grid": {
+      "target": "server",
+      "command": "print",
+      "source": "catalog.products",
+      "mode": "repeat",
+      "previewCount": 12,
+      "pageSize": 12,
+      "record": "product",
+      "status": "unresolved",
+      "empty": "No products"
+    },
+    "catalog.search": {
+      "target": "client",
+      "command": "input",
+      "source": null,
+      "mode": "event",
+      "events": [
+        "keyup",
+        "change"
+      ],
+      "publishes": "ui.search",
+      "status": "annotated"
+    },
+    "catalog.sort": {
+      "target": "client",
+      "command": "select",
+      "source": null,
+      "mode": "event",
+      "events": [
+        "change"
+      ],
+      "publishes": "ui.sort",
+      "status": "annotated"
+    },
+    "catalog.refresh": {
+      "target": "client",
+      "command": "callback",
+      "source": "catalog.liveprice",
+      "mode": "reaction",
+      "method": "handlePricesUpdated",
+      "status": "unresolved"
+    },
+    "catalog.price": {
+      "target": "client",
+      "command": "print",
+      "source": "catalog.liveprice",
+      "mode": "repeat",
+      "status": "unresolved"
+    },
+    "dashboard.chart": {
+      "target": "client",
+      "command": "chart",
+      "source": "analytics.monthly",
+      "mode": "visualization",
+      "chartType": "bar",
+      "x": "month",
+      "y": "amount",
+      "status": "unresolved"
+    },
+    "faq.questions": {
+      "target": "client",
+      "command": "view",
+      "source": "content.faq",
+      "mode": "grouped",
+      "groupcol": "questionId",
+      "status": "unresolved"
+    },
+    "recommendations.list": {
+      "target": "client",
+      "command": "repeater",
+      "source": "recommendations.items",
+      "mode": "repeat-context",
+      "name": "rec",
+      "status": "unresolved"
+    },
+    "newsletter.form": {
+      "target": "client",
+      "command": "form",
+      "source": null,
+      "mode": "event",
+      "events": [
+        "submit"
+      ],
+      "publishes": "ui.newsletter",
+      "submitTransport": {
+        "target": "server",
+        "method": "POST",
+        "status": "unresolved"
+      },
+      "status": "unresolved"
+    },
+    "profile.schema": {
+      "target": "client",
+      "command": "schema",
+      "source": null,
+      "mode": "schema-form",
+      "schemaUrl": null,
+      "resultSourceId": "profile.save.result",
+      "status": "unresolved"
+    },
+    "site.footer": {
+      "target": "server",
+      "command": "call",
+      "source": null,
+      "mode": "fragment",
+      "fragment": "__FOOTER_FRAGMENT__.htm",
+      "status": "unresolved"
+    },
+    "local.settings": {
+      "target": "client",
+      "command": "group",
+      "source": null,
+      "mode": "scope",
+      "status": "annotated"
+    },
+    "content.newslist": {
+      "target": "server",
+      "command": "list",
+      "source": "content.news",
+      "mode": "repeat",
+      "status": "unresolved",
+      "empty": "No articles"
+    }
+  },
+  "handoffs": {
+    "serverToClient": [],
+    "clientToServer": [
+      {
+        "id": "newsletter-submit",
+        "region": "newsletter.form",
+        "method": "POST",
+        "endpoint": null,
+        "status": "unresolved"
+      }
+    ]
+  },
+  "policies": {
+    "noAutomaticTargetSelection": true,
+    "preserveStaticPreview": true,
+    "neverExposeServerCredentialsToClient": true,
+    "requireApprovalForWrites": true,
+    "allowPreviewFixturesOnly": true
+  },
+  "qa": {
+    "staticPreviewRecordCount": 12,
+    "verifyDataCardinality": [
+      0,
+      1,
+      12,
+      30
+    ],
+    "clientRuntimeTested": false,
+    "serverCompilerTested": false
+  }
+}

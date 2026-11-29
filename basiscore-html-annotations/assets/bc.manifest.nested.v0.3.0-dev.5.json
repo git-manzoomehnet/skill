@@ -1,0 +1,241 @@
+{
+  "$schema": "../references/bc-annotation-schema-v0.3.0-dev.5.json",
+  "version": "0.3.0-dev.5",
+  "standard": "BasisCore HTML Annotation Standard",
+  "project": {
+    "name": "Bazaar Sample",
+    "clientVersion": "2.39.6",
+    "serverVersion": null,
+    "executionDecision": "explicit-owner-approved",
+    "htmlDirection": "rtl"
+  },
+  "sources": {
+    "site.header.menu.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "title",
+        "url"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.social.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "url",
+        "title",
+        "icon"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.phone.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "phone",
+        "phone_href"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.address.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "address"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.email.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "email",
+        "email_href"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.fax.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "fax"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    },
+    "site.footer.about.data": {
+      "target": "server",
+      "core": "dbsource",
+      "status": "unresolved",
+      "fields": [
+        "description"
+      ],
+      "output": "__UNRESOLVED__",
+      "security": "public",
+      "contract": {}
+    }
+  },
+  "regions": {
+    "site.header.menu": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.header",
+      "source": "site.header.menu.data",
+      "mode": "repeat",
+      "previewCount": 2
+    },
+    "site.header": {
+      "target": "server",
+      "command": "call",
+      "status": "unresolved",
+      "fragment": "header.inc",
+      "mode": "fragment"
+    },
+    "site.footer.social": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.social.data",
+      "mode": "repeat"
+    },
+    "site.footer": {
+      "target": "server",
+      "command": "call",
+      "status": "unresolved",
+      "fragment": "footer.inc",
+      "mode": "fragment"
+    },
+    "demo.group": {
+      "target": "client",
+      "command": "group",
+      "status": "unresolved"
+    },
+    "demo.group.inner": {
+      "target": "client",
+      "command": "group",
+      "status": "unresolved",
+      "parent": "demo.group"
+    },
+    "demo.group.call": {
+      "target": "client",
+      "command": "call",
+      "status": "unresolved",
+      "parent": "demo.group.inner",
+      "fragment": "demo.inc"
+    },
+    "site.footer.phone": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.phone.data",
+      "mode": "single"
+    },
+    "site.footer.address": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.address.data",
+      "mode": "single"
+    },
+    "site.footer.email": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.email.data",
+      "mode": "single"
+    },
+    "site.footer.fax": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.fax.data",
+      "mode": "single"
+    },
+    "site.footer.about": {
+      "target": "server",
+      "command": "print",
+      "status": "unresolved",
+      "parent": "site.footer",
+      "source": "site.footer.about.data",
+      "mode": "single"
+    }
+  },
+  "handoffs": {
+    "serverToClient": [],
+    "clientToServer": []
+  },
+  "policies": {
+    "noAutomaticTargetSelection": true,
+    "preserveStaticPreview": true,
+    "neverExposeServerCredentialsToClient": true,
+    "requireApprovalForWrites": true,
+    "allowPreviewFixturesOnly": true
+  },
+  "qa": {
+    "staticPreviewRecordCount": 12,
+    "verifyDataCardinality": [
+      0,
+      1,
+      12,
+      30
+    ],
+    "clientRuntimeTested": false,
+    "serverCompilerTested": false
+  },
+  "headerMenuDecisions": [
+    {
+      "region": "site.header.menu",
+      "header": "site.header",
+      "label": "محصولات",
+      "status": "dynamic",
+      "hasSubmenu": true
+    },
+    {
+      "region": "site.header.about",
+      "header": "site.header",
+      "label": "درباره ما",
+      "status": "static",
+      "hasSubmenu": true
+    },
+    {
+      "region": "site.header.projects",
+      "header": "site.header",
+      "label": "پروژه‌ها",
+      "status": "pending",
+      "hasSubmenu": true
+    }
+  ],
+  "footerMenuDecisions": [
+    {
+      "region": "site.footer.menu.about",
+      "footer": "site.footer",
+      "label": "درباره ما",
+      "status": "static",
+      "hasSubmenu": true
+    }
+  ]
+}
