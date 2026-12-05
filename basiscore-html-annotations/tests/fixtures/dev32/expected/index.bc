@@ -1,0 +1,17 @@
+<basis core="dbsource" source="hosting" name="tag" urlid="[##cms.seo.urlid##]">
+  <member type="list" name="list" request="taglist" preview=""></member>
+</basis>
+<!DOCTYPE html>
+<html lang="en"><head>
+<basis core="print" datamembername="tag.list">
+  <face>
+    <meta property="@key" content="@value" />
+  </face>
+</basis>
+<meta content="[##cms.seo.description##]" name="description" />
+<link rel="canonical" href="https:[##cms.request.full-url##]" />
+<title>[##cms.seo.title##]</title>
+<basis core="call" file="style.inc" lid="2" />
+</head><body><basis core="call" file="header.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis><main><h1>Home</h1></main><basis core="call" file="footer.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis>
+<basis core="call" file="script.inc" lid="2" />
+</body></html>

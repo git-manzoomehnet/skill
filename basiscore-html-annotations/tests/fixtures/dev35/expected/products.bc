@@ -1,0 +1,25 @@
+<basis core="dbsource" source="basiscore" name="bcpagingroute" mid="20" lid="2"><member name="category" type="tree" request="cat" parentid="[##cms.query.catid##]" postsql="select link,catid from [bcpagingroute.category] where catid=[##cms.query.catid##]" /></basis>
+<basis core="dbsource" source="basiscore" name="bcseo" lid="2" request="seo">
+  <member name="page" type="list" request="cat" id="[##cms.query.catid##]" />
+</basis>
+<basis core="dbsource" source="hosting" name="tag" urlid="[##cms.seo.urlid##]">
+  <member type="list" name="list" request="taglist" preview=""></member>
+</basis>
+<basis catid="[##cms.query.catid##]" core="dbsource" lid="2" mid="20" name="db" source="basiscore">
+    <member pageno="[##cms.query.pageno|(1)##]" perpage="20" type="list" name="products"></member>
+<member name="products-paging" type="list" request="paging" perpage="20" pageno="[##cms.query.pageno|(1)##]" count="3" parentname="products" />
+</basis>
+<!DOCTYPE html>
+<html lang="en"><head>
+<basis core="print" datamembername="tag.list">
+  <face>
+    <meta property="@key" content="@value" />
+  </face>
+</basis>
+<meta content="[##cms.seo.description|bcseo.page.description##]" name="description" />
+<link rel="canonical" href="https:[##cms.request.full-url##]" />
+<title>[##cms.seo.title|bcseo.page.title##]</title>
+<basis core="call" file="style.inc" lid="2" />
+</head><body><basis core="call" file="header.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis><main><h1>Products</h1><basis core="print" datamembername="db.products"><layout><ul id="cards">@child</ul></layout><face><li><a href="/@link">@title</a></li></face></basis><basis core="group" if="&#x27;[##db.products-paging.RowNumber##]&#x27; &lt;&gt; &#x27;&#x27; and &#x27;[##db.products-paging.RowNumber##]&#x27; &lt;&gt; &#x27;1&#x27; and &#x27;[##db.products.id##]&#x27; &lt;&gt; &#x27;&#x27; and &#x27;[##bcpagingroute.category.link##]&#x27; = &#x27;&#x27;"><nav aria-label="صفحه‌بندی" class="pagination" id="pagination"><ul class="custom-controls"><basis core="print" datamembername="db.products-paging"><face filter="sta='pre'"><li class="prev"><a href="?catid=[##cms.query.catid##]&amp;pageno=@page"><svg viewBox="0 0 1 1"><path d="M0 0"></path></svg>…</a></li></face></basis><basis core="print" datamembername="db.products-paging"><face filter="sta='no' and page &lt;&gt; 0 and page=[##cms.query.pageno|(1)##]"><li class="active"><a aria-current="page" href="?catid=[##cms.query.catid##]&amp;pageno=@page">@page</a></li></face><face filter="sta='no' and page &lt;&gt; 0 and page &lt;&gt; [##cms.query.pageno|(1)##]"><li class="number"><a href="?catid=[##cms.query.catid##]&amp;pageno=@page">@page</a></li></face></basis><basis core="print" datamembername="db.products-paging"><face filter="sta='nex'"><li class="next"><a href="?catid=[##cms.query.catid##]&amp;pageno=@page">…</a></li></face></basis></ul></nav></basis><basis core="group" if="&#x27;[##db.products-paging.RowNumber##]&#x27; &lt;&gt; &#x27;&#x27; and &#x27;[##db.products-paging.RowNumber##]&#x27; &lt;&gt; &#x27;1&#x27; and &#x27;[##db.products.id##]&#x27; &lt;&gt; &#x27;&#x27; and &#x27;[##bcpagingroute.category.link##]&#x27; &lt;&gt; &#x27;&#x27;"><nav aria-label="صفحه‌بندی" class="pagination" id="pagination"><ul class="custom-controls"><basis core="print" datamembername="db.products-paging"><face filter="sta='pre'"><li class="prev"><a href="?pageno=@page"><svg viewBox="0 0 1 1"><path d="M0 0"></path></svg>…</a></li></face></basis><basis core="print" datamembername="db.products-paging"><face filter="sta='no' and page &lt;&gt; 0 and page=[##cms.query.pageno|(1)##]"><li class="active"><a aria-current="page" href="?pageno=@page">@page</a></li></face><face filter="sta='no' and page &lt;&gt; 0 and page &lt;&gt; [##cms.query.pageno|(1)##]"><li class="number"><a href="?pageno=@page">@page</a></li></face></basis><basis core="print" datamembername="db.products-paging"><face filter="sta='nex'"><li class="next"><a href="?pageno=@page">…</a></li></face></basis></ul></nav></basis></main><basis core="call" file="footer.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis>
+<basis core="call" file="script.inc" lid="2" />
+</body></html>

@@ -1,0 +1,29 @@
+<basis core="dbsource" source="basiscore" name="bcseo" lid="2" request="seo">
+  <member name="page" type="list" request="product" id="[##cms.query.id##]" />
+</basis>
+<basis core="dbsource" source="basiscore" name="bcjson" lid="2" usedforid="[##cms.query.id##]">
+  <member request="json-ld" type="scalar" name="json" />
+</basis>
+<basis core="dbsource" source="hosting" name="tag" urlid="[##cms.seo.urlid##]">
+  <member type="list" name="list" request="taglist" preview=""></member>
+</basis>
+<basis core="dbsource" lid="2" mid="20" name="db" source="basiscore" usedforid="[##cms.query.id##]">
+    <member type="view" name="product"></member>
+</basis>
+<!DOCTYPE html>
+<html lang="en"><head>
+<basis core="print" datamembername="tag.list">
+  <face>
+    <meta property="@key" content="@value" />
+  </face>
+</basis>
+<meta content="[##cms.seo.description|bcseo.page.description##]" name="description" />
+<link rel="canonical" href="https:[##cms.request.full-url##]" />
+<script type="application/ld+json">
+[##bcjson.json.Column1##]
+</script>
+<title>[##cms.seo.title|bcseo.page.title##]</title>
+<basis core="call" file="style.inc" lid="2" />
+</head><body><basis core="call" file="header.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis><main><basis core="print" datamembername="db.product"><layout>@child</layout><face filter="typeid=150"><h1 id="product-title">@answer</h1></face></basis></main><basis core="call" file="footer.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis>
+<basis core="call" file="script.inc" lid="2" />
+</body></html>

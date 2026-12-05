@@ -1,0 +1,171 @@
+{
+  "sources": {
+    "products": {
+      "scope": "products.html",
+      "purpose": "list",
+      "content": "product",
+      "categoryQuery": true,
+      "lid": 2,
+      "limit": "pagination",
+      "columns": 3,
+      "pageNo": "[##cms.query.pageno|1##]"
+    },
+    "product": {
+      "scope": "product.html",
+      "purpose": "view",
+      "content": "product",
+      "current": true,
+      "lid": 2
+    }
+  },
+  "pages": {
+    "index.html": {
+      "regions": [
+        {
+          "id": "header",
+          "kind": "call",
+          "selector": "header",
+          "fragment": "header.inc"
+        },
+        {
+          "id": "footer",
+          "kind": "call",
+          "selector": "footer",
+          "fragment": "footer.inc"
+        }
+      ],
+      "seo": {
+        "kind": "single",
+        "role": "home",
+        "lid": 2
+      },
+      "forms": [
+        {
+          "selector": "#contact",
+          "mode": "schema",
+          "key": "contact"
+        }
+      ]
+    },
+    "products.html": {
+      "regions": [
+        {
+          "id": "header",
+          "kind": "call",
+          "selector": "header",
+          "fragment": "header.inc"
+        },
+        {
+          "id": "footer",
+          "kind": "call",
+          "selector": "footer",
+          "fragment": "footer.inc"
+        },
+        {
+          "id": "products",
+          "kind": "dynamic",
+          "selector": "#cards",
+          "source": "products",
+          "faces": [
+            {
+              "selector": "li:first-child",
+              "bindings": [
+                {
+                  "selector": "a",
+                  "field": "title"
+                },
+                {
+                  "selector": "a",
+                  "attr": "href",
+                  "field": "link"
+                }
+              ],
+              "mocks": [
+                "li:nth-of-type(2)"
+              ]
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "kind": "list",
+        "lid": 2
+      },
+      "forms": [
+        {
+          "selector": "#contact",
+          "mode": "schema",
+          "key": "contact"
+        }
+      ]
+    },
+    "product.html": {
+      "regions": [
+        {
+          "id": "header",
+          "kind": "call",
+          "selector": "header",
+          "fragment": "header.inc"
+        },
+        {
+          "id": "footer",
+          "kind": "call",
+          "selector": "footer",
+          "fragment": "footer.inc"
+        },
+        {
+          "id": "product",
+          "kind": "dynamic",
+          "selector": "#product-title",
+          "source": "product",
+          "faces": [
+            {
+              "selector": ":self",
+              "filter": "typeid=150",
+              "bindings": [
+                {
+                  "selector": ":self",
+                  "field": "answer"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "kind": "show",
+        "lid": 2,
+        "request": "product"
+      },
+      "forms": [
+        {
+          "selector": "#contact",
+          "mode": "schema",
+          "key": "contact"
+        }
+      ]
+    }
+  },
+  "dev32": {
+    "formRuntime": {
+      "renderSrc": "js/forms.js",
+      "submitSrc": "js/forms.js",
+      "runtimeSrc": "js/runtime.js",
+      "hostEvidence": "synthetic fixture only",
+      "styleReview": "synthetic fixture only",
+      "listenerReview": "synthetic fixture only"
+    },
+    "forms": {
+      "contact": {
+        "scope": "footer.inc",
+        "selector": "#contact",
+        "number": 1,
+        "schemaKey": "forms.contact.schemaUrl",
+        "captcha": true,
+        "layout": {
+          "cols": 1
+        }
+      }
+    }
+  }
+}

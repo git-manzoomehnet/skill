@@ -1,0 +1,34 @@
+<basis core="dbsource" source="userbehavior" name="bccomment" usedforid="[##cms.query.id##]"><member name="list" type="list" request="listcomment" /></basis>
+<basis core="dbsource" source="trust_login" name="bccommentcaptcha" cache="refresh">
+    <member name="code" type="scalar" request="captcha" />
+</basis>
+<basis core="dbsource" source="basiscore" name="bcseo" lid="2" request="seo">
+  <member name="page" type="list" request="product" id="[##cms.query.id##]" />
+</basis>
+<basis core="dbsource" source="basiscore" name="bcjson" lid="2" usedforid="[##cms.query.id##]">
+  <member request="json-ld" type="scalar" name="json" />
+</basis>
+<basis core="dbsource" source="hosting" name="tag" urlid="[##cms.seo.urlid##]">
+  <member type="list" name="list" request="taglist" preview=""></member>
+</basis>
+<basis core="dbsource" lid="2" mid="20" name="db" source="basiscore" usedforid="[##cms.query.id##]">
+    <member type="view" name="product"></member>
+</basis>
+<!DOCTYPE html>
+<html lang="en"><head>
+<basis core="print" datamembername="tag.list">
+  <face>
+    <meta property="@key" content="@value" />
+  </face>
+</basis>
+<meta content="[##cms.seo.description|bcseo.page.description##]" name="description" />
+<link rel="canonical" href="https:[##cms.request.full-url##]" />
+<script type="application/ld+json">
+[##bcjson.json.Column1##]
+</script>
+<title>[##cms.seo.title|bcseo.page.title##]</title>
+<basis core="call" file="style.inc" lid="2" />
+</head><body><basis core="call" file="header.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis><main><basis core="print" datamembername="db.product"><layout>@child</layout><face filter="typeid=150"><h1 id="product-title">@answer</h1></face></basis><section class="designed-comments" data-comment-message-captcha-error="Could not refresh the security code." data-comment-message-captcha-missing="Refresh the security code first." data-comment-message-captcha-refresh-failure="Could not refresh the security code." data-comment-message-invalid="Invalid security code." data-comment-message-network="Could not submit your comment." data-comment-message-success="Your comment was submitted." data-comment-module="" id="comments"><h2>دیدگاه‌ها</h2><form action="/add-comment.bc" class="designed-form" data-comment-form="" data-comment-mid="20" id="comment-form" method="POST"><input name="name" type="hidden" value=""/><input name="userid" type="hidden" value="0"/><input name="mmmm" type="hidden" value="20"/><input name="usedforid" type="hidden" value="[##cms.query.id##]"/><label for="author">نام</label><input id="author" name="title" required="required"/><label for="message">پیام</label><textarea id="message" name="comment" required="required"></textarea><div class="captcha-row"><input id="security-code" name="captcha" required="required"/><img alt="Security code" class="code-image" data-comment-captcha-image="" height="40" src="/[##bccommentcaptcha.code.captcha##]" width="100"/><input name="captchaid" type="hidden" value="[##bccommentcaptcha.code.captcha##]"/><button class="refresh" data-comment-refresh="" type="button">Refresh</button></div><button class="send" type="submit">ارسال</button></form><div aria-live="polite" class="comment-result" data-comment-result="" role="status"></div><aside class="comment-list"><h3>نظرات ثبت‌شده</h3><div class="cards"><basis core="view" datamembername="bccomment.list"><face level="1"><article class="comment-card"><b>Guest user</b><p class="message">@comment</p>@child</article></face><face level="2"><div class="reply"><b class="reply-author">@username</b><p class="reply-message">@comment</p></div></face><else-layout><p class="empty-comments">هنوز دیدگاهی ثبت نشده است.</p></else-layout></basis></div></aside></section></main><basis core="call" file="footer.inc" pageindex="[##cms.cms.pageindex##]" lid="2"></basis>
+<basis core="call" file="script.inc" lid="2" />
+<script src="/js/basis-comments.js" defer></script>
+</body></html>

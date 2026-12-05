@@ -1,0 +1,14 @@
+{
+  "files": {
+    "conversion-report.json": "042407cdb952a36dcf833c3373449055009614f1a2ac816b822e5ce15ea104dd",
+    "footer.inc": "1c192564f1c536621bc3d0f83f65f561af6def196d23ecb530dfa59a8b77e3f5",
+    "header.inc": "772007f4d981ac2cc6a5ae27f5b8cbfeecac9f0c23a98cdc6c471ff2f02fb9ce",
+    "index.bc": "6b525398eae7f5b31c90247bc574854772beb4d688af86661b3cfec59fea793b",
+    "product.bc": "2ffa65f8cd06a4c4fddd4bc7b5545df4b02d59703415829e471121bf6999848d",
+    "products.bc": "c241d62303d2741a037793c20b18e009840d2815e10477bc8d937466510fc7eb",
+    "script.inc": "81f6e3fbc25e5bfb636696bb3f6f4edbb5a98cf4e93cb83f587a4ef9022c5950",
+    "style.inc": "45c107364472a2bc66adf9c0465ad17d7e8353e2dfda8ea8283976729340c76a"
+  },
+  "runtimeTested": false,
+  "version": "0.3.0-dev.36"
+}

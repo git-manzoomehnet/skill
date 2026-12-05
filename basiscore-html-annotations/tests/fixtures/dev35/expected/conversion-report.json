@@ -1,0 +1,359 @@
+{
+  "deployable": false,
+  "serverCompilerTested": false,
+  "clientRuntimeTested": false,
+  "producerGeneration": true,
+  "regions": [
+    {
+      "page": "index.html",
+      "region": "header",
+      "command": "call",
+      "source": null,
+      "fragment": "header.inc"
+    },
+    {
+      "page": "index.html",
+      "region": "footer",
+      "command": "call",
+      "source": null,
+      "fragment": "footer.inc"
+    },
+    {
+      "page": "products.html",
+      "region": "header",
+      "command": "call",
+      "source": null,
+      "fragment": "header.inc"
+    },
+    {
+      "page": "products.html",
+      "region": "products",
+      "command": "print",
+      "source": "products",
+      "fragment": null
+    },
+    {
+      "page": "products.html",
+      "region": "footer",
+      "command": "call",
+      "source": null,
+      "fragment": "footer.inc"
+    },
+    {
+      "page": "product.html",
+      "region": "header",
+      "command": "call",
+      "source": null,
+      "fragment": "header.inc"
+    },
+    {
+      "page": "product.html",
+      "region": "product",
+      "command": "print",
+      "source": "product",
+      "fragment": null
+    },
+    {
+      "page": "product.html",
+      "region": "footer",
+      "command": "call",
+      "source": null,
+      "fragment": "footer.inc"
+    }
+  ],
+  "files": [
+    "add-comment.bc",
+    "captcha.bc",
+    "footer.inc",
+    "header.inc",
+    "index.html",
+    "product.html",
+    "products.html",
+    "script.inc",
+    "style.inc"
+  ],
+  "includeUsage": {
+    "style.inc": [
+      "index.html",
+      "product.html",
+      "products.html"
+    ],
+    "header.inc": [
+      "index.html",
+      "product.html",
+      "products.html"
+    ],
+    "footer.inc": [
+      "index.html",
+      "product.html",
+      "products.html"
+    ],
+    "script.inc": [
+      "index.html",
+      "product.html",
+      "products.html"
+    ]
+  },
+  "dev32": {
+    "pages": {
+      "index.html": {
+        "kind": "single",
+        "lid": 2,
+        "schemaForms": [
+          "db.schema1"
+        ],
+        "jsonLdIdentity": null,
+        "role": "home",
+        "openGraph": "hosting/taglist"
+      },
+      "product.html": {
+        "kind": "show",
+        "lid": 2,
+        "schemaForms": [
+          "db.schema1"
+        ],
+        "jsonLdIdentity": "[##cms.query.id##]",
+        "openGraph": "hosting/taglist"
+      },
+      "products.html": {
+        "kind": "list",
+        "lid": 2,
+        "schemaForms": [
+          "db.schema1"
+        ],
+        "jsonLdIdentity": null,
+        "openGraph": "hosting/taglist"
+      }
+    },
+    "assets": {
+      "style": {
+        "status": "extracted",
+        "count": 2,
+        "pages": [
+          "index.html",
+          "product.html",
+          "products.html"
+        ],
+        "file": "style.inc"
+      },
+      "script": {
+        "status": "extracted",
+        "count": 2,
+        "pages": [
+          "index.html",
+          "product.html",
+          "products.html"
+        ],
+        "file": "script.inc"
+      }
+    },
+    "forms": [
+      {
+        "key": "contact",
+        "scope": "footer.inc",
+        "number": 1,
+        "xmlValid": true,
+        "runtimeTested": false
+      }
+    ],
+    "includeUsage": {
+      "style.inc": [
+        "index.html",
+        "product.html",
+        "products.html"
+      ],
+      "header.inc": [
+        "index.html",
+        "product.html",
+        "products.html"
+      ],
+      "footer.inc": [
+        "index.html",
+        "product.html",
+        "products.html"
+      ],
+      "script.inc": [
+        "index.html",
+        "product.html",
+        "products.html"
+      ]
+    },
+    "pending": [
+      "Twitter Cards: separate contract not yet taught",
+      "Native Paging UI: dev35 plan required",
+      "Real BasisCore server/browser integration: not tested"
+    ]
+  },
+  "dev35": {
+    "pages": {
+      "product.html": {
+        "comments": {
+          "mid": 20,
+          "identity": "guest",
+          "reply": true,
+          "extraFieldsReview": null,
+          "usernameMode": "mirror-author",
+          "idRenames": {},
+          "runtimeTested": false
+        }
+      },
+      "products.html": {
+        "paging": {
+          "source": "db.products",
+          "paging": "db.products-paging",
+          "perpage": "20",
+          "count": 3,
+          "route": "auto",
+          "statuses": [
+            "pre",
+            "no",
+            "nex"
+          ],
+          "roles": [
+            "active",
+            "nex",
+            "number",
+            "pre"
+          ]
+        }
+      }
+    },
+    "endpoints": [
+      "add-comment.bc",
+      "captcha.bc"
+    ],
+    "assets": [
+      "js/basis-comments.js"
+    ],
+    "runtimeTested": false
+  },
+  "dev36": {
+    "policy": "root-relative-v1",
+    "fullUrlBindings": [],
+    "normalizedByFile": {
+      "add-comment.bc": 0,
+      "captcha.bc": 0,
+      "footer.inc": 0,
+      "header.inc": 0,
+      "index.html": 0,
+      "product.html": 0,
+      "products.html": 1,
+      "script.inc": 2,
+      "style.inc": 2
+    },
+    "total": 5
+  },
+  "imageAudit": {
+    "header.inc": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "footer.inc": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "index.html": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "products.html": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "product.html": {
+      "images": 1,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "style.inc": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "script.inc": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "captcha.bc": {
+      "images": 1,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    },
+    "add-comment.bc": {
+      "images": 0,
+      "missingAlt": 0,
+      "missingDimensions": 0
+    }
+  },
+  "stage": "static_conversion",
+  "sourceBindings": {
+    "products": {
+      "semanticFields": {},
+      "output": "db.products",
+      "fields": [
+        "cdate",
+        "date",
+        "edate",
+        "general",
+        "id",
+        "image",
+        "lid",
+        "link",
+        "mid",
+        "name",
+        "ord",
+        "ownerid",
+        "rownumber",
+        "schemaid",
+        "seo",
+        "title"
+      ],
+      "scope": "products.html",
+      "mid": 20,
+      "endpoint": "basiscore/list",
+      "member": {
+        "type": "list",
+        "perpage": "20",
+        "pageno": "[##cms.query.pageno|(1)##]"
+      }
+    },
+    "product": {
+      "semanticFields": {},
+      "output": "db.product",
+      "fields": [
+        "answer",
+        "float",
+        "groupid",
+        "largetext",
+        "mid",
+        "multi",
+        "number",
+        "ord",
+        "prpid",
+        "question",
+        "rhref",
+        "rownumber",
+        "rumid",
+        "rusedforid",
+        "text",
+        "typeid",
+        "usedforid",
+        "valueid",
+        "vlink",
+        "vocabulary"
+      ],
+      "scope": "product.html",
+      "mid": 20,
+      "endpoint": "basiscore/view",
+      "member": {
+        "type": "view"
+      }
+    }
+  },
+  "untouchedExternalAssets": true
+}

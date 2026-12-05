@@ -1,0 +1,14 @@
+<basis core="dbsource" source="trust_login" name="bccommentlogin" rkey="[##cms.cookie.rkey##]">
+    <member name="userid" type="scalar" request="userid" />
+</basis>
+<basis core="dbsource" source="userbehavior" name="bccommentresult" parentid="[##cms.query.parentid|(0)##]"
+       usedforid="[##cms.form.usedforid##]" userid="0" title="[##cms.form.title##]" comment="_comment"
+       username="[##cms.form.name##]" captcha="[##cms.form.captcha##]" captchaid="[##cms.form.captchaid##]"
+       mid="[##cms.form.mmmm##]">
+    <member name="action" type="scalar" request="comment" />
+    <params><add name="comment" value="[##cms.form.comment##]" /></params>
+</basis>
+<basis core="print" datamembername="bccommentresult.action">
+    <face filter="Column1='ok'"><p data-comment-status="ok">دیدگاه شما با موفقیت ثبت گردید.</p></face>
+    <face filter="Column1='not ok'"><p data-comment-status="not ok">تصویر وارد شده صحیح نمی باشد.</p></face>
+</basis>

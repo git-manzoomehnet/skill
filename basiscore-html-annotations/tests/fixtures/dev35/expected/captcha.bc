@@ -1,0 +1,8 @@
+<basis core="dbsource" source="trust_login" name="bccommentcaptcha" cache="refresh">
+    <member name="code" type="scalar" request="captcha" />
+</basis>
+<basis core="print" datamembername="bccommentcaptcha.code">
+    <face><img src="/@captcha" height="50" width="135" alt="کپچا فرم" loading="lazy" />
+        <input type="hidden" name="captchaid" value="@captcha" />
+    </face>
+</basis>

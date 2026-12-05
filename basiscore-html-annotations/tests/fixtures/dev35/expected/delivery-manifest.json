@@ -1,0 +1,17 @@
+{
+  "files": {
+    "add-comment.bc": "c13ee9b4ae5472254116255a084a4dc4adb4b106150165f3a2a1c9082c7d12fb",
+    "captcha.bc": "4b571a2b90ff44ff47b12cae46ec199e83f9bd6cad5ee46e356221293c158f30",
+    "conversion-report.json": "9d3089a1e872f7494e6f3906de4d748458c5a4b23dfdbd55f6db9d6892d4918e",
+    "footer.inc": "1c192564f1c536621bc3d0f83f65f561af6def196d23ecb530dfa59a8b77e3f5",
+    "header.inc": "772007f4d981ac2cc6a5ae27f5b8cbfeecac9f0c23a98cdc6c471ff2f02fb9ce",
+    "index.bc": "6b525398eae7f5b31c90247bc574854772beb4d688af86661b3cfec59fea793b",
+    "js/basis-comments.js": "e03cd6471039f330f543b91752467e38d37e2486621cb4a5998e40839f342440",
+    "product.bc": "05f7a5c5640a701103f04375a11bf8177cd8e5dd1a9429f76ff1efea3060f317",
+    "products.bc": "2277989cb9a978d024de6d880479e5b0b5055f50bb6f4afc516c0ef05ee7a84e",
+    "script.inc": "81f6e3fbc25e5bfb636696bb3f6f4edbb5a98cf4e93cb83f587a4ef9022c5950",
+    "style.inc": "45c107364472a2bc66adf9c0465ad17d7e8353e2dfda8ea8283976729340c76a"
+  },
+  "runtimeTested": false,
+  "version": "0.3.0-dev.36"
+}

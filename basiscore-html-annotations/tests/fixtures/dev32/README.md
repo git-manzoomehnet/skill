@@ -1,0 +1,3 @@
+# Synthetic portable golden project
+
+Three page types, English LID, shared header/footer, shared contact form, shared CSS/JS loads, List/Show data and pagination parameters. All URLs/IDs and assets are synthetic test values, not real project settings. No live API or browser run. `front/` is minimal markup; external assets are intentionally not included. `expected/` is exact code-only output produced by the CLI. Regression checks run the complete workflow twice with different Python hash seeds and compare every generated review and output byte. The expected files are examples, not deployable pages.
