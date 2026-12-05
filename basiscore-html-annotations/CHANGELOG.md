@@ -1,3 +1,37 @@
+## 0.3.0-dev.36 — Root-relative server URLs
+
+- Normalize internal URL attributes in every BC and INC, including text/template, srcset and inline style URLs.
+- Preserve full social/external URLs, protocol links, query-only paging, fragment references and CDN tokens. CALL target names unchanged.
+- Review audit, final verification, deterministic golden outputs and new regression tests.
+
+# dev.35
+
+- Owner native `basiscore/paging` member with matching parentname/perpage/pageno/count and design-derived status faces, dual pretty/query route and empty/single guard.
+- Native comments separate from Schema: userbehavior/listcomment, two-level View and empty layout, real captcha.bc and add-comment.bc endpoint fragments, one shared browser runtime, guest-only identity, exact success/error status handling.
+- Mandatory semantic module candidates, preview markers, dev35-review and conversion audit, endpoint and asset validation, safe reviewed ID renaming, registry evidence, and new golden fixture.
+- Previous Server-Side SEO, CALL, and Schema form rules preserved. New client module paused; live BasisCore validation still required.
+
+# dev.34
+
+- Mandatory semantic Single page role; ownerid JSON-LD for About/Contact, query.id for Show.
+- Deterministic generation, migration of equivalent wires, and verification of identity/LID/head binding/reachable INC duplicates. No manual ID or additional requirement.
+- Updated agent entry points, registry, golden reference and regression tests; legacy strict plans require reanalysis with role. No live server test.
+
+# dev.33
+
+- Owner-approved Open Graph hosting/taglist source on all Single/List/Show pages; URL ID from cms.seo.urlid.
+- Exactly one page-local producer and one head Print; migrate identical old wiring, remove literal OG head metadata, block conflicts and shared INC duplicates.
+- Static verification and golden regression updated; existing dev32 plan extension remains compatible. No live server test.
+
+# dev.32
+
+- Strict portable CLI and agent contract; delivery SHA-256 manifest, explicit CALL file verification, reviewed exact shared header/footer gate.
+- Single/List/Show SEO; canonical full-url, current Show query ID, JSON-LD; PageIndex/LID CALL rules.
+- Shared contiguous stylesheet/script extraction; preserve load order or block until reviewed.
+- Schema-based form generation, unique N across INCs, shared runtime verification, XML validation; generic reference adapters with checkbox semantics preserved.
+- Explicit pageno parameter alongside existing perpage policy; native pagination controls and Open Graph remain pending.
+- Static tests only; no live BasisCore or cross-model semantic certification.
+
 # Changelog
 ## v0.3.0-dev.1 — Task 01
 - Allow properly nested annotations with explicit immediate parent and planned call fragment.

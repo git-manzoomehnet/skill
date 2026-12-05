@@ -1,0 +1,5 @@
+PASS 1 — refresh obtains a new token; empty required form does not submit
+PASS 2 — not ok preserves input, displays error and refreshes captcha; exact POST fields
+PASS 3 — HTTP failure is not success and draft remains
+PASS 4 — unknown HTTP 200 response is rejected
+PASS 5 — confirmed ok resets form, refreshes captcha, prevents duplicate submission; no page errors

@@ -1,3 +1,23 @@
+<!-- dev.36 overlay -->
+
+**قانون dev.36:** تمام مسیرهای داخلی CSS، JS، تصویر و href در خروجی BC/INC باید با `/` شروع شوند. URL کامل شبکه اجتماعی، لینک خارجی، canonical، CDN و Query/Anchor حفظ شوند. فایل اصلی CSS/JS و پیش‌نمایش تغییر نمی‌کنند. مرجع: `references/PROJECT_WORKFLOW_dev36.md`.
+
+<!-- dev.35 overlay -->
+
+**قانون جاری dev.35:** ابتدا `references/PROJECT_WORKFLOW_dev35.md` را بخوانید. پیجینگ Native با `request="paging"` و `parentname`، و کامنت Native مستقل از Schema (mode:comment) در نشانه‌گذاری، تولید و کنترل تحویل پشتیبانی می‌شوند. در پروژه دارای کامنت، دو فایل واقعی `captcha.bc` و `add-comment.bc` و یک اسکریپت مشترک `js/basis-comments.js` الزامی‌اند. طراحی و CSS/JS اصلی حفظ شود. Client-Side جدید فعلاً توسعه نمی‌یابد. محدودیت‌های مسیر و هویت مهمان و تست واقعی سرور در مرجع dev35 ذکر شده‌اند.
+
+<!-- dev.34 overlay -->
+
+**قانون جاری dev.34:** نقش معنایی هر صفحه Single در `seo.role` الزامی است (home/about/contact/other). JSON-LD درباره ما و تماس با ما با `[##cms.cms.ownerid##]` و صفحات Show با `[##cms.query.id##]` تولید و اعتبارسنجی می‌شود. هیچ ID دستی دریافت نشود. ابتدا `references/PROJECT_WORKFLOW_dev34.md` و سپس قوانین پیشین را بخوانید؛ کلید Plan همچنان `dev32` است.
+
+<!-- dev.33 overlay: references/PROJECT_WORKFLOW_dev33.md -->
+
+**قانون جدید dev.33:** Open Graph در هر سه نوع صفحه با hosting/taglist تولید می‌شود. ابتدا `references/PROJECT_WORKFLOW_dev33.md` را بخوانید؛ کلید Plan همچنان `dev32` است.
+
+# به‌روزرسانی dev.32 — دستور فعلی
+
+برای پروژه جدید ابتدا `AGENTS.md` و `references/PROJECT_WORKFLOW_dev32.md` را بخوانید؛ اجرای `scripts/run_project.py` (analyze، convert، verify) و تحویل تمام فایل‌های واقعی BC و INC و manifest الزامی است. فرم، SEO، CALL و CSS/JS مشترک در قرارداد جدید تعریف شده‌اند. Open Graph در dev.33 پیاده‌سازی شده؛ کنترل Pagination و قرارداد مستقل Twitter Cards هنوز در انتظار نمونه‌اند. متن زیر سابقه نسخه dev.31 است و در تعارض با dev.32 اولویت ندارد.
+
 # اسکیل BasisCore HTML Annotations — dev.31
 
 نسخه جدید بر اساس قواعد تأییدشده در جلسه آموزش ساخته شده است. مرجع داخلی ۶۳ فیلد از چهار اسکما، منطق تولید DBSource، فایل درخواست شناسه‌ها، نشانه‌گذاری صرفاً DYNAMIC و CALL (بدون STATIC)، تولید BC/INC و کنترل فیلدها در مسیر اجرایی جدید به کار می‌روند.

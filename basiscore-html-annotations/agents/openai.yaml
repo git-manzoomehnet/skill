@@ -1,4 +1,4 @@
 interface:
-  display_name: "BasisCore HTML Annotations"
-  short_description: "Design-time HTML markup with explicit client/server execution and BasisCore handoff."
-  default_prompt: "Annotate my HTML for BasisCore Client/Server, validate sources and produce an implementation handoff."
+  display_name: "BasisCore HTML Annotations dev.36"
+  short_description: "Portable reviewed-plan conversion with real BC/INC output."
+  default_prompt: "Read SKILL.md, AGENTS.md and references/PROJECT_WORKFLOW_dev36.md and references/PROJECT_WORKFLOW_dev35.md. Run the dev.36 strict CLI, deliver all actual BC/INC files and reports, and verify the output. Preserve design and assets."
