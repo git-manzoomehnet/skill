@@ -120,7 +120,7 @@ def annotate(body,page,spec,source_specs,provisional):
             expected_scope=next((x['fragment'] for x in spec['regions'] if x['id']==(d.get('parent') or d.get('detachedOwner')) and x['kind']=='call'),page)
             if d.get('detachedOwner'):rr['detachedOwner']=d['detachedOwner']
             if sr['scope']!=expected_scope:raise ValueError(f'{rid}: source scope {sr["scope"]} differs from {expected_scope}')
-            sources.setdefault(sid,{'target':'server','core':'dbsource','status':'annotated','output':fb['output'],'fields':list(fields),'plannedMid':fb['mid']})
+            sources.setdefault(sid,{'target':'server','core':'dbsource','status':'annotated','output':fb['output'],'fields':sorted(fields),'plannedMid':fb['mid']})
             text+=f' source="{sid}"'
             if cmd not in ('print','view','tree'):raise ValueError('Unsupported renderer '+cmd)
             if parts:
@@ -255,9 +255,9 @@ def analyze(front,plan,out):
     with tempfile.TemporaryDirectory() as d:
         staged=Path(d)
         plan=prepare_front(front,plan,staged)
-        return _analyze(staged,plan,out)
+        return _analyze(staged,plan,out,asset_front=front)
 
-def _analyze(front,plan,out):
+def _analyze(front,plan,out,asset_front=None):
     plan=normalize_plan(front,plan)
     from dev29_policy import optimize_plan
     plan=optimize_plan(front,plan)
@@ -266,13 +266,29 @@ def _analyze(front,plan,out):
     plan=apply_responsive_pairs(plan)
     from project_policy import enforce_project_policy
     plan=enforce_project_policy(front,plan)
-    specs=plan['sources']; req=requirements(specs); provisional=provisional_bindings(specs);out.mkdir(parents=True,exist_ok=False)
+    if 'dev32' in plan:
+        from dev32_policy import prepare
+        plan=prepare(front,plan)
+        from dev35_server import prepare as prepare35
+        plan=prepare35(front,plan,asset_front=asset_front)
+        from dev36_paths import Scanner, reviewed_bindings
+        full_urls=reviewed_bindings(plan)
+        plan['dev36Audit']={page:len(Scanner((front/page).read_text(encoding='utf-8'),full_urls).edits) for page in sorted(plan['pages'])}
+    specs=plan['sources']; req=requirements(specs); provisional=provisional_bindings(specs)
+    if 'dev32' in plan:
+        from dev32_policy import extra_requirements
+        extra_requirements(plan,req)
+    out.mkdir(parents=True,exist_ok=False)
     index={}; used=set(); coverage={}
     for page,p in plan['pages'].items():
         if not re.fullmatch(r'[\w.-]+\.html',page):raise ValueError('Unsafe page filename')
         raw=(front/page).read_bytes().decode('utf-8'); annotated,m=annotate(raw,page,p,specs,provisional)
         from semantic_coverage import audit
         coverage[page]=audit(raw,annotated)
+        if p.get('paging') or p.get('comments'):
+            from dev35_server import annotate_preview
+            annotated=annotate_preview(annotated,p)
+            m['serverModules']={k:p[k] for k in ('paging','comments') if p.get(k)}
         decisions=p.get('coverageDecisions',{})
         for finding in coverage[page]:
             reason=decisions.get(finding['selector'])
@@ -283,6 +299,9 @@ def _analyze(front,plan,out):
     for key,r in req['required'].items():
         r['uses']=[{'source':k,'scope':s['scope'],'purpose':s['purpose']} for k,s in specs.items() if key in [s.get('objectKey'),s.get('categoryKey'),s.get('parentKey'),s.get('navigationRootKey'),s.get('destinationMidKey'),s.get('midKey',s.get('content','')+'.mid')]]
     req['headingDecision']={'question':'آیا عنوان‌های ثابت سکشن‌ها هم داینامیک شوند؟','default':False,'approved':plan.get('dynamicStaticHeadings',False),'requiresReanalysisOnChange':True,'excluded':plan['policyAudit']['staticHeadings']}
+    if 'dev32' in plan:dump(out/'dev32-review.json',plan['dev32Audit'])
+    if plan.get('dev35Audit'):dump(out/'dev35-review.json',plan['dev35Audit'])
+    if 'dev36Audit' in plan:dump(out/'dev36-path-review.json',{'candidateCountByPage':plan['dev36Audit'],'previewUnchanged':True})
     dump(out/'semantic-coverage.json',coverage);dump(out/'project-requirements.json',req);dump(out/'project-plan.json',plan);dump(out/'analysis-report.json',{'pages':index,'stage':'annotated_waiting_for_project_ids','planSha256':sha(json.dumps(plan,sort_keys=True,ensure_ascii=False)),'runtimeTested':False,'policyAudit':plan['policyAudit'],'dev29Audit':plan['dev29Audit'],'dev30Audit':plan['dev30Audit'],'dev31Audit':plan['dev31Audit']});
     return index
 
@@ -320,6 +339,7 @@ def generate(review,answers,out):
                 for f in r.get('faces',[]):
                     if f.get('filter'):f['filter']=f['filter'].replace(placeholder,value)
             if r.get('emptySources'):r['condition']=' and '.join("'[##"+bindings[s]['output']+".RowNumber##]' = ''" for s in r['emptySources'])
+        annotated=re.sub(r'\sdata-bc-module(?:-[\w-]+)?="[^"]*"','',annotated)
         pages.append((page,STATIC.sub('',annotated),m))
     outputs,conversion=convert(pages,strict_server=True)
     from project_policy import verify_output_includes
@@ -340,8 +360,23 @@ def generate(review,answers,out):
             chunks=re.split(r'(<(?:script|style)\b[^>]*>.*?</(?:script|style)\s*>)',body,flags=re.I|re.S)
             body=''.join(part if i%2 else re.sub(r'\b(href|src|data-src)=([\"\'])(.*?)\2',replace,part) for i,part in enumerate(chunks))
         outputs[n]=body
+    if 'dev32' in plan:
+        from dev32_policy import apply
+        conversion['dev32']=apply(outputs,plan,answers)
+        conversion['includeUsage']=conversion['dev32']['includeUsage']
+        from dev35_server import apply as apply35
+        modules=apply35(outputs,plan,bindings)
+        if modules['pages']:conversion['dev35']=modules
+        from dev36_paths import apply as apply36
+        conversion['dev36']=apply36(outputs,plan)
+        conversion['files']=sorted(outputs)
     out.mkdir(parents=True,exist_ok=False)
     for n,body in outputs.items(): (out/(n[:-5]+'.bc' if n.endswith('.html') else n)).write_text(body,encoding='utf-8')
+    if conversion.get('dev35',{}).get('assets'):
+        import shutil
+        from dev35_server import SCRIPT_PATH
+        dest=out/SCRIPT_PATH;dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(Path(__file__).resolve().parents[1]/'assets/comments/basis-comments.js',dest)
     image_audit={}
     for n,b in outputs.items():
         imgs=BeautifulSoup(b,'html.parser').select('img');image_audit[n]={'images':len(imgs),'missingAlt':sum(not x.has_attr('alt') for x in imgs),'missingDimensions':sum(not x.has_attr('width') or not x.has_attr('height') for x in imgs)}

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "endpoints": {
     "basiscore/ownerview": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/ownerview",
@@ -209,12 +209,66 @@
     },
     "basiscore/json-ld": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/json-ld",
-      "status": "pending",
-      "parameters": null,
-      "fields": null,
-      "memberType": null,
-      "parameterPlacement": null,
-      "runtimeTested": false
+      "status": "owner_confirmed_example",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "lid",
+            "usedforid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [],
+          "fixed": {
+            "request": "json-ld",
+            "type": "scalar"
+          }
+        }
+      },
+      "fields": [
+        "Column1"
+      ],
+      "memberType": "scalar",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "lid",
+          "usedforid"
+        ],
+        "member": [
+          "request",
+          "type",
+          "name"
+        ]
+      },
+      "runtimeTested": false,
+      "evidenceFile": "Owner supplied json-ld example and ownerid rule, dev.34",
+      "outputShape": "scalar",
+      "parameterSemantics": {
+        "basis": {
+          "usedforid": {
+            "description": "CMS ownerid for About/Contact; query.id for Show; never manual ID",
+            "documentedValues": [
+              "[##cms.cms.ownerid##]",
+              "[##cms.query.id##]"
+            ]
+          },
+          "lid": {
+            "description": "Actual page language"
+          }
+        }
+      }
     },
     "basiscore/view": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/basiscore/view",
@@ -1189,12 +1243,44 @@
     },
     "userbehavior/listcomment": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listcomment",
-      "status": "pending",
-      "parameters": null,
-      "fields": null,
-      "memberType": null,
-      "parameterPlacement": null,
-      "runtimeTested": false
+      "status": "owner_example",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "usedforid"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "userbehavior"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "fixed": {
+            "type": "list",
+            "request": "listcomment"
+          }
+        }
+      },
+      "fields": [
+        "comment",
+        "username"
+      ],
+      "memberType": "list",
+      "parameterPlacement": {
+        "basis": [
+          "name",
+          "usedforid"
+        ],
+        "member": [
+          "name"
+        ]
+      },
+      "runtimeTested": false,
+      "evidence": "Owner-provided Pumpjet Show, level1 @comment and level2 @username/@comment"
     },
     "userbehavior/listavgrate": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/listavgrate",
@@ -1261,12 +1347,69 @@
     },
     "userbehavior/comment": {
       "url": "https://academy.basiscore.com/fa/انبار-داده/userbehavior/comment",
-      "status": "pending",
-      "parameters": null,
-      "fields": null,
-      "memberType": null,
-      "parameterPlacement": null,
-      "runtimeTested": false
+      "status": "owner_example",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "parentid",
+            "usedforid",
+            "userid",
+            "title",
+            "username",
+            "captcha",
+            "captchaid",
+            "mid"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "userbehavior",
+            "comment": "_comment"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "fixed": {
+            "type": "scalar",
+            "request": "comment"
+          }
+        },
+        "params": {
+          "add": {
+            "name": "comment",
+            "value": "[##cms.form.comment##]"
+          }
+        }
+      },
+      "fields": [
+        "Column1"
+      ],
+      "memberType": "scalar",
+      "parameterPlacement": {
+        "basis": [
+          "name",
+          "parentid",
+          "usedforid",
+          "userid",
+          "title",
+          "username",
+          "captcha",
+          "captchaid",
+          "mid"
+        ],
+        "member": [
+          "name"
+        ]
+      },
+      "runtimeTested": false,
+      "evidence": "Owner-provided add-comment.bc",
+      "responseValues": [
+        "ok",
+        "not ok"
+      ],
+      "notes": "Guest userid=0 in supplied form. data email/phone not persisted by shown endpoint. Auth identity/authorization unverified."
     },
     "trust-login/Confirm": {
       "url": "https://academy.basiscore.com/انبار-داده/trust-login/Confirm",
@@ -1549,6 +1692,203 @@
       "conditionalFields": {
         "size": "00020X00030prp for 20x30"
       }
+    },
+    "hosting/taglist": {
+      "url": null,
+      "status": "owner_confirmed_example",
+      "evidenceFile": "Owner Open Graph example supplied in conversation, dev.33",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "urlid"
+          ],
+          "optional": [],
+          "fixed": {
+            "core": "dbsource",
+            "source": "hosting"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "optional": [
+            "preview"
+          ],
+          "fixed": {
+            "request": "taglist",
+            "type": "list"
+          }
+        }
+      },
+      "fields": [
+        "key",
+        "value"
+      ],
+      "memberType": "list",
+      "outputShape": "list",
+      "parameterPlacement": {
+        "basis": [
+          "core",
+          "source",
+          "name",
+          "urlid"
+        ],
+        "member": [
+          "type",
+          "name",
+          "request",
+          "preview"
+        ]
+      },
+      "parameterSemantics": {
+        "basis": {
+          "urlid": {
+            "documentedExample": "[##cms.seo.urlid##]",
+            "description": "Current SEO URL ID, not content ID or category ID"
+          }
+        },
+        "member": {
+          "preview": {
+            "documentedExample": "",
+            "description": "Preserve the empty value in the owner example"
+          }
+        }
+      },
+      "runtimeTested": false
+    },
+    "basiscore/paging": {
+      "status": "owner_example",
+      "evidence": "Owner-provided Jahantab category page, dev35",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "mid",
+            "lid",
+            "catid"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "basiscore"
+          }
+        },
+        "member": {
+          "required": [
+            "name",
+            "perpage",
+            "pageno",
+            "count",
+            "parentname"
+          ],
+          "fixed": {
+            "type": "list",
+            "request": "paging"
+          }
+        }
+      },
+      "fields": [
+        "sta",
+        "page",
+        "rownumber"
+      ],
+      "memberType": "list",
+      "parameterPlacement": {
+        "basis": [
+          "name",
+          "mid",
+          "lid",
+          "catid"
+        ],
+        "member": [
+          "name",
+          "perpage",
+          "pageno",
+          "count",
+          "parentname"
+        ]
+      },
+      "runtimeTested": false,
+      "url": null,
+      "notes": "Same DBSource as parent member; matching perpage/pageno; sta pre/no/nex; count=3 observed; RowNumber guard runtime unverified"
+    },
+    "trust_login/captcha": {
+      "status": "owner_example",
+      "evidence": "Owner-provided captcha.bc and Show initial captcha; cache=refresh observed on Show",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name"
+          ],
+          "optional": [
+            "cache"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "trust_login"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "fixed": {
+            "type": "scalar",
+            "request": "captcha"
+          }
+        }
+      },
+      "fields": [
+        "captcha"
+      ],
+      "memberType": "scalar",
+      "parameterPlacement": {
+        "basis": [
+          "name"
+        ],
+        "member": [
+          "name"
+        ]
+      },
+      "runtimeTested": false
+    },
+    "trust_login/userid": {
+      "status": "owner_example",
+      "evidence": "Owner-provided add-comment.bc; response field not shown",
+      "parameters": {
+        "basis": {
+          "required": [
+            "name",
+            "rkey"
+          ],
+          "fixed": {
+            "core": "dbsource",
+            "source": "trust_login"
+          }
+        },
+        "member": {
+          "required": [
+            "name"
+          ],
+          "fixed": {
+            "type": "scalar",
+            "request": "userid"
+          }
+        }
+      },
+      "fields": null,
+      "memberType": "scalar",
+      "parameterPlacement": {
+        "basis": [
+          "name",
+          "rkey"
+        ],
+        "member": [
+          "name"
+        ]
+      },
+      "runtimeTested": false
     }
   },
   "midMappings": {

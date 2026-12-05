@@ -129,7 +129,13 @@ def compile_sources(specs,answers,*,planning=False):
                 if rel is None:raise ValueError('Unknown BLGID relationship')
                 m['blgid']=str(rel)
             mode=s.get('limit','unlimited')
-            if mode=='pagination':m['perpage']=str(card_page_size(s['columns']))
+            if mode=='pagination':
+                m['perpage']=str(s.get('pageSize',card_page_size(s['columns'])))
+                if not re.fullmatch(r'[1-9]\d{0,2}',m['perpage']) or int(m['perpage'])>100:raise ValueError('Invalid explicit page size')
+                if 'pageNo' in s:
+                    value=str(s['pageNo'])
+                    if not re.fullmatch(r'[1-9]\d*|\[##cms\.query\.[A-Za-z][\w-]*(?:\|(?:1|\(1\)))?##\]',value):raise ValueError('Unconfirmed/invalid pageNo syntax')
+                    m['pageno']=value
             elif mode=='latest':m['perpage']=ident(s['count'])
             elif mode!='unlimited':raise ValueError('Unknown limit mode')
             tids=set(s.get('typeids',[]));pids=set(s.get('propertyids',[]))
