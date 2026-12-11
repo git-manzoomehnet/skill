@@ -1,0 +1,89 @@
+{
+  "command": "view",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Grouped master/detail renderer that groups flat rows by a column, renders one level-1 face per group using the group's first row and injects the level-2 child output through @child.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"view\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Selects the source member to render."
+    },
+    {
+      "name": "groupcol",
+      "kind": "column_ref",
+      "default": "prpid (from setting default.viewcommand.groupcolumn)",
+      "note": "Column used to group rows; falls back to the system default when omitted."
+    },
+    {
+      "name": "processRenderedContent",
+      "kind": "boolean",
+      "default": "true",
+      "note": "Controls whether generated DOM is processed again for nested BasisCore content."
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Space-separated source ids; the command re-runs when any of them is published."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; intercepts and can transform the source before rendering."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; observes the processed result."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook before DOM output is written."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook after DOM rendering completes."
+    }
+  ],
+  "children": [
+    "<face>",
+    "<else-layout>"
+  ],
+  "caveats": [
+    "The short label \"single-record display\" is incomplete: view is really a grouped renderer over multiple rows.",
+    "A level-1 face without @child renders parent markup but the child rows have nowhere to go."
+  ],
+  "example": "<basis core=\"view\" datamembername=\"inlineSource.faq\" groupcol=\"questionId\" run=\"atclient\">\n  <face level=\"1\">\n    <article class=\"faq-block\">\n      <h2>@question@</h2>\n      <div class=\"faq-body\">@child</div>\n    </article>\n  </face>\n\n  <face level=\"2\">\n    <p>@answer@</p>\n  </face>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/view.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/view",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": [
+        "level-2 faces render the rows of each group (broken in client 2.39.6)"
+      ]
+    }
+  }
+}

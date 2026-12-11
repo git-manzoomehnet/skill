@@ -1,0 +1,73 @@
+{
+  "command": "component",
+  "family": "component",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Dynamic component loader and execution bridge: everything after component. in the core value is resolved from a global symbol, a built-in basiscore path or host.repositories, instantiated with a BasisCore-aware owner and run through initializeAsync/runAsync/disposeAsync.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"component\".<key>"
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source ids that cause the component to be processed again; the triggering source is…"
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Standard conditional execution guard from the command base."
+    },
+    {
+      "name": "options",
+      "kind": "expression",
+      "default": null,
+      "note": "Structured configuration read inside the manager with…"
+    },
+    {
+      "name": "component",
+      "kind": "identifier",
+      "default": null,
+      "note": "Read by the built-in component.basiscore.exposer to store the instance globally under…"
+    },
+    {
+      "name": "method",
+      "kind": "identifier",
+      "default": null,
+      "note": "Read by the built-in component.basiscore.exposer; the named global function is evaluated…"
+    },
+    {
+      "name": "*",
+      "kind": "free_text",
+      "default": null,
+      "note": "Any other attribute can be read by the manager through owner.getAttributeValueAsync /…"
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "core=\"component\" without a suffix does not identify a manager class; always use core=\"component.<key>\".",
+    "component.local.* is resolved with eval, so the global constructor (e.g. DemoComponent) must exist when the component initializes.",
+    "Repository lookup trims the key from the right (bc.watermark.editor -> bc.watermark -> bc), but the loaded script must still expose the FULL requested object path."
+  ],
+  "example": "<basis core=\"component.local.DemoComponent\" run=\"atclient\"></basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/component.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/component",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

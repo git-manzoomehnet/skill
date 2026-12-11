@@ -1,0 +1,100 @@
+{
+  "command": "tree",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Recursive hierarchical renderer that rebuilds a hierarchy from a flat table of rows carrying parent references and renders it level by level, inserting descendants at @child.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"tree\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Selects the source member to render."
+    },
+    {
+      "name": "idcol",
+      "kind": "column_ref",
+      "default": "id",
+      "note": "Column holding the node's own primary key."
+    },
+    {
+      "name": "parentidcol",
+      "kind": "column_ref",
+      "default": "parentid",
+      "note": "Column pointing to the parent row; essential for building the hierarchy."
+    },
+    {
+      "name": "nullvalue",
+      "kind": "free_text",
+      "default": "0",
+      "note": "Value that marks a root row; the literal string \"null\" matches JavaScript null, any other"
+    },
+    {
+      "name": "processRenderedContent",
+      "kind": "boolean",
+      "default": "true",
+      "note": "Controls whether generated DOM is processed again for nested BasisCore content."
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Space-separated source ids; the command re-runs when any of them is published."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; intercepts and can transform the source before rendering."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; observes the processed result."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook before DOM output is written."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook after DOM rendering completes."
+    }
+  ],
+  "children": [
+    "<face>",
+    "<layout>",
+    "<else-layout>"
+  ],
+  "caveats": [
+    "The command throws when no row matches the configured root condition (parentidcol equal to nullvalue).",
+    "tree expects a FLAT relational source; it does not walk nested children arrays in JSON."
+  ],
+  "example": "<basis core=\"tree\"\n       datamembername=\"local.tree\"\n       idcol=\"id\"\n       parentidcol=\"pid\"\n       nullvalue=\"null\"\n       run=\"atclient\">\n  <face>\n    <li>\n      @name@\n      <ul>@child</ul>\n    </li>\n  </face>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/tree.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/tree",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

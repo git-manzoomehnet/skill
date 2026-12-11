@@ -1,0 +1,3 @@
+<input id="q" name="app.query" bc-triggers="keyup">
+<p id="echo">[##app.query.value|()##]</p>
+<basis core="callback" run="atclient" triggers="app.query" method="record"></basis>

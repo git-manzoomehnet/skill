@@ -1,0 +1,20 @@
+{
+  "command": "call",
+  "title": "call: loads a fragment through connection.web.callcommand and processes it",
+  "host": {
+    "settings": {
+      "connection.web.callcommand": {
+        "url": "/mock/call/",
+        "verb": "GET"
+      },
+      "default.call.verb": "GET"
+    },
+    "sources": {
+      "demo.user": [
+        {
+          "name": "مهمان"
+        }
+      ]
+    }
+  }
+}

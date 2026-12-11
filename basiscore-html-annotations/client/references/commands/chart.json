@@ -1,0 +1,132 @@
+{
+  "command": "chart",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Source-backed SVG generator that maps rows into a D3 rendering pipeline, building a chart-type-specific manager, applying merged style layers and shared features such as title, legend, hover and labels.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"chart\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    },
+    {
+      "name": "chartType",
+      "kind": "enum",
+      "note": "Selects the renderer; an unsupported value throws."
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Selects the source member to visualize."
+    },
+    {
+      "name": "x",
+      "kind": "column_ref",
+      "default": null,
+      "note": "X-axis / X-field, used mainly by bar and line charts."
+    },
+    {
+      "name": "y",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Numeric value field; the most important field across almost all chart types."
+    },
+    {
+      "name": "group",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Grouping/category series field; meaning shifts per chart type (bar clusters, line series,"
+    },
+    {
+      "name": "chartTitle",
+      "kind": "free_text",
+      "default": null,
+      "note": "Chart title text."
+    },
+    {
+      "name": "axisLabel",
+      "kind": "boolean",
+      "default": null,
+      "note": "Turns on the chart's built-in textual annotation mode; exact meaning depends on the chart"
+    },
+    {
+      "name": "grid",
+      "kind": "boolean",
+      "default": null,
+      "note": "Enables grid lines for cartesian charts such as bar and line."
+    },
+    {
+      "name": "legend",
+      "kind": "boolean",
+      "default": null,
+      "note": "Enables legend output rendered as foreignObject blocks with colored rectangles; it…"
+    },
+    {
+      "name": "horizontal",
+      "kind": "boolean",
+      "default": null,
+      "note": "Changes orientation for bar and stacked charts."
+    },
+    {
+      "name": "hover",
+      "kind": "boolean",
+      "default": null,
+      "note": "Enables a lightweight tooltip div appended to the page body."
+    },
+    {
+      "name": "chartContent",
+      "kind": "expression",
+      "default": null,
+      "note": "JavaScript expression evaluated and injected into a foreignObject in the donut/halfdonut…"
+    },
+    {
+      "name": "chartStyle",
+      "kind": "expression",
+      "default": null,
+      "note": "JavaScript expression returning a style object; merged over the built-in defaults."
+    },
+    {
+      "name": "onLabelClick",
+      "kind": "identifier",
+      "default": null,
+      "note": "Callback used by the line chart axis label interaction; receives the event args and the…"
+    },
+    {
+      "name": "isStringLineChart",
+      "kind": "boolean",
+      "default": null,
+      "note": "Makes the line chart X scale use scalePoint over discrete string values instead of a…"
+    },
+    {
+      "name": "style_*",
+      "kind": "free_text",
+      "default": null,
+      "note": "Any attribute whose name starts with style_ overrides one individual style key…"
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "Only six chart types exist in v2.39.6; guessed values such as pie or area do not work.",
+    "chartStyle and chartContent are evaluated as JavaScript expressions, not parsed as strict JSON, so syntax errors fail immediately; keep them simple object literals.",
+    "Line charts with non-numeric X values need isStringLineChart=\"true\" or the numeric extent path misinterprets the data."
+  ],
+  "example": "<basis core=\"chart\"\n       run=\"atclient\"\n       datamembername=\"dashboard.sales\"\n       chartType=\"bar\"\n       x=\"month\"\n       y=\"amount\"\n       chartTitle=\"Monthly Sales\"\n       grid=\"true\"\n       legend=\"false\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/chart.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/chart",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

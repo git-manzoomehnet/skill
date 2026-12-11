@@ -1,0 +1,10 @@
+{
+  "autoRender": true,
+  "settings": {
+    "connection.web.callcommand": { "url": "./", "verb": "GET" },
+    "default.call.verb": "GET",
+    "connection.web.basiscore": { "url": "https://basispanel.ir/apicms", "verb": "POST" },
+    "default.dmnid": "__DMNID__",
+    "default.binding.regex": "/\\{##([^#]*)##\\}/"
+  }
+}

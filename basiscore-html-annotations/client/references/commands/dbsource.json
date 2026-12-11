@@ -1,0 +1,64 @@
+{
+  "command": "dbsource",
+  "family": "source",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Thin member-based source loader that serializes its own markup, sends it plus dmnid to a named connection, maps returned datasets to <member> elements by position and publishes each as commandName.memberName.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"dbsource\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "source",
+      "kind": "identifier",
+      "default": null,
+      "note": "Name of the configured connection (connection.web.*, connection.websocket.*…"
+    },
+    {
+      "name": "name",
+      "kind": "identifier",
+      "default": null,
+      "note": "Prefix of every published source id; the final id is <name>.<member name>, lowercased."
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source ids that cause the command to re-run and re-resolve its tokenized attributes."
+    },
+    {
+      "name": "*",
+      "kind": "free_text",
+      "default": null,
+      "note": "Any additional custom attribute (e.g. filter-name=\"[##data.filter.name##]\") is…"
+    }
+  ],
+  "children": [
+    "<member>"
+  ],
+  "caveats": [
+    "If the number of returned datasets differs from the number of <member> nodes the client throws \"Command '<name>' has X member(s) but Y result(s) returned from source!\".",
+    "Once a streaming connection is open the `source` attribute cannot change; changing it throws \"Source attribute can't change when socket is open\".",
+    "The request payload is the serialized outerHTML of the command (token-expanded) plus dmnid, so the backend contract depends on your markup attributes.",
+    "Using member sort or postsql requires AlaSQL; configure host.dbLibPath or loading fails with \"Error in load 'alasql'. 'DbLibPath' not configure properly in host object.\"."
+  ],
+  "example": "<basis core=\"dbsource\" source=\"bookapi\" name=\"book\" run=\"atclient\">\n  <member name=\"list\"></member>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/dbsource.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/dbsource",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

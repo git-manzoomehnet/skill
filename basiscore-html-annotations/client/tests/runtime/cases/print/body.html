@@ -1,0 +1,18 @@
+<div id="basic">
+  <basis core="print" run="atclient" datamembername="demo.products">
+    <layout><ul class="items">@child</ul></layout>
+    <face><li class="item" data-id="@id@">@name@ — @price@</li></face>
+  </basis>
+</div>
+<div id="filtered">
+  <basis core="print" run="atclient" datamembername="demo.products">
+    <face filter="instock = 1"><b>@name@</b></face>
+    <face><i>@name@</i></face>
+  </basis>
+</div>
+<div id="empty">
+  <basis core="print" run="atclient" datamembername="demo.empty">
+    <face><li>@id@</li></face>
+    <else-layout><p class="no-data">داده‌ای نیست</p></else-layout>
+  </basis>
+</div>

@@ -1,0 +1,99 @@
+{
+  "command": "select",
+  "family": "input",
+  "target": "client",
+  "authoring": "html-element",
+  "description": "Runtime behavior attached to a plain HTML <select> carrying bc-triggers: it publishes the dropdown's current node.value into the context as a BasisCore source.",
+  "required": [
+    {
+      "name": "bc-triggers",
+      "kind": "free_text",
+      "note": "DOM events that publish the selection; change is the normal choice."
+    }
+  ],
+  "optional": [
+    {
+      "name": "bc-name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Explicit source id."
+    },
+    {
+      "name": "name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Fallback source id used when bc-name is absent."
+    },
+    {
+      "name": "bc-value",
+      "kind": "free_text",
+      "default": null,
+      "note": "Inherited override; rarely needed because HTMLSelectComponent returns this.node.value…"
+    },
+    {
+      "name": "bc-keyField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Publishes the keyFieldName source option."
+    },
+    {
+      "name": "bc-statusField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Publishes the statusFieldName source option."
+    },
+    {
+      "name": "bc-merge",
+      "kind": "enum",
+      "default": null,
+      "note": "Merge behavior when the source is stored; replace is almost always the right model for a…"
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Skips publication when the expression resolves to false."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs before the final source is constructed; use it to transform the outgoing id/value…"
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs after processing completes."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Final pre-publication interception point; can prevent publication."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs after the source has been placed into context."
+    }
+  ],
+  "children": [
+    "<option>"
+  ],
+  "caveats": [
+    "Authored as a plain HTML <select> with bc-triggers, not as <basis core=\"select\">.",
+    "<select multiple> is not handled: the component reads node.value, so assume scalar publication and validate any multi-select need in your own project."
+  ],
+  "example": "<select bc-triggers=\"change\" name=\"app.status\">\n  <option value=\"draft\">Draft</option>\n  <option value=\"published\">Published</option>\n</select>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/select.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/select",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

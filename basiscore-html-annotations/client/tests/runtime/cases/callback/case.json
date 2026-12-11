@@ -1,0 +1,13 @@
+{
+  "command": "callback",
+  "title": "callback: handler runs for each publication of its trigger",
+  "host": {
+    "sources": {
+      "demo.cart": [
+        {
+          "id": 1
+        }
+      ]
+    }
+  }
+}

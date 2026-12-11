@@ -1,0 +1,5 @@
+{
+  "command": "schemalist",
+  "title": "schemalist: fetches the schema of an answer record and renders question titles",
+  "host": {}
+}

@@ -1,0 +1,14 @@
+{
+  "command": "print",
+  "title": "print: layout + face + else-layout, live update with $bc.setSource, face filter",
+  "host": {
+    "sources": {
+      "demo.products": [
+        { "id": 1, "name": "قلم", "price": 1000, "instock": 1 },
+        { "id": 2, "name": "دفتر", "price": 2500, "instock": 0 },
+        { "id": 3, "name": "کیف", "price": 9000, "instock": 1 }
+      ],
+      "demo.empty": []
+    }
+  }
+}

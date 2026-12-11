@@ -1,0 +1,517 @@
+{
+  "profile": "local",
+  "libraries": {
+    "alasql": "/vendor/alasql.min.js",
+    "basiscore": "/vendor/basiscore.min.js"
+  },
+  "date": "2026-12-11T10:24:29.230Z",
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "api",
+      "command": "api",
+      "title": "api: raw JSON under name, and the sources envelope",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: api.products Added... 2 Row(s)",
+        "info: blog.posts Added... 1 Row(s)",
+        "info: handler Added for api.products...",
+        "info: handler Added for blog.posts..."
+      ]
+    },
+    {
+      "name": "call",
+      "command": "call",
+      "title": "call: loads a fragment through connection.web.callcommand and processes it",
+      "assertions": 4,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.user Added... 1 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.user...",
+        "info: handler Added for demo.user..."
+      ]
+    },
+    {
+      "name": "callback",
+      "command": "callback",
+      "title": "callback: handler runs for each publication of its trigger",
+      "assertions": 3,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.cart Added... 1 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.cart...",
+        "info: demo.cart Updated... 1 Row(s)",
+        "info: demo.cart Updated... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "chart",
+      "command": "chart",
+      "title": "chart: bar chart draws one bar per category",
+      "assertions": 3,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.sales Added... 3 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.sales..."
+      ]
+    },
+    {
+      "name": "component",
+      "command": "component",
+      "title": "component: page-local class through core=component.local.<Name>",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "log: %s loaded from local DemoComponent"
+      ]
+    },
+    {
+      "name": "cookie",
+      "command": "cookie",
+      "title": "cookie: writes a cookie from a token",
+      "assertions": 1,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.user Added... 1 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "dbsource",
+      "command": "dbsource",
+      "title": "dbsource: web connection, results mapped to members by position",
+      "assertions": 6,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: shop.products Added... 2 Row(s)",
+        "info: shop.cats Added... 1 Row(s)",
+        "info: handler Added for shop.products...",
+        "info: handler Added for shop.cats..."
+      ]
+    },
+    {
+      "name": "form",
+      "command": "form",
+      "title": "form: plain <form bc-triggers=submit> publishes all fields as one source",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for cms.form...",
+        "info: cms.form Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "group",
+      "command": "group",
+      "title": "group: local options/sources for its children",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: page.title Added... 1 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for page.title...",
+        "info: local.items Added... 2 Row(s)",
+        "info: page.title Added... 1 Row(s)",
+        "info: handler Added for local.items..."
+      ]
+    },
+    {
+      "name": "inlinesource",
+      "command": "inlinesource",
+      "title": "inlinesource: join and sql members over host sources",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: db.students Added... 2 Row(s)",
+        "info: db.marks Added... 2 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: report.totals Added... 2 Row(s)",
+        "info: list.star Added... 3 Row(s)",
+        "info: handler Added for list.star...",
+        "info: handler Added for report.totals..."
+      ]
+    },
+    {
+      "name": "input",
+      "command": "input",
+      "title": "input: plain <input bc-triggers> publishes its value",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for app.query...",
+        "info: handler Added for app.query...",
+        "info: app.query Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "list",
+      "command": "list",
+      "title": "list: one face per row",
+      "assertions": 3,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.news Added... 2 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.news...",
+        "info: demo.news Updated... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "print",
+      "command": "print",
+      "title": "print: layout + face + else-layout, live update with $bc.setSource, face filter",
+      "assertions": 9,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.products Added... 3 Row(s)",
+        "info: demo.empty Added... 0 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.products...",
+        "info: handler Added for demo.products...",
+        "info: handler Added for demo.empty...",
+        "info: demo.products Updated... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "repeater",
+      "command": "repeater",
+      "title": "repeater: name.current per row",
+      "assertions": 1,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: app.users Added... 2 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for app.users...",
+        "info: rep.current Added... 1 Row(s)",
+        "info: handler Added for rep.current...",
+        "info: handler Added for rep.current...",
+        "info: rep.current Added... 1 Row(s)",
+        "info: handler Added for rep.current...",
+        "info: handler Added for rep.current..."
+      ]
+    },
+    {
+      "name": "schema",
+      "command": "schema",
+      "title": "schema: renders a question form from schema JSON and publishes answers",
+      "assertions": 3,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.answer...",
+        "info: handler Added for undefined...",
+        "info: demo.answer Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "schemalist",
+      "command": "schemalist",
+      "title": "schemalist: fetches the schema of an answer record and renders question titles",
+      "assertions": 2,
+      "failures": [],
+      "known": [
+        {
+          "message": "an answer that lacks one of the schema questions still renders (2.39.6 throws: reading 'answers')",
+          "holds": false
+        }
+      ],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: answer.data Added... 1 Row(s)",
+        "info: answer.partial Added... 1 Row(s)",
+        "info: handler Added for answer.data...",
+        "info: handler Added for answer.partial..."
+      ]
+    },
+    {
+      "name": "schemauploader",
+      "command": "schemauploader",
+      "title": "schemauploader: posts the schema answer JSON to url and publishes <name>.uploaded",
+      "assertions": 5,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for uploader.uploading...",
+        "info: handler Added for uploader.uploaded...",
+        "info: handler Added for undefined...",
+        "info: handler Added for demo.data...",
+        "info: demo.data Added... 1 Row(s)",
+        "info: uploader.uploading Added... 1 Row(s)",
+        "info: uploader.uploaded Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "select",
+      "command": "select",
+      "title": "select: plain <select bc-triggers> publishes the chosen value",
+      "assertions": 1,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for app.status...",
+        "info: app.status Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "tree",
+      "command": "tree",
+      "title": "tree: nested parent/child rows",
+      "assertions": 2,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.cats Added... 4 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.cats..."
+      ]
+    },
+    {
+      "name": "unknown-html",
+      "command": "unknown-html",
+      "title": "unknown-html: any element with bc-triggers (button click)",
+      "assertions": 1,
+      "failures": [],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for app.action...",
+        "info: app.action Added... 1 Row(s)"
+      ]
+    },
+    {
+      "name": "view",
+      "command": "view",
+      "title": "view: groups (level 1) and rows (level 2)",
+      "assertions": 1,
+      "failures": [],
+      "known": [
+        {
+          "message": "level-2 faces render the rows of each group (broken in client 2.39.6)",
+          "holds": false
+        }
+      ],
+      "errors": [],
+      "runtime": {
+        "bc": true,
+        "alasql": true,
+        "host": true
+      },
+      "ok": true,
+      "console": [
+        "log: \n______           _                               _ _            _   \n| ___ \\         (_)                             | (_)          | |  \n| |_/ / __ _ ___ _ ___  ___ ___  _ __ ___    ___| |_  ___ _ __ | |_ \n| ___ \\/ _` / __| / __|/ __/ _ \\| '__/ _ \\  / __| | |/ _ \\ '_ \\| __|\n| |_/ / (_| \\__ \\ \\__ \\ (_| (_) | | |  __/ | (__| | |  __/ | | | |_ \n\\____/ \\__,_|___/_|___/\\___\\___/|_|  \\___|  \\___|_|_|\\___|_| |_|\\__|\n                                                                    \n%cWelcome To BasisCore Ecosystem%c\nfollow us on https://BasisCore.com/\n\n\nversion:2.39.5  background: yellow;color: #0078C1; font-size: 2rem; font-family: Arial; font-weight: bolder color: #0078C1; font-size: 1rem; font-family: Arial;",
+        "info: demo.faq Added... 3 Row(s)",
+        "info: cms.request Added... 1 Row(s)",
+        "info: cms.cms Added... 1 Row(s)",
+        "info: handler Added for demo.faq..."
+      ]
+    }
+  ]
+}

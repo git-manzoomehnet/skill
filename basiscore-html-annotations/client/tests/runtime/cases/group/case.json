@@ -1,0 +1,13 @@
+{
+  "command": "group",
+  "title": "group: local options/sources for its children",
+  "host": {
+    "sources": {
+      "page.title": [
+        {
+          "text": "بیرون"
+        }
+      ]
+    }
+  }
+}

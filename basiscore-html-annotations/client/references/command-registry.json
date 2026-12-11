@@ -1,0 +1,132 @@
+{
+  "runtimeReference": "BasisCore.Client-v2 2.39.6 docs (https://github.com/Manzoomeh/BasisCore.Client-v2)",
+  "activation": "run=\"atclient\" on every <basis> tag (case-insensitive)",
+  "commands": {
+    "call": {
+      "family": "collection",
+      "authoring": "basis-tag",
+      "specification": "commands/call.json",
+      "runtimeTest": "tests/runtime/cases/call"
+    },
+    "group": {
+      "family": "collection",
+      "authoring": "basis-tag",
+      "specification": "commands/group.json",
+      "runtimeTest": "tests/runtime/cases/group"
+    },
+    "repeater": {
+      "family": "collection",
+      "authoring": "basis-tag",
+      "specification": "commands/repeater.json",
+      "runtimeTest": "tests/runtime/cases/repeater"
+    },
+    "component": {
+      "family": "component",
+      "authoring": "basis-tag",
+      "specification": "commands/component.json",
+      "runtimeTest": "tests/runtime/cases/component"
+    },
+    "form": {
+      "family": "input",
+      "authoring": "html-element",
+      "specification": "commands/form.json",
+      "runtimeTest": "tests/runtime/cases/form"
+    },
+    "input": {
+      "family": "input",
+      "authoring": "html-element",
+      "specification": "commands/input.json",
+      "runtimeTest": "tests/runtime/cases/input"
+    },
+    "schema": {
+      "family": "input",
+      "authoring": "basis-tag",
+      "specification": "commands/schema.json",
+      "runtimeTest": "tests/runtime/cases/schema"
+    },
+    "select": {
+      "family": "input",
+      "authoring": "html-element",
+      "specification": "commands/select.json",
+      "runtimeTest": "tests/runtime/cases/select"
+    },
+    "unknown-html": {
+      "family": "input",
+      "authoring": "html-element",
+      "specification": "commands/unknown-html.json",
+      "runtimeTest": "tests/runtime/cases/unknown-html"
+    },
+    "chart": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/chart.json",
+      "runtimeTest": "tests/runtime/cases/chart"
+    },
+    "list": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/list.json",
+      "runtimeTest": "tests/runtime/cases/list"
+    },
+    "print": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/print.json",
+      "runtimeTest": "tests/runtime/cases/print"
+    },
+    "schemalist": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/schemalist.json",
+      "runtimeTest": "tests/runtime/cases/schemalist"
+    },
+    "tree": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/tree.json",
+      "runtimeTest": "tests/runtime/cases/tree"
+    },
+    "view": {
+      "family": "renderable",
+      "authoring": "basis-tag",
+      "specification": "commands/view.json",
+      "runtimeTest": "tests/runtime/cases/view"
+    },
+    "callback": {
+      "family": "side-effect",
+      "authoring": "basis-tag",
+      "specification": "commands/callback.json",
+      "runtimeTest": "tests/runtime/cases/callback"
+    },
+    "cookie": {
+      "family": "side-effect",
+      "authoring": "basis-tag",
+      "specification": "commands/cookie.json",
+      "runtimeTest": "tests/runtime/cases/cookie"
+    },
+    "schemauploader": {
+      "family": "side-effect",
+      "authoring": "basis-tag",
+      "specification": "commands/schemauploader.json",
+      "runtimeTest": "tests/runtime/cases/schemauploader"
+    },
+    "api": {
+      "family": "source",
+      "authoring": "basis-tag",
+      "specification": "commands/api.json",
+      "runtimeTest": "tests/runtime/cases/api"
+    },
+    "dbsource": {
+      "family": "source",
+      "authoring": "basis-tag",
+      "specification": "commands/dbsource.json",
+      "runtimeTest": "tests/runtime/cases/dbsource"
+    },
+    "inlinesource": {
+      "family": "source",
+      "authoring": "basis-tag",
+      "specification": "commands/inlinesource.json",
+      "runtimeTest": "tests/runtime/cases/inlinesource"
+    }
+  }
+}

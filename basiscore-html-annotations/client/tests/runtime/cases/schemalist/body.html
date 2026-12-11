@@ -1,0 +1,12 @@
+<basis core="api" run="atclient" method="get" url="/mock/schemalist/answers.json"></basis>
+<basis core="api" run="atclient" method="get" url="/mock/schemalist/partial.json"></basis>
+<div id="out">
+  <basis core="schemalist" run="atclient" datamembername="answer.data" schemaurl="/mock/schemalist/questions" viewmode="true">
+    <face><div>@prp[55].title</div></face>
+  </basis>
+</div>
+<div id="partial">
+  <basis core="schemalist" run="atclient" datamembername="answer.partial" schemaurl="/mock/schemalist/questions" viewmode="true">
+    <face><div>@prp[55].title</div></face>
+  </basis>
+</div>

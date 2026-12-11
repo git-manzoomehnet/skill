@@ -1,0 +1,54 @@
+{
+  "setting": {
+    "keepalive": true
+  },
+  "sources": [
+    {
+      "options": {
+        "tableName": "schema.data",
+        "keyFieldName": null,
+        "statusFieldName": null,
+        "mergeType": 0
+      },
+      "data": [
+        {
+          "schemaId": 1168,
+          "schemaVersion": "1.0",
+          "lid": 1,
+          "paramUrl": "/1168",
+          "questions": [
+            {
+              "prpId": 1,
+              "typeId": 1,
+              "title": "فایل",
+              "multi": false,
+              "parts": [
+                {
+                  "part": 1,
+                  "viewType": "blob",
+                  "multiple": true,
+                  "uploadToken": "tok",
+                  "validations": {
+                    "required": false
+                  }
+                }
+              ]
+            },
+            {
+              "prpId": 2,
+              "typeId": 1,
+              "title": "عنوان",
+              "multi": false,
+              "parts": [
+                {
+                  "part": 1,
+                  "viewType": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

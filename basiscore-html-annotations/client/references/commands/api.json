@@ -1,0 +1,122 @@
+{
+  "command": "api",
+  "family": "source",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Fetch-driven source command that builds a browser Request, executes it, parses the JSON response and publishes either the envelope-defined sources or one fallback source.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"api\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "url",
+      "kind": "url",
+      "default": null,
+      "note": "Request URL; may contain token bindings that are resolved before the fetch."
+    },
+    {
+      "name": "method",
+      "kind": "enum",
+      "default": null,
+      "note": "HTTP method, uppercased before the Request is created."
+    },
+    {
+      "name": "body",
+      "kind": "free_text",
+      "default": null,
+      "note": "Passed directly into RequestInit.body; objects are NOT serialized for you, so supply a…"
+    },
+    {
+      "name": "name",
+      "kind": "source_ref",
+      "default": "cms.api",
+      "note": "Fallback source id used only when the JSON response has no `sources` envelope."
+    },
+    {
+      "name": "Content-Type",
+      "kind": "free_text",
+      "default": null,
+      "note": "Added as a request header when present and non-empty."
+    },
+    {
+      "name": "noCache",
+      "kind": "boolean",
+      "default": null,
+      "note": "When true adds pragma: no-cache and cache-control: no-cache request headers."
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Re-runs the command when the listed sources are published."
+    },
+    {
+      "name": "events",
+      "kind": "free_text",
+      "default": null,
+      "note": "Re-runs the command on DOM, document, window or timer events (e.g. timer.30000)."
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Guards execution."
+    },
+    {
+      "name": "ignoreNullSource",
+      "kind": "boolean",
+      "default": null,
+      "note": "Suppresses execution on a null trigger, useful so the command only runs after a…"
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Receives {context, node, request, response}; assigning args.response replaces the default"
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Receives {context, node, request, response, results}; assigning args.results (Data[])…"
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Execution guard hook before the command runs."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook after the command completes."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "`name` only controls the output in the plain-JSON fallback path; when the response contains a `sources` array the ids come from sources[*].options.tableName.",
+    "Child <member> elements are NOT inspected by APIComponent; treat them as legacy decoration.",
+    "The default parser calls response.json(); non-JSON endpoints require OnProcessed to do their own parsing.",
+    "When OnProcessed exists the default JSON mapping is skipped entirely and you own parsing, Data creation and source ids."
+  ],
+  "example": "<basis core=\"api\"\n       run=\"atclient\"\n       url=\"/api/products\"\n       method=\"get\"\n       name=\"products\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/api.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/api",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

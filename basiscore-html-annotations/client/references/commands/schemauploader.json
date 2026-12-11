@@ -1,0 +1,85 @@
+{
+  "command": "schemauploader",
+  "family": "side-effect",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Two-phase persistence helper for schema answers containing files: it swaps embedded File objects for generated blob ids, posts the answer JSON, then uploads each binary once the server returns usedforid.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"schemauploader\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source to watch; only the first row is processed and it may be the answer itself or a…"
+    },
+    {
+      "name": "name",
+      "kind": "identifier",
+      "default": null,
+      "note": "Base name for the published status sources <name>.uploading and <name>.uploaded."
+    },
+    {
+      "name": "url",
+      "kind": "url",
+      "default": null,
+      "note": "Endpoint that receives the JSON answer POST; the response must contain usedforid."
+    },
+    {
+      "name": "blob",
+      "kind": "url",
+      "default": null,
+      "note": "File-upload endpoint receiving multipart/form-data; falls back to url when omitted. May…"
+    },
+    {
+      "name": "noCache",
+      "kind": "boolean",
+      "default": null,
+      "note": "When true adds pragma: no-cache and cache-control: no-cache to the JSON request."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "The one clearly wired hook; receives the outgoing Request and may supply a custom…"
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Present in the base class model but not visibly invoked by the inspected…"
+    },
+    {
+      "name": "Content-Type",
+      "kind": "free_text",
+      "default": null,
+      "note": "Token is read in the constructor but the inspected implementation still hardcodes…"
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "Only rows[0] is processed, so bind it to a source representing ONE answer payload, never a list of records.",
+    "If the JSON endpoint does not return usedforid the file-upload phase cannot complete.",
+    "Content-Type is not functionally effective for the JSON request in this build, and OnProcessed is not clearly invoked; prefer observing the status sources."
+  ],
+  "example": "<basis core=\"schemauploader\"\n       run=\"atclient\"\n       datamembername=\"demo.data\"\n       name=\"uploader\"\n       url=\"/blob/answer-json\"\n       blob=\"/blob/answer-blob\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/schemauploader.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/schemauploader",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

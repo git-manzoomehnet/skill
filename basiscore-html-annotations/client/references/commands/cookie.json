@@ -1,0 +1,66 @@
+{
+  "command": "cookie",
+  "family": "side-effect",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Declarative wrapper around document.cookie that builds a name=value string with optional max-age and path and writes it to the browser.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"cookie\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "name",
+      "kind": "free_text",
+      "default": null,
+      "note": "Cookie key; effectively required since the implementation calls name.trim() without…"
+    },
+    {
+      "name": "value",
+      "kind": "free_text",
+      "default": null,
+      "note": "Cookie value; falls back to an empty string when the evaluated value is missing. Usually…"
+    },
+    {
+      "name": "max-age",
+      "kind": "integer",
+      "default": null,
+      "note": "Optional cookie max-age in seconds appended as ;max-age=<value>."
+    },
+    {
+      "name": "path",
+      "kind": "free_text",
+      "default": null,
+      "note": "Optional cookie path appended as ;path=<value> when non-empty."
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source ids that cause the cookie to be rewritten with re-resolved bindings."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "The command does NOT republish cms.cookie; that built-in source is a startup snapshot of document.cookie, so keep reactive state in a normal source and treat the cookie as persistence only.",
+    "domain, expires, secure, SameSite, HttpOnly, priority and partitioned are not read by CookieComponent in this version; do not use it for secure session cookies."
+  ],
+  "example": "<basis core=\"cookie\"\n       run=\"atclient\"\n       name=\"last_time\"\n       value=\"[##cms.cms.time2##]\"\n       max-age=\"55\"\n       path=\"/\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/cookie.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/cookie",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

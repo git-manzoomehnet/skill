@@ -1,0 +1,152 @@
+{
+  "command": "schema",
+  "family": "input",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Metadata-driven form engine that loads a question schema, builds sections and controls per part viewType, validates values and publishes a schema-aware change payload to a result source.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"schema\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "schemaUrl",
+      "kind": "url",
+      "default": null,
+      "note": "Base URL used to fetch the question schema; combined with paramUrl when present."
+    },
+    {
+      "name": "paramUrl",
+      "kind": "free_text",
+      "default": null,
+      "note": "Optional path suffix appended to schemaUrl; in edit/view mode it falls back to…"
+    },
+    {
+      "name": "displayMode",
+      "kind": "enum",
+      "default": null,
+      "note": "Selects the rendering mode."
+    },
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Answer source to populate the form from."
+    },
+    {
+      "name": "button",
+      "kind": "css_selector",
+      "default": null,
+      "note": "CSS selector passed to document.querySelectorAll to bind click handlers that collect the…"
+    },
+    {
+      "name": "resultSourceId",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source that receives the collected answer payload when validation succeeds; this is the…"
+    },
+    {
+      "name": "errorResultSourceId",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source that receives a validation-failed signal (a boolean flag, not a structured error…"
+    },
+    {
+      "name": "callback",
+      "kind": "identifier",
+      "default": null,
+      "note": "Field-level interaction hook passed into question parts; NOT the submit callback."
+    },
+    {
+      "name": "schemaCallback",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global async function (context, schemaUrl) that overrides schema loading and must return…"
+    },
+    {
+      "name": "cell",
+      "kind": "integer",
+      "default": null,
+      "note": "Column count used by the default skin layout manager (QuestionCellManager)."
+    },
+    {
+      "name": "filesPath",
+      "kind": "free_text",
+      "default": null,
+      "note": "Prefix prepended to file.url when rendering previously uploaded files in upload/blob…"
+    },
+    {
+      "name": "direction",
+      "kind": "enum",
+      "default": "rtl",
+      "note": "Fallback text direction when the schema data does not supply its own; schema.direction…"
+    },
+    {
+      "name": "skin",
+      "kind": "enum",
+      "default": "default",
+      "note": "Layout skin; template2 switches from QuestionCellManager to QuestionGridManager."
+    },
+    {
+      "name": "min_width",
+      "kind": "integer",
+      "default": null,
+      "note": "Minimum width used by the html part control when sizing its iframe popup."
+    },
+    {
+      "name": "max_width",
+      "kind": "integer",
+      "default": null,
+      "note": "Maximum width used by the html part control when sizing its iframe popup."
+    },
+    {
+      "name": "min_height",
+      "kind": "integer",
+      "default": null,
+      "note": "Minimum height used by the html part control when sizing its iframe popup."
+    },
+    {
+      "name": "max_height",
+      "kind": "integer",
+      "default": null,
+      "note": "Maximum height used by the html part control when sizing its iframe popup."
+    },
+    {
+      "name": "options",
+      "kind": "identifier",
+      "default": null,
+      "note": "Name of a global variable evaluated at runtime and passed into validation configuration…"
+    },
+    {
+      "name": "qs_*",
+      "kind": "free_text",
+      "default": null,
+      "note": "Any attribute starting with qs_ becomes a query-string value (qs_rKey=\"www\" -> rKey=www)…"
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "`callback` is a field-level interaction hook, not the submit mechanism; submission is handed off through resultSourceId, and schemaCallback only overrides schema loading.",
+    "The shipped TypeScript source uses skin values `default` and `template2`; the older `template1` label from the short reference does not match the code.",
+    "`button` uses document.querySelectorAll globally, so a broad selector will bind every matching button on the page to this form.",
+    "callback, schemaCallback and options are resolved with eval, so the referenced names must be global and explicit."
+  ],
+  "example": "<basis core=\"schema\"\n       run=\"atclient\"\n       schemaUrl=\"/schema/questions/1161\"\n       displayMode=\"new\"\n       button=\"[data-btn-add]\"\n       resultSourceId=\"demo.data\"\n       errorResultSourceId=\"demo.error\"\n       qs_rKey=\"www\"\n       qs_name=\"haha\"\n       direction=\"rtl\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/schema.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/schema",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

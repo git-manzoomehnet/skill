@@ -1,0 +1,13 @@
+{
+  "command": "cookie",
+  "title": "cookie: writes a cookie from a token",
+  "host": {
+    "sources": {
+      "demo.user": [
+        {
+          "code": "u42"
+        }
+      ]
+    }
+  }
+}

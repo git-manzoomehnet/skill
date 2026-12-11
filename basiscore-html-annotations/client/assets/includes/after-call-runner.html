@@ -1,0 +1,26 @@
+<!-- Put this at the end of scripts.html (a client Call). It runs every <script type="text/bc-after-call"> in document order once all client Calls are filled. -->
+<script>
+/* اجرای اسکریپت‌ها بعد از Call: Callهای کلاینتی بعد از load و به‌صورت موازی پر می‌شوند،
+   پس هر <script type="text/bc-after-call"> صبر می‌کند تا همه Callها جایگزین شوند و بعد به ترتیب سند اجرا می‌شود. */
+(function(){
+  /* هر Call بین کامنت BC:START و BC:END خودش است؛ وقتی بینشان عنصری غیر از تگ basis باشد، آن Call پر شده است */
+  function calls(){const w=document.createTreeWalker(document,NodeFilter.SHOW_COMMENT),st={},out=[];
+    while(w.nextNode()){const d=w.currentNode.data;let m=d.match(/BC:START id="([^"]+)"[^]*command="call"/);if(m)st[m[1]]=w.currentNode;
+      else if((m=d.match(/BC:END id="([^"]+)"/))&&st[m[1]])out.push([st[m[1]],w.currentNode])}return out}
+  function filled(c){const r=document.createRange();r.setStartAfter(c[0]);r.setEndBefore(c[1]);
+    return [...r.cloneContents().querySelectorAll('*')].some(e=>e.nodeName!=='BASIS')}
+  const pending=()=>calls().some(c=>!filled(c));
+  function runAll(){
+    const add=window.addEventListener;
+    window.addEventListener=function(t,f,o){if(t==='load'&&document.readyState==='complete'){setTimeout(f,0);return}return add.call(window,t,f,o)};
+    try{document.querySelectorAll('script[type="text/bc-after-call"]').forEach(old=>{const s=document.createElement('script');s.textContent=old.textContent;old.replaceWith(s)})}
+    finally{window.addEventListener=add}
+    document.dispatchEvent(new Event('bc:calls-ready'));
+  }
+  let done=false;const go=()=>{if(done)return;done=true;runAll()};
+  if(!pending())go();
+  else{const mo=new MutationObserver(()=>{if(!pending()){mo.disconnect();go()}});mo.observe(document.documentElement,{childList:true,subtree:true});
+    /* اگر یک Call دیر یا هیچ‌وقت پر نشد، صفحه نامرئی نماند: بعد از ۴ ثانیه به هر حال اجرا شود */
+    setTimeout(()=>{mo.disconnect();go()},4000)}
+})();
+</script>

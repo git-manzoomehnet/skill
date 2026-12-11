@@ -1,0 +1,10 @@
+<basis core="dbsource" run="atclient" source="shop" name="shop">
+  <member name="products"></member>
+  <member name="cats"></member>
+</basis>
+<div id="p">
+  <basis core="print" run="atclient" datamembername="shop.products"><face><i>@title@</i></face></basis>
+</div>
+<div id="c">
+  <basis core="print" run="atclient" datamembername="shop.cats"><face><b>@name@</b></face></basis>
+</div>
