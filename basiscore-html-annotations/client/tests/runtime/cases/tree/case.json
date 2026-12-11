@@ -1,0 +1,32 @@
+{
+  "command": "tree",
+  "title": "tree: nested parent/child rows",
+  "host": {
+    "sources": {
+      "demo.cats": {
+        "data": [
+          {
+            "id": 1,
+            "pid": null,
+            "name": "دیجیتال"
+          },
+          {
+            "id": 2,
+            "pid": 1,
+            "name": "موبایل"
+          },
+          {
+            "id": 3,
+            "pid": 1,
+            "name": "لپ‌تاپ"
+          },
+          {
+            "id": 4,
+            "pid": null,
+            "name": "کتاب"
+          }
+        ]
+      }
+    }
+  }
+}

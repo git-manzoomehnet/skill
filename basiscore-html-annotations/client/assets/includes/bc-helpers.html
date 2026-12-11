@@ -1,0 +1,9 @@
+<!-- Page-level helpers used by print OnProcessing. A plain <script> (not bc-after-call): the runtime calls them while rendering. -->
+<script>
+/* face در کلاینت به‌صورت XML پارس می‌شود؛ HTML خام API (مثل <br> بسته‌نشده یا &) آن را می‌شکند.
+   این تابع هر مقدار متنی دارای < یا & را به XHTML معتبر تبدیل می‌کند. */
+function bcSafeHtml(a){const xs=new XMLSerializer();(a.source.rows||[]).forEach(r=>Object.keys(r).forEach(k=>{const v=r[k];if(typeof v!=='string'||!/[<&]/.test(v))return;
+  const d=document.createElement('div');d.innerHTML=v;r[k]=[...d.childNodes].map(n=>xs.serializeToString(n)).join('').replace(/ xmlns="http:\/\/www\.w3\.org\/1999\/xhtml"/g,'')}))}
+/* image columns: strip the leading / (the site URL is written before it) and rename sized columns 00240X00300prp -> size_00240X00300prp */
+function bcSizedImages(a){bcSafeHtml(a);(a.source.rows||[]).forEach(r=>Object.keys(r).forEach(k=>{let v=r[k];if(/^\d+X\d+prp$/i.test(k)||/^(image|largeimg|smallimg)$/i.test(k)){if(typeof v==='string')v=v.replace(/^\/+/,'');delete r[k];r[/^\d/.test(k)?'size_'+k:k.toLowerCase()]=v}}))}
+</script>

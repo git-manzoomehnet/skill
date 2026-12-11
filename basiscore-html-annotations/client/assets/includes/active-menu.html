@@ -1,0 +1,11 @@
+<!-- End of header.html: sets class="active" from the page file name, then body data-parent, then a data-page alias map (edit byPage per project). -->
+<script>
+/* حالت فعال منوی اصلی؛ چون هدر بین همه صفحات مشترک است، class="active" اینجا ست می‌شود */
+(function(){
+  const cur=location.pathname.split('/').pop()||'index.html',par=document.body.dataset.parent||'';
+  const as=[...document.querySelectorAll('#menu>ul>li>a')],f=h=>as.find(a=>a.getAttribute('href')===h);
+  /* اگر نه خود صفحه و نه والدش در منو بود، از روی data-page بدنه (مثلاً صفحه‌های محصول ← محصولات) */
+  const byPage={products:'categories.html'}[document.body.dataset.page];
+  const a=f(cur)||(par!=='index.html'&&f(par))||(byPage&&f(byPage));if(a)a.classList.add('active');
+})();
+</script>

@@ -1,0 +1,6 @@
+<button id="save" type="button">ثبت</button>
+<div id="out">
+  <basis core="schema" run="atclient" schemaurl="/mock/schemauploader/questions/1168" displaymode="new" button="#save" resultsourceid="demo.data"></basis>
+</div>
+<basis core="schemauploader" run="atclient" datamembername="demo.data" name="uploader" url="/mock/schemauploader/answer-json.json" blob="/mock/schemauploader/blob.json"></basis>
+<basis core="callback" run="atclient" triggers="uploader.uploading uploader.uploaded" method="record"></basis>

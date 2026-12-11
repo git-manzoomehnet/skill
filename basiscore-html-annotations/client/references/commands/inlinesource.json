@@ -1,0 +1,46 @@
+{
+  "command": "inlinesource",
+  "family": "source",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Client-side derived-source factory that executes each child <member> in memory and publishes one source per member named commandName.memberName in lowercase.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"inlinesource\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "name",
+      "kind": "identifier",
+      "default": null,
+      "note": "Prefix of every published source id; the final id is <name>.<member name>, lowercased."
+    }
+  ],
+  "children": [
+    "<member>"
+  ],
+  "caveats": [
+    "The published id is <name>.<member>, never the command name alone, and it is lowercased regardless of how it was authored.",
+    "Only format=\"join\" and format=\"sql\" are validated in the inspected client bundle; raw <row>-style member markup is not validated client behavior.",
+    "join lefttblcol/righttblcol must have exactly three parts (source.member.column); anything else throws.",
+    "join output columns are aliased as <source>_<member>_<field> (e.g. db_data1_name), so templates and follow-up SQL must use the aliased names."
+  ],
+  "example": "<basis core=\"inlinesource\" name=\"list\" run=\"atclient\">\n  <member name=\"star\" format=\"join\"\n          lefttblcol=\"db.data1.id\"\n          righttblcol=\"db.data2.studentid\"\n          jointype=\"leftjoin\" />\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/inlinesource.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/inlinesource",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

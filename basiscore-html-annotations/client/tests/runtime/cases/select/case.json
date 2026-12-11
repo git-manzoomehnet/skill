@@ -1,0 +1,5 @@
+{
+  "command": "select",
+  "title": "select: plain <select bc-triggers> publishes the chosen value",
+  "host": {}
+}

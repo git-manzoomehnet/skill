@@ -1,0 +1,22 @@
+<!-- Put this at the top of scripts.html. Pair it with the CSS rule:
+     .rv .reveal{opacity:0;transform:translateY(40px);transition:1s var(--ease)}
+     .rv .reveal.in{opacity:1;transform:none}
+     (never a bare .reveal{opacity:0}: content must stay visible if this script does not run) -->
+<script>
+/* انیمیشن ورود (.reveal) + شمارنده؛ مستقل از runner و از زمان رسیدن داده.
+   .reveal فقط وقتی مخفی است که این اسکریپت اجرا شده باشد (html.rv)؛ اگر به هر دلیل اجرا نشد، محتوا دیده می‌شود. */
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+    if(!en.isIntersecting)return;en.target.classList.add('in');
+    en.target.querySelectorAll('[data-count]').forEach(el=>{const end=+el.dataset.count,t0=performance.now();
+      (function k(t){const p=Math.min(1,(t-t0)/1800),v=1-Math.pow(1-p,3);el.textContent=Math.round(end*v).toLocaleString('fa-IR')+(p===1?'+':'');if(p<1)requestAnimationFrame(k)})(t0)});
+    io.unobserve(en.target)}),{threshold:.08});
+  function watchReveal(root){root=root||document;if(root.matches&&root.matches('.reveal:not(.in)'))io.observe(root);root.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el))}
+  window.watchReveal=watchReveal;
+  document.documentElement.classList.add('rv');
+  watchReveal();
+  /* هر .reveal که بعداً با Call یا print بیاید */
+  new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1)watchReveal(n)}).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>

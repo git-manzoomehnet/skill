@@ -1,0 +1,5 @@
+{
+  "command": "schema",
+  "title": "schema: renders a question form from schema JSON and publishes answers",
+  "host": {}
+}

@@ -1,0 +1,16 @@
+{
+  "order": ["alasql", "basiscore", "host"],
+  "placement": "end of <body>, right before </body>",
+  "profiles": {
+    "production": {
+      "alasql": "https://cdn.basiscore.net/_js/alasql.min.js",
+      "basiscore": "https://basispanel.ir/asset/js/basiscore.2.39.7.js"
+    },
+    "local": {
+      "alasql": "/vendor/alasql.min.js",
+      "basiscore": "/vendor/basiscore.min.js",
+      "note": "Offline test profile only: npm alasql + npm basiscore 2.39.6, served by tests/runtime/runner.js. Never used in delivered pages."
+    }
+  },
+  "default": "production"
+}

@@ -1,0 +1,46 @@
+{
+  "setting": {
+    "keepalive": true
+  },
+  "sources": [
+    {
+      "options": {
+        "tableName": "answer.partial",
+        "keyFieldName": null,
+        "statusFieldName": null,
+        "mergeType": 0
+      },
+      "data": [
+        {
+          "usedForId": 9,
+          "schemaId": 1161,
+          "paramUrl": "/1161",
+          "schemaVersion": "1.1",
+          "lid": 1,
+          "lastUpdate": "",
+          "properties": [
+            {
+              "prpId": 55,
+              "answers": [
+                {
+                  "id": 1,
+                  "parts": [
+                    {
+                      "part": 1,
+                      "values": [
+                        {
+                          "id": 10,
+                          "value": "x"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

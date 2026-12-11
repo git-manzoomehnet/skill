@@ -1,0 +1,28 @@
+{
+  "command": "inlinesource",
+  "title": "inlinesource: join and sql members over host sources",
+  "host": {
+    "sources": {
+      "db.students": [
+        {
+          "id": 1,
+          "name": "علی"
+        },
+        {
+          "id": 2,
+          "name": "سارا"
+        }
+      ],
+      "db.marks": [
+        {
+          "studentid": 1,
+          "mark": 18
+        },
+        {
+          "studentid": 1,
+          "mark": 20
+        }
+      ]
+    }
+  }
+}

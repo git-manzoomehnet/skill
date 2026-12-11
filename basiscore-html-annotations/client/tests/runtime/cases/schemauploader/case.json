@@ -1,0 +1,5 @@
+{
+  "command": "schemauploader",
+  "title": "schemauploader: posts the schema answer JSON to url and publishes <name>.uploaded",
+  "host": {}
+}

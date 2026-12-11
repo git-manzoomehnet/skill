@@ -1,0 +1,22 @@
+{
+  "command": "chart",
+  "title": "chart: bar chart draws one bar per category",
+  "host": {
+    "sources": {
+      "demo.sales": [
+        {
+          "month": "فروردین",
+          "amount": 10
+        },
+        {
+          "month": "اردیبهشت",
+          "amount": 25
+        },
+        {
+          "month": "خرداد",
+          "amount": 15
+        }
+      ]
+    }
+  }
+}

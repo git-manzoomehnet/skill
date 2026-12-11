@@ -1,0 +1,87 @@
+{
+  "command": "print",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "General-purpose row renderer that iterates a source member and renders one <face> template per row, optionally wrapped in <layout> or replaced by <else-layout>.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"print\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Selects the source member to render; a wrong value is the most common reason nothing…"
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Conditionally enables the whole command; different from face-level filter which only…"
+    },
+    {
+      "name": "ignoreNullSource",
+      "kind": "boolean",
+      "default": null,
+      "note": "Controls behavior when the bound source is missing or null so a missing source is not a…"
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Space-separated source ids; the command re-runs when any of them is published."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; intercepts and can transform the source before rendering."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; observes the processed result."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook before DOM output is written."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global function name; hook after DOM rendering completes."
+    }
+  ],
+  "children": [
+    "<face>",
+    "<layout>",
+    "<else-layout>"
+  ],
+  "caveats": [
+    "When print renders nothing, verify datamembername first; it is the most frequent error."
+  ],
+  "example": "<basis core=\"print\" datamembername=\"inlineSource.products\" run=\"atclient\">\n  <face>\n    <div>@name@ — @price@</div>\n  </face>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/print.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/print",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

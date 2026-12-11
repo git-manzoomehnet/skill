@@ -1,0 +1,121 @@
+{
+  "command": "input",
+  "family": "input",
+  "target": "client",
+  "authoring": "html-element",
+  "description": "Runtime behavior attached to a plain HTML <input> carrying bc-triggers: on each listed DOM event it resolves a source id and value and publishes them as a BasisCore source.",
+  "required": [
+    {
+      "name": "bc-triggers",
+      "kind": "free_text",
+      "note": "Space-separated DOM events on the element itself (keyup, change, click, ...); without it the runtime does not"
+    }
+  ],
+  "optional": [
+    {
+      "name": "bc-name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Explicit source id; wins over name when both are present."
+    },
+    {
+      "name": "name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Fallback source id used when bc-name is absent."
+    },
+    {
+      "name": "bc-value",
+      "kind": "free_text",
+      "default": null,
+      "note": "Overrides the value that will be published instead of the element's current .value."
+    },
+    {
+      "name": "bc-off-value",
+      "kind": "free_text",
+      "default": "off",
+      "note": "Value published by an unchecked checkbox; the literal string \"off\" is used when it is…"
+    },
+    {
+      "name": "bc-keyField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Sets the keyFieldName source option when publishing."
+    },
+    {
+      "name": "bc-statusField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Sets the statusFieldName source option when publishing."
+    },
+    {
+      "name": "bc-merge",
+      "kind": "enum",
+      "default": null,
+      "note": "Merge behavior of the published source; the MergeType enum in the inspected source…"
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Skips publication when the expression evaluates to false."
+    },
+    {
+      "name": "ignoreNullSource",
+      "kind": "boolean",
+      "default": null,
+      "note": "Matters mainly when the component is triggered by BasisCore sources rather than direct…"
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "BasisCore source ids that make the input re-publish its current value; different from…"
+    },
+    {
+      "name": "events",
+      "kind": "free_text",
+      "default": null,
+      "note": "Inherited event-based triggering; less common for input components."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs before publication and can mutate the outgoing id and value (best place to normalize"
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs after processing."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs before the source is committed and can prevent publication."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Runs after the source is committed."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "Authored as a plain HTML <input> with bc-triggers, not as <basis core=\"input\">; no shipped example uses the basis-tag form.",
+    "Checkboxes normally publish value strings, not booleans: checked publishes bc-value or .value, unchecked publishes bc-off-value or \"off\"."
+  ],
+  "example": "<input bc-triggers=\"keyup\" name=\"app.query\" />",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/input.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/input",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

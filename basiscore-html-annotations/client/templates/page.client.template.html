@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{##seo.page.title|(__TITLE__)##}</title>
+<!-- BC:START id="call.styles" target="client" command="call" file="styles.html" -->
+<basis core="call" run="atclient" file="styles.html"></basis>
+<!-- BC:END id="call.styles" -->
+</head>
+<body data-page="__PAGE__">
+<!-- BC:START id="call.header" target="client" command="call" file="header.html" -->
+<basis core="call" run="atclient" file="header.html"></basis>
+<!-- BC:END id="call.header" -->
+
+<!-- BC:START id="__PAGE__.data" target="client" command="dbsource" source="basiscore" -->
+<basis core="dbsource" run="atclient" source="basiscore" name="db" lid="1" mid="__MID__" catid="{##cms.query.catid|(__CATID__)##}">
+  <member name="list" type="list" perpage="9" pageno="{##cms.query.pageno|(1)##}"></member>
+</basis>
+<!-- BC:END id="__PAGE__.data" -->
+
+<div class="__CONTAINER_CLASS__">
+  <!-- BC:START id="__PAGE__.list" target="client" command="print" source="db.list" -->
+  <basis core="print" run="atclient" datamembername="db.list" OnProcessing="bcSizedImages">
+    <face><script type="text/template"><a href="@link@" class="card"><img src="__SITE_URL__@image@" alt="@title@" /><h3>@title@</h3></a></script></face>
+    <else-layout><script type="text/template"><p>__EMPTY_MESSAGE__</p></script></else-layout>
+  </basis>
+  <!-- BC:END id="__PAGE__.list" -->
+</div>
+
+<!-- BC:START id="call.footer" target="client" command="call" file="footer.html" -->
+<basis core="call" run="atclient" file="footer.html"></basis>
+<!-- BC:END id="call.footer" -->
+<!-- BC:START id="call.scripts" target="client" command="call" file="scripts.html" -->
+<basis core="call" run="atclient" file="scripts.html"></basis>
+<!-- BC:END id="call.scripts" -->
+<script type="text/bc-after-call">
+/* page UI script: runs after every client Call is filled */
+</script>
+<!-- paste assets/includes/bc-helpers.html here -->
+<!-- run_client.py setup puts AlaSQL, BasisCore and var host here, right before </body> -->
+</body>
+</html>

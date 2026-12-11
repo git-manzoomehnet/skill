@@ -1,0 +1,5 @@
+{
+  "command": "input",
+  "title": "input: plain <input bc-triggers> publishes its value",
+  "host": {}
+}

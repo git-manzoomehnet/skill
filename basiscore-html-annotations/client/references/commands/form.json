@@ -1,0 +1,87 @@
+{
+  "command": "form",
+  "family": "input",
+  "target": "client",
+  "authoring": "html-element",
+  "description": "Runtime behavior attached to a plain HTML <form> carrying bc-triggers: it serializes the form through the browser FormData API into one structured object and publishes it as a single source.",
+  "required": [
+    {
+      "name": "bc-triggers",
+      "kind": "free_text",
+      "note": "DOM events that publish the whole form; submit is the normal choice and the default browser submit is prevente"
+    }
+  ],
+  "optional": [
+    {
+      "name": "bc-name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Explicit source id; wins over name."
+    },
+    {
+      "name": "name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Fallback source id used when bc-name is absent."
+    },
+    {
+      "name": "bc-merge",
+      "kind": "enum",
+      "default": null,
+      "note": "Merge behavior when the source is updated; replace is usually clearest because a form…"
+    },
+    {
+      "name": "bc-keyField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Inherited publishing option; matters more in repeated row-based scenarios."
+    },
+    {
+      "name": "bc-statusField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Inherited publishing option; matters more in repeated row-based scenarios."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook before publication; useful for payload reshaping or validation."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook after processing."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook before the source is committed to context."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook after the source is committed to context."
+    }
+  ],
+  "children": [
+    "<input>",
+    "<select>"
+  ],
+  "caveats": [
+    "Sparse arrays are compacted with val.filter(String), so missing intermediate indices do not survive; treat indices as authoring hints."
+  ],
+  "example": "<form bc-triggers=\"submit\" name=\"cms.form\">\n  <input name=\"fname\" />\n  <input name=\"lname\" />\n  <input type=\"submit\" />\n</form>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/form.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/form",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

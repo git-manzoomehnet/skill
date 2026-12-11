@@ -1,0 +1,13 @@
+{
+  "command": "dbsource",
+  "title": "dbsource: web connection, results mapped to members by position",
+  "host": {
+    "settings": {
+      "connection.web.shop": {
+        "url": "/mock/dbsource/shop.json",
+        "verb": "POST"
+      },
+      "default.dmnid": "1001"
+    }
+  }
+}

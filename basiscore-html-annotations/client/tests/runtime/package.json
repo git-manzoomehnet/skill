@@ -1,0 +1,10 @@
+{
+  "name": "basiscore-client-runtime-tests",
+  "private": true,
+  "description": "Runs every client command case in headless Chrome. Built pages come from run_client.py test.",
+  "dependencies": {
+    "alasql": "^4.6.0",
+    "basiscore": "2.39.6",
+    "playwright-core": "^1.48.0"
+  }
+}

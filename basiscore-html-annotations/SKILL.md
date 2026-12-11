@@ -1,14 +1,46 @@
 ---
 name: basiscore-html-annotations
-description: Analyze static website front ends, annotate dynamic and shared CALL regions, request only project-specific IDs, and convert reviewed pages into BasisCore Server BC and INC files with learned source schemas, filters and data contracts. Preserve original CSS and JavaScript.
+description: Convert static website front ends into BasisCore, for two independent targets. Server - analyze and annotate pages, request only project-specific IDs, and generate BasisCore Server BC and INC files. Client - browser-rendered pages with basis run=atclient commands, client Calls for shared parts, the AlaSQL and BasisCore 2.39.7 libraries and the client settings at the end of the page. Preserve original CSS and JavaScript.
 ---
-# BasisCore HTML Annotations — v0.3.0-dev.36
+# BasisCore HTML Annotations
 
-## Mandatory current workflow
+This skill has two separate parts that share only this file. Commands with the same name
+(print, view, list, tree, repeater, dbsource, ...) have different syntax on server and client:
+never use one part's specs, scripts, examples or tests for the other.
+
+## Step 0: choose the target (mandatory)
+
+| The user wants | Target | Read first |
+|---|---|---|
+| `.bc` / `.inc` files, server rendering, DBSource, CALL/INC includes | **Server** (default) | `AGENTS.md`, then the server section below |
+| browser rendering, `run="atclient"`, client settings (`host`), `$bc`, live/AJAX data | **Client** | `client/CLIENT.md` only |
+
+If the request does not say, ask once which target is wanted. Do not mix targets in one output
+unless the user explicitly asks for a hybrid page.
+
+## Client target
+
+Read `client/CLIENT.md`; it overrides everything else for client work. Use only files under
+`client/` and `python client/scripts/run_client.py setup | check | test`. Every client page ends,
+right before `</body>`, with the page setup block: AlaSQL, then
+`https://basispanel.ir/asset/js/basiscore.2.39.7.js`, then `var host = {...}` (connection
+`https://basispanel.ir/apicms`, `{##…##}` tokens via `default.binding.regex`). Every `<basis>`
+must carry `run="atclient"`. Always ask the user for the dmnid, the site URL and project-specific
+ids, and get a real API response before writing field names. To convert a static front end,
+follow `client/references/CONVERSION.md` and `client/references/BASISPANEL_DATA.md`.
+
+The older client files inside the server part (`scripts/convert_client.py`,
+`references/CLIENT_CONVERSION.md`, `references/CLIENT_COMMAND_COOKBOOK.md`,
+`generated/client-widgets.template.html`, `generated/hybrid-page.template.html`, and the `client`
+sections of `references/commands/*.json`) are legacy and frozen. Never use them for client work.
+
+## Server target (v0.3.0-dev.36)
+
+### Mandatory current workflow
 
 **dev.36 URL policy (read first):** Read `references/PROJECT_WORKFLOW_dev36.md`. All internal server-output URLs must begin with `/`, including static/dynamic links, assets, and generated INC files. Preserve full URL fields, social links, canonical, CDN bindings, protocol URLs, query-only pagination, and anchors. Engine normalizes and verifies; preview and external CSS/JS are unchanged.
 
-**dev.35 native server modules:** Read `references/PROJECT_WORKFLOW_dev35.md`. Inventory, annotate and generate native `paging` and `comments` when present in design. Comments are `mode:comment`, never Schema; deliver actual `captcha.bc`, `add-comment.bc` and one shared `js/basis-comments.js`. Use native paging bound to the existing list member; preserve actual design and routes. Client-side module development is paused.
+**dev.35 native server modules:** Read `references/PROJECT_WORKFLOW_dev35.md`. Inventory, annotate and generate native `paging` and `comments` when present in design. Comments are `mode:comment`, never Schema; deliver actual `captcha.bc`, `add-comment.bc` and one shared `js/basis-comments.js`. Use native paging bound to the existing list member; preserve actual design and routes. (Client work now lives in `client/`; see the client section above.)
 
 **dev.34 JSON-LD overlay:** Read `references/PROJECT_WORKFLOW_dev34.md` next. Every Single page requires semantic `seo.role` (home/about/contact/other). About and Contact use CMS ownerid; Show uses query.id; no manual JSON-LD IDs. The engine generates and verifies the required source and head script.
 
@@ -24,6 +56,6 @@ Read `references/PROJECT_WORKFLOW_dev31.md` next, then `references/PROJECT_WORKF
 4. After user supplies that completed file, run `python scripts/run_project.py convert REVIEW answers.json OUTPUT`. Missing or invalid IDs block conversion. Use internal field schemas and produce grouped DBSource declarations before DOCTYPE or at start of INC, one data member for identical data, unique member names. Preserve `@link`, exact social labels and existing UI/asset paths unless supplied replacements. Report any unsupported structure and resolve it explicitly rather than fabricate syntax.
 5. Verify every INC is used by at least two distinct pages. Validate full region coverage, row templates, source binding, empty-data behavior, ID synchronization, no duplicated source/data, and asset preservation. Run `python -m unittest discover -s tests -v`. Never edit external CSS or JS. If an equivalent optimized class structure can be delivered, create a second variant with inline-only changes and explain differences; do not normalize layout differences. Static checks are not runtime certification.
 
-## Scope and limits of this revision
+### Scope and limits of this revision
 
 Server flow is the default for this task; legacy client support is retained separately. Forms and core SEO wiring are supported by the dev.32 plan extension. Native Paging UI and native Comments are supported by the dev.35 overlay; separate Twitter Cards remain deferred. Unknown routing/layout variants or authenticated comments require verified evidence. Shared script runtime and actual CSS require confirmed project evidence. Run `python scripts/run_project.py verify OUTPUT` before delivery. Explicit selector plans are required for new executable workflow: autonomous semantic selector inference is not complete. Full-site output depends on a complete plan and project-specific IDs. Complex cross-container or interleaved layouts, near-identical include variants, and unsupported markup need AI-assisted review. Exact common component candidates are detected; variants are not automatically merged. Keep source files unchanged. Read `references/PROJECT_WORKFLOW_dev31.md` and `references/PROJECT_WORKFLOW_dev30.md` for the full decision policy and remaining boundaries. Legacy command docs and tests remain available, but legacy instructions cannot override the owner's current dev.36 policy.

@@ -1,0 +1,18 @@
+{
+  "command": "list",
+  "title": "list: one face per row",
+  "host": {
+    "sources": {
+      "demo.news": [
+        {
+          "id": 1,
+          "title": "خبر یک"
+        },
+        {
+          "id": 2,
+          "title": "خبر دو"
+        }
+      ]
+    }
+  }
+}

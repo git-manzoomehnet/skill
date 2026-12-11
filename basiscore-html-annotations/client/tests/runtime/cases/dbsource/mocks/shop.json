@@ -1,0 +1,35 @@
+{
+  "setting": {
+    "keepalive": false
+  },
+  "sources": [
+    {
+      "options": {
+        "tableName": "ignored.one",
+        "mergeType": 0
+      },
+      "data": [
+        {
+          "id": 1,
+          "title": "گوشی"
+        },
+        {
+          "id": 2,
+          "title": "تبلت"
+        }
+      ]
+    },
+    {
+      "options": {
+        "tableName": "ignored.two",
+        "mergeType": 0
+      },
+      "data": [
+        {
+          "id": 7,
+          "name": "الکترونیک"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "command": "repeater",
+  "family": "collection",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Row-by-row scope generator that iterates the current source rows, creates a child container and local context per row, publishes each row as name.current and processes the inner markup once per row.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"repeater\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "name",
+      "kind": "identifier",
+      "default": null,
+      "note": "Local prefix that exposes each row as <name>.current inside the repeated subtree; not…"
+    },
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source whose rows are iterated; it is also registered as a trigger."
+    },
+    {
+      "name": "replace",
+      "kind": "boolean",
+      "default": "true",
+      "note": "When true the previously rendered DOM is deleted and old row contexts disposed before…"
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Additional source triggers besides datamembername."
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Conditionally render or hide."
+    },
+    {
+      "name": "ignoreNullSource",
+      "kind": "boolean",
+      "default": null,
+      "note": "Skip rendering when no source is supplied."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Callback before source rendering."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Callback after processing."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Callback before render."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Callback after render."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "Omitting `name` is the most common authoring mistake; without it the repeated children lose the clean row-scoped source.",
+    "replace=\"false\" appends instead of refreshing; combined with an append-merge source or extra triggers it duplicates DOM quickly."
+  ],
+  "example": "<basis core=\"repeater\"\n         run=\"atclient\"\n         name=\"rep\"\n         datamembername=\"app.users\">\n    <li>\n      User: [##rep.current.id##] — [##rep.current.name##]\n    </li>\n  </basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/repeater.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/repeater",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "command": "component",
+  "title": "component: page-local class through core=component.local.<Name>",
+  "host": {
+    "settings": {
+      "demo-component": {
+        "label": "سلام"
+      }
+    }
+  }
+}

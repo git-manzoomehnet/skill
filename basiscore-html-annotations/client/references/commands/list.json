@@ -1,0 +1,60 @@
+{
+  "command": "list",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Structured repeated renderer for list/grid output that shares the print render pipeline and adds grouping through <divider rowcount> plus last-row padding through <incomplete>.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"list\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Selects the source member to render."
+    },
+    {
+      "name": "pagesize",
+      "kind": "integer",
+      "default": null,
+      "note": "Mentioned in the short reference label, but no client-side pagination logic is…"
+    },
+    {
+      "name": "processRenderedContent",
+      "kind": "boolean",
+      "default": "true",
+      "note": "Controls whether rendered child nodes are processed again by BasisCore; enabled by…"
+    }
+  ],
+  "children": [
+    "<face>",
+    "<layout>",
+    "<else-layout>",
+    "<divider>",
+    "<incomplete>"
+  ],
+  "caveats": [
+    "Do not treat list as a self-contained pager: v2.39.6 client does not render paging controls or page state; treat pagination as a server-side or application-level concern.",
+    "If divider rowcount is missing or invalid the intended grouping structure fails."
+  ],
+  "example": "<basis core=\"list\" datamembername=\"local.products\" run=\"atclient\">\n  <face>\n    <div>@name@</div>\n  </face>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/list.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/list",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

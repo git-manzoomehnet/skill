@@ -1,0 +1,102 @@
+{
+  "command": "callback",
+  "family": "side-effect",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "JavaScript bridge command that runs a named global function when a watched source is published or a configured DOM/timer event fires, passing {context, node, source} to the handler.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"callback\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "method",
+      "kind": "identifier",
+      "default": null,
+      "note": "Global JavaScript function name resolved with eval and invoked via Reflect.apply; when…"
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source ids to watch; when the command runs without an incoming source it scans these and…"
+    },
+    {
+      "name": "events",
+      "kind": "free_text",
+      "default": null,
+      "note": "Event descriptors handled by the inherited base logic: document.click, window.scroll…"
+    },
+    {
+      "name": "preventDefault",
+      "kind": "boolean",
+      "default": null,
+      "note": "Applies preventDefault() to matching DOM events before the handler runs."
+    },
+    {
+      "name": "stopPropagation",
+      "kind": "boolean",
+      "default": null,
+      "note": "Applies stopPropagation() to matching DOM events before the handler runs."
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Conditional execution guard."
+    },
+    {
+      "name": "ignoreNullSource",
+      "kind": "boolean",
+      "default": null,
+      "note": "Skip execution when no source is supplied."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Pre-processing hook."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Post-processing hook."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook before the command run."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Hook after the command run."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "`method` is resolved with eval, so the handler must be reachable in global scope.",
+    "The handler is NOT awaited; async work and async failures are entirely your responsibility, and only synchronous throws are caught."
+  ],
+  "example": "<basis core=\"callback\"\n       run=\"atclient\"\n       triggers=\"local.print\"\n       method=\"onSource\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/callback.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/callback",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

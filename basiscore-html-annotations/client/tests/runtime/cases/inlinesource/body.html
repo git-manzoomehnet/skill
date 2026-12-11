@@ -1,0 +1,10 @@
+<basis core="inlinesource" run="atclient" name="list">
+  <member name="star" format="join" jointype="leftjoin" lefttblcol="db.students.id" righttblcol="db.marks.studentid"></member>
+</basis>
+<basis core="inlinesource" run="atclient" name="report">
+  <member name="totals" format="sql" sort="summark desc">
+    SELECT s.name, SUM(m.mark) AS summark FROM [db.students] AS s LEFT JOIN [db.marks] AS m ON m.studentid = s.id GROUP BY s.name
+  </member>
+</basis>
+<div id="join"><basis core="print" run="atclient" datamembername="list.star"><face><i>@db_students_name@:@(db_marks_mark??'-')@</i></face></basis></div>
+<div id="sql"><basis core="print" run="atclient" datamembername="report.totals"><face><b>@name@=@summark@</b></face></basis></div>

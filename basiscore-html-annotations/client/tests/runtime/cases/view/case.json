@@ -1,0 +1,25 @@
+{
+  "command": "view",
+  "title": "view: groups (level 1) and rows (level 2)",
+  "host": {
+    "sources": {
+      "demo.faq": [
+        {
+          "questionid": 1,
+          "question": "ارسال؟",
+          "answer": "سه روز"
+        },
+        {
+          "questionid": 1,
+          "question": "ارسال؟",
+          "answer": "رایگان"
+        },
+        {
+          "questionid": 2,
+          "question": "مرجوعی؟",
+          "answer": "هفت روز"
+        }
+      ]
+    }
+  }
+}

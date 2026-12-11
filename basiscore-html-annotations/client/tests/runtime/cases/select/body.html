@@ -1,0 +1,5 @@
+<select id="s" name="app.status" bc-triggers="change">
+  <option value="draft">پیش‌نویس</option>
+  <option value="published">منتشر شده</option>
+</select>
+<basis core="callback" run="atclient" triggers="app.status" method="record"></basis>

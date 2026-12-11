@@ -1,0 +1,5 @@
+{
+  "command": "form",
+  "title": "form: plain <form bc-triggers=submit> publishes all fields as one source",
+  "host": {}
+}

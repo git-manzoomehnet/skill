@@ -1,0 +1,104 @@
+{
+  "command": "unknown-html",
+  "family": "input",
+  "target": "client",
+  "authoring": "html-element",
+  "description": "Generic HTML-element source publisher used as the runtime fallback for any element carrying bc-triggers whose tag is not form, input or select (button, div, span, td, custom elements).",
+  "required": [
+    {
+      "name": "bc-triggers",
+      "kind": "free_text",
+      "note": "DOM events to listen to; required for the element to be treated as a BasisTag at all."
+    }
+  ],
+  "optional": [
+    {
+      "name": "bc-name",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Explicit source id."
+    },
+    {
+      "name": "name",
+      "kind": "source_ref",
+      "default": "cms.unknown",
+      "note": "Fallback source id; when both bc-name and name are missing the runtime publishes to…"
+    },
+    {
+      "name": "bc-value",
+      "kind": "free_text",
+      "default": null,
+      "note": "Value to publish; usually essential on generic tags because they have no meaningful…"
+    },
+    {
+      "name": "bc-keyField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Sets the key field used for source merges."
+    },
+    {
+      "name": "bc-statusField",
+      "kind": "column_ref",
+      "default": null,
+      "note": "Sets the status field name for the published source."
+    },
+    {
+      "name": "bc-merge",
+      "kind": "enum",
+      "default": null,
+      "note": "Controls merge behavior of the published source."
+    },
+    {
+      "name": "bc-ignore",
+      "kind": "boolean",
+      "default": null,
+      "note": "Prevents the element from being treated as a BasisCore runtime element at all."
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Skips publication when the expression resolves to false."
+    },
+    {
+      "name": "OnProcessing",
+      "kind": "identifier",
+      "default": null,
+      "note": "Lifecycle hook around the publish workflow."
+    },
+    {
+      "name": "OnProcessed",
+      "kind": "identifier",
+      "default": null,
+      "note": "Lifecycle hook around the publish workflow."
+    },
+    {
+      "name": "OnRendering",
+      "kind": "identifier",
+      "default": null,
+      "note": "Lifecycle hook around the publish workflow."
+    },
+    {
+      "name": "OnRendered",
+      "kind": "identifier",
+      "default": null,
+      "note": "Lifecycle hook around the publish workflow."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "Despite the name it is not only for invalid markup: buttons, divs, spans and table cells all route here because the specialized list is only [form, input, select].",
+    "Without bc-name and name the source silently lands in cms.unknown, which is too ambiguous for production code.",
+    "On generic tags without bc-value the runtime falls back to node.value and usually ends up publishing null."
+  ],
+  "example": "<button name=\"app.action\" bc-triggers=\"click\" bc-value=\"reload\">\n  Reload\n</button>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/unknown-html.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/unknown-html",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

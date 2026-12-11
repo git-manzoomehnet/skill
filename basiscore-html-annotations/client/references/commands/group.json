@@ -1,0 +1,53 @@
+{
+  "command": "group",
+  "family": "collection",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Scope boundary that creates a child DI container and a new local root context, optionally deep-merging custom host options, and processes its child nodes inside that local context.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"group\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "options",
+      "kind": "expression",
+      "default": null,
+      "note": "JavaScript expression (evaluated with eval) returning a host-options object; deep-merged…"
+    },
+    {
+      "name": "if",
+      "kind": "expression",
+      "default": null,
+      "note": "Conditionally shows the subtree; hiding disposes the local context and removes the…"
+    },
+    {
+      "name": "triggers",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source ids that cause the group to be re-evaluated."
+    }
+  ],
+  "children": [],
+  "caveats": [
+    "`options` is eval'd, not JSON-parsed: syntax errors break evaluation silently and untrusted expressions are dangerous; prefer referencing a named global object."
+  ],
+  "example": "<basis core=\"group\" run=\"atclient\" options=\"groupOptions\">\n  <basis core=\"print\" datamembername=\"data.test\" run=\"atclient\">\n    <face>\n      <div>@id@ — @name@</div>\n    </face>\n  </basis>\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/group.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/group",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": []
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "profile": "production",
+  "libraries": {
+    "alasql": "https://cdn.basiscore.net/_js/alasql.min.js",
+    "basiscore": "https://basispanel.ir/asset/js/basiscore.basispanel.component-1.16.16.js"
+  },
+  "date": "2026-12-11T06:39:16.460Z",
+  "total": 21,
+  "passed": 0,
+  "failed": 21,
+  "results": [
+    {
+      "name": "api",
+      "command": "api",
+      "title": "api: raw JSON under name, and the sources envelope",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "call",
+      "command": "call",
+      "title": "call: loads a fragment through connection.web.callcommand and processes it",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "callback",
+      "command": "callback",
+      "title": "callback: handler runs for each publication of its trigger",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "chart",
+      "command": "chart",
+      "title": "chart: bar chart draws one bar per category",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "component",
+      "command": "component",
+      "title": "component: page-local class through core=component.local.<Name>",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "cookie",
+      "command": "cookie",
+      "title": "cookie: writes a cookie from a token",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "dbsource",
+      "command": "dbsource",
+      "title": "dbsource: web connection, results mapped to members by position",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "form",
+      "command": "form",
+      "title": "form: plain <form bc-triggers=submit> publishes all fields as one source",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "group",
+      "command": "group",
+      "title": "group: local options/sources for its children",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "inlinesource",
+      "command": "inlinesource",
+      "title": "inlinesource: join and sql members over host sources",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "input",
+      "command": "input",
+      "title": "input: plain <input bc-triggers> publishes its value",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "list",
+      "command": "list",
+      "title": "list: one face per row",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "print",
+      "command": "print",
+      "title": "print: layout + face + else-layout, live update with $bc.setSource, face filter",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "repeater",
+      "command": "repeater",
+      "title": "repeater: name.current per row",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "schema",
+      "command": "schema",
+      "title": "schema: renders a question form from schema JSON and publishes answers",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "schemalist",
+      "command": "schemalist",
+      "title": "schemalist: fetches the schema of an answer record and renders question titles",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "schemauploader",
+      "command": "schemauploader",
+      "title": "schemauploader: posts the schema answer JSON to url and publishes <name>.uploaded",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "select",
+      "command": "select",
+      "title": "select: plain <select bc-triggers> publishes the chosen value",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "tree",
+      "command": "tree",
+      "title": "tree: nested parent/child rows",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "unknown-html",
+      "command": "unknown-html",
+      "title": "unknown-html: any element with bc-triggers (button click)",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    },
+    {
+      "name": "view",
+      "command": "view",
+      "title": "view: groups (level 1) and rows (level 2)",
+      "assertions": 0,
+      "failures": [
+        "exception: Error: $bc is not defined: the BasisCore library did not load\n    at run (http://127.0.0.1:59302/harness.js:58:34)"
+      ],
+      "known": [],
+      "errors": [],
+      "runtime": {
+        "bc": false,
+        "alasql": true,
+        "host": true
+      },
+      "ok": false,
+      "console": []
+    }
+  ]
+}

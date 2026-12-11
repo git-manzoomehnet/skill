@@ -1,0 +1,57 @@
+{
+  "command": "schemalist",
+  "family": "renderable",
+  "target": "client",
+  "authoring": "basis-tag",
+  "description": "Schema-aware list renderer that takes rows of saved answer objects, loads the matching question schema for each row and produces readable summary output per answer record.",
+  "required": [
+    {
+      "name": "core",
+      "kind": "identifier",
+      "note": "\"schemalist\""
+    },
+    {
+      "name": "run",
+      "kind": "enum",
+      "note": "atclient"
+    }
+  ],
+  "optional": [
+    {
+      "name": "datamembername",
+      "kind": "source_ref",
+      "default": null,
+      "note": "Source whose rows are IAnswerSchema-style saved answer objects (schemaId, schemaVersion…"
+    },
+    {
+      "name": "schemaUrl",
+      "kind": "url",
+      "default": null,
+      "note": "Base endpoint for loading the question schema per answer row; the runtime appends…"
+    },
+    {
+      "name": "viewMode",
+      "kind": "free_text",
+      "default": null,
+      "note": "Appears in the public example but is not visibly consumed by the inspected…"
+    }
+  ],
+  "children": [
+    "<face>"
+  ],
+  "caveats": [
+    "The inspected component body is thinner than the public examples; the verified contract is datamembername + schemaUrl, and advanced face helper expressions such as @prp[12].value() should…"
+  ],
+  "example": "<basis core=\"schemalist\"\n       datamembername=\"answer.data\"\n       run=\"atclient\"\n       schemaUrl=\"/schema/questions\">\n</basis>",
+  "doc": "https://github.com/Manzoomeh/BasisCore.Client-v2/blob/master/docs/commands/schemalist.md",
+  "runtimeTest": {
+    "case": "tests/runtime/cases/schemalist",
+    "lastRun": {
+      "profile": "local",
+      "result": "pass",
+      "knownDefects": [
+        "an answer that lacks one of the schema questions still renders (2.39.6 throws: reading 'answers')"
+      ]
+    }
+  }
+}
